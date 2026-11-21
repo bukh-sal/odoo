@@ -295,3 +295,32 @@ The author searched for Cedar Workshop and inserted it with the keyboard. The sa
 The same public customer ID returned 404 through Partners in workspace B, with neither a label nor a route. Archiving the synthetic record in workspace A removed both from Pages and showed Linked customer unavailable. Restoring it returned the same link. The archive and restore exercised record availability. Workspace B exercised the authorization boundary. The saved Pages body, history, receipts, comments and sharing were exact throughout those operations.
 
 For Storage handoff, first reconcile the concept's folder projection with the real Documents upload and status contracts. A cross-app export must respect current source and destination permissions. A lost response must leave the original page recoverable and preserve the original submission identity. Qualify any page archive separately from file acknowledgement.
+
+### Storage handoff implementation plan
+
+Meridian uses a folder projection that keeps the same live page in both
+surfaces. Documents owns files and immutable revisions, with workspace-level
+reading and no folder projection. Keep the explicit Library-to-Storage dialog
+and describe the actual effect as Copy to Documents. Link to the saved version
+after confirmation and leave the source, its sharing and its history in Pages.
+All copies are JSON snapshots. Later edits do not update the file.
+
+The caller must be able to manage the page and write to Documents, and the
+page must already be workspace-readable. Pages checks the current resource
+policy, locks the source and checks its revision. It sends the existing saved
+body through the optional bound Documents service. Documents uses the normal
+validation, quota, immutable version, event and receipt paths. JSON is stored
+as a download-only file. Pages requests only the needed Documents grant, and
+the platform core stays app-free.
+
+Freeze a submission key and source revision before sending. Keep the key
+within the tab across dialog dismissal or reload. Use the normal upload receipt
+to check an uncertain transfer and retry only the same submission. Leave any
+archive as a separate existing action after the operator has verified the
+copy. No handoff action can archive or delete the source.
+
+Use a Pages-only upgrade first because this site's Documents installation has
+a tombstone. Then use the normal staged retained-scope reinstall of Documents.
+Verify the same saved structured bytes, restricted-source and stale-revision
+refusals, unchanged Pages content and access, one receipt and one Documents
+version for the submitted key, and a useful installed return path.
