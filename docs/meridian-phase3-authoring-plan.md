@@ -54,6 +54,12 @@ Review one current-image native uninstall covering only Pages in both workspaces
 
 The [installed removal check](meridian-phase3-review.md#installed-independent-pages-removal) passed both operations and verified the surviving apps after source subtraction. The original authoring site is available for the remaining visual comparison.
 
+## Installed visual refinements
+
+At the current handbook, compare sharing, discussion, history, page actions and insertion with Meridian at matched desktop dimensions. Keep access changes explicitly saved, real replies and saved-revision anchors, and preview before restore. Carry over Meridian's explanation of where access comes from. Distinguish workspace defaults, retained owner and administrator access, and additional access assigned to individuals. Do not infer an effective grant from the dropdown for an owner or administrator.
+
+Put the history action alongside page details, before exports and other secondary actions. Keep its loading, error and genuine empty states distinct. Verify a Pages-only upgrade preserves policy, grants and page data. In the browser, test the revised sharing labels, narrow keyboard reach and dismissal, and history with a deliberately delayed read. Use the same installed checklist and keep unrelated demonstrations available. The [installed refinement](meridian-phase3-review.md#matched-collaboration-and-editor-controls) passed at generation 31. The next authoring control to address is the desktop Insert overlay.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives

@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages sharing and history refinement
+
+Compared the handbook's sharing, history, menu, insertion and discussion with Meridian. Pages 0.1.22 explains default, retained and additional access separately, brings version history next to the current revision, and gives distinct loading and error states. Installed light and dark sharing, narrow keyboard reach, delayed history and recovery from a failed read passed. Page content, history, comments and authority matched their baseline. [Paired visual and workflow review](meridian-phase3-review.md#matched-collaboration-and-editor-controls)
+
 ## 21 November 2026 - independent Pages uninstall and source subtraction
 
 A disposable checkpoint clone completed native Pages uninstall and a separately reviewed staged source removal. The first checkpoint retained the checklist and discussion. The staged image removed exactly 21 Pages paths. Both operations preserved the exact Documents bytes, the Cedar Partners record and current membership and sharing rows. The authoring site remains available for the remaining Pages visual checks. [Installed removal](meridian-phase3-review.md#installed-independent-pages-removal)
