@@ -54,6 +54,14 @@ Both checkpointed upgrades targeted only Workboard and its two existing workspac
 
 The corrected task sheet retains the explicit Edit action for the native form. On the board, the single visible column in this fixture is about 340 pixels versus Meridian's 282. Review a populated multi-stage list before selecting a narrower cap. Keep query controls grouped and avoid the prototype's separate shortcut strip. Saved views, intake and labels require separate capability evidence before they can appear as live controls.
 
+## Populated Workboard and keyboard stage movement
+
+The owned integration fixture has three default workflow stages with two synthetic work items each. At 1280 by 720 the three columns already fit at 266 CSS pixels each, while the trailing Add stage tile clips and makes the 897-pixel board scroll 974 pixels horizontally. A keyboard move from To do to In progress persisted but dropped focus to the page when Owl replaced the old card.
+
+Put Add stage beside list settings, keep the three columns readable, and reduce the vertical spacing around live card metadata. After a stage selection succeeds or fails, restore focus to the same task's enabled move control if the user stayed with that operation. Fall back to the visible task title or search when permissions or filters hide the control or card. Leave focus alone if the user moved elsewhere while waiting. Announce a confirmed move without creating any second write. Keep drag movement and authorization on the same existing service.
+
+Check both desktop and narrow board geometry after an exact Workboard-only upgrade. Verify keyboard movement across a column, a focused current-stage control, persisted task revision, and the filter fallback if a moved task exits the active view. Keep the populated fixture separate from the existing connected task.
+
 ## Remaining consumer slices
 
 Next exercise the populated Workboard multi-stage layout and keyboard focus after a stage move on the owned integration site. Then review Customer work detail and the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
