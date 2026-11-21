@@ -20,6 +20,12 @@ On the disposable site, two ordinary uploads created one file with two immutable
 
 Documents 0.1.15 retained the cleared route keys through the Back remount. Back restored the submitted filter and row focus, Forward reopened the same file, and the native history length stayed constant in both directions. Explicit close also returned to that row. Independent reads matched the exact bytes of both versions and the original Pages copy. Both upgrades used normal checkpointed approval and apply. The source checks passed 32 JavaScript and 36 Python tests. Raw paired views and receipts are in the local evidence index. Keep the historic gallery, folders, owner filters, activity and sharing controls out until the corresponding app behavior exists.
 
+## Taskfiles in the connected task
+
+The matched Meridian task shows useful linked work directly among the task details. The installed Files section is nested inside a contributed panel and puts update-check prose ahead of the reference. Make the file name, exact pin, and open action the first useful content. Show a newer current revision as a separate state. Put the optional workspace review action and limits in its own group, keep the pin independent of any observed update, and show no file metadata for unavailable references.
+
+Test in a new owned six-app composition at the current core identity. Use the normal eight-addon bootstrap and staged install, then create one synthetic customer, task and text file with two versions. Attach the older version, open it by keyboard, and check return to the same task and customer. Verify the missing-provider behavior using the existing scoped mechanism and retain the protected connected and authoring sites. Keep a matched desktop capture and a narrow keyboard check. Track the six-app site as an integration fixture, with separate final acceptance and removal work.
+
 ## Remaining consumer slices
 
 After Documents, inspect Workboard list, board and task sheet, Customer work detail, Taskfiles linked files, then the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
