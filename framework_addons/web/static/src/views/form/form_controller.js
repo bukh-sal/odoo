@@ -866,6 +866,9 @@ export class FormController extends Component {
             result[this.props.className] = true;
         }
         result["o_field_highlight"] = size < SIZES.SM || hasTouch();
+        if (this.model?.root?.isInEdition && (this.readFirst || this.env.recordCreation)) {
+            result["mp-form-surface"] = true;
+        }
         if ((this.display?.controlPanel?.recordBodyTitle || this.recordHeading) && !this.env.inDialog &&
             this.model?.root && !this.model.root.isNew && !this.model.root.isInEdition) {
             result["mp-informational-record"] = true;

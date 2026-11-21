@@ -12,7 +12,8 @@
 </t>
 
 <t t-name="web.Form.InnerGroup">
-    <div t-attf-class="{{ allClasses }}" class="o_inner_group grid" t-att-style="props.style">
+    <div t-attf-class="{{ allClasses }}" class="o_inner_group grid" t-att-style="props.style"
+         t-att-data-mp-form-stack="props.maxCols === 2 ? 'true' : undefined">
         <div t-if="props.slots and props.slots.title" t-attf-class="g-col-sm-{{ props.maxCols }}">
             <t t-slot="title" />
         </div>

@@ -249,3 +249,64 @@
 }
 
 @media screen { .mp-form-save-state:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: 3px; border-radius: 3px; } }
+
+@media screen {
+    .o_web_client .o_form_view.mp-form-surface .o_form_sheet {
+        max-inline-size: 52rem;
+        margin-inline: auto;
+        padding: 24px;
+        border: 0;
+        box-shadow: none;
+        background: transparent;
+    }
+    .o_web_client .o_form_view.mp-form-surface .o_form_sheet :is(.oe_title, .o_group) {
+        margin-block: 0 16px;
+    }
+    .o_web_client .mp-form-surface .o_form_sheet .o_horizontal_separator {
+        margin-block-end: 8px;
+        padding-block-end: 4px;
+        box-shadow: none;
+    }
+    .o_web_client .mp-form-surface .o_inner_group[data-mp-form-stack="true"] {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 4px;
+    }
+    .o_web_client .mp-form-surface .o_inner_group[data-mp-form-stack="true"] > * {
+        grid-column: 1 / -1;
+        min-inline-size: 0;
+    }
+    .o_web_client .mp-form-surface .o_inner_group[data-mp-form-stack="true"] > .o_wrap_input {
+        margin-block-end: 10px !important;
+    }
+    .o_web_client .mp-form-surface .o_inner_group[data-mp-form-stack="true"] > .o_wrap_field_boolean {
+        display: flex !important;
+        align-items: center;
+        gap: 8px;
+        margin-block-end: 10px;
+    }
+    .o_web_client .mp-form-surface .o_form_sheet .o_form_label {
+        margin: 0;
+        color: var(--mp-ui-ink);
+        font-size: 13px;
+        line-height: 20px;
+    }
+    .o_web_client .mp-form-surface .o_form_sheet .o_field_widget:not(.o_readonly_modifier) :is(input, textarea, select).o_input:not([type="checkbox"]) {
+        min-height: var(--mp-ui-control);
+        padding: 6px 10px;
+        border: 1px solid var(--mp-ui-control-line);
+        border-radius: var(--mp-ui-radius);
+        font: inherit;
+        font-size: 14px;
+        letter-spacing: normal;
+    }
+    .o_web_client .mp-form-surface .o_form_sheet .o_field_widget .o_input[aria-invalid="true"] {
+        border-color: var(--mp-ui-danger-ink);
+    }
+    .o_web_client .mp-form-surface .o_form_sheet textarea.o_input:not([rows="1"]) { min-height: 72px; }
+    .o_web_client .mp-form-surface .o_form_sheet .o_field_widget textarea.o_input[rows="1"] { min-height: var(--mp-ui-control); }
+}
+
+@media screen and (max-width: 767px) {
+    .o_web_client .o_form_view.mp-form-surface .o_form_sheet { padding: 16px; }
+    .o_web_client .mp-form-surface .o_form_sheet .o_field_widget:not(.o_readonly_modifier) :is(input, textarea, select).o_input:not([type="checkbox"]) { min-height: 44px; }
+}
