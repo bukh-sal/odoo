@@ -216,3 +216,28 @@ Use the two installed handbook siblings as the ordering fixture. Add a keyboard-
 Pages 0.1.11 completed a normal upgrade on the owned site at generation 15. In the in-app browser, the author opened Page information, moved the imported checklist above Your first week by keyboard and saved. Focus moved to the corresponding Move down button after the reorder. The sidebar kept the new order after a reload. Your first week gained one revision for its new position. Both saved bodies and sharing stayed exact. The fixture verified 409 responses for incomplete, duplicate and stale sets and 403 for a readable sibling without edit access. No page changes resulted from those refusals. The explicit reorder is bounded to 100 siblings. Meridian guided the tree presentation. The audited Meridian tree had no equivalent reorder interaction.
 
 Next, trace the installed Taskfiles Documents lookup and its current-access checks. Use the existing declared service boundary to plan one optional Pages reference, including absence and revocation, before changing Pages or the core.
+
+## Optional document references
+
+A handbook author can use **Insert block → Link to a document** to search
+readable Documents files and pin the saved revision shown in the picker. The
+selection is checked again before insertion. A reader opens that revision in
+Documents in a separate tab, retaining their place and any draft in Pages.
+
+Taskfiles established that the bound Documents service checks the original
+actor. Pages uses the same service and requests only workspace
+`documents.read`. Its binding is optional and its native module still depends
+only on the core. Pages checks source-page access before asking Documents.
+Ordinary saved content and JSON transfer retain only the document and revision
+IDs, with the block ID. Pages fetches labels on view and refocus. If the
+provider or permission is unavailable, the block remains in the page without a
+label or destination. Markdown has no equivalent for this block.
+
+Qualification starts with an exact Pages and Documents composition. Check the
+ordinary plan for the Pages upgrade and Documents install, the workspace
+grant, and the optional binding. On the disposable site, use one synthetic
+file to verify insert, autosave, reload, opening the pin and returning to the
+source. Upload a newer revision and prove the link still opens the original.
+Verify denial and recovery using current permission, and provider absence
+through the normal lifecycle. Keep the existing Pages content and access,
+except for the one intended authoring edit.
