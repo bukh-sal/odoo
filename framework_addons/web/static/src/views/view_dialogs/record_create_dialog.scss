@@ -2,7 +2,8 @@
     color: var(--mp-ui-ink);
     background: var(--mp-ui-surface);
     .modal-header, .modal-footer { gap: .5rem; padding: 1rem 1.25rem; }
-    .modal-footer { justify-content: flex-end; }
+    // The shared dialog's responsive Bootstrap utilities declare alignment !important.
+    .modal-footer { justify-content: flex-end !important; }
     .modal-title { font-size: 1.125rem; font-weight: 600; }
     .mp-create-message { margin: 1rem; padding: .75rem; border: 1px solid var(--mp-ui-line); border-radius: var(--mp-ui-radius); }
     .mp-create-fields { min-inline-size: 0; margin: 0; border: 0; padding: 0; }
