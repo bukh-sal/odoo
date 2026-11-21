@@ -1,3 +1,7 @@
+## 21 November 2026 - controlled recovery of the final Meridian combination
+
+The separate six-app lifecycle site passed normal install, a controlled stop, closed restore and reviewed resume. The restored authoring revision, reviewer comment and pinned file matched the original, and the current reviewer revocation remained effective. The subtraction image passed the audit for 104 removed paths and 11 final layers. Native uninstall, staged source removal, final browser checks and the canonical host result remain open. [Installed qualification evidence](meridian-phase5-plan.md#installed-qualification-evidence-so-far)
+
 ## 21 November 2026 - creation keyboard return and Phase 4 exit
 
 Core 0.2.67 restored focus after compact create cancellation and discard. Partners 0.1.17 separated the page heading from the Name editor while preserving the inline accessible description. Both installed changes passed with data and authority held exact. The adoption review maps each installed consumer to shared patterns and current limits. [Phase 4 exit](meridian-phase4-plan.md#adoption-exit-review) and [final qualification plan](meridian-phase5-plan.md)

@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Upgrade, recover and remove the apps with confidence.** The six-app integration site is ready for its final qualification pass. Start with the exact release pin, canonical host regression and evidence index. The [final qualification plan](meridian-phase5-plan.md) defines the owned lifecycle copy, browser qualifications and app-free removal gate.
+**M-05 | Upgrade, recover and remove the apps with confidence.** The exact six-app combination installed and passed controlled recovery on the separate site on port 18748. Its original content and the later reviewer revocation survived normal restore and resume. Next, use that restored target for reviewed native uninstall and then separate staged source removal. The subtraction image passed the final-layer audit. The canonical host run and remaining browser checks are still open. The [final qualification plan](meridian-phase5-plan.md) tracks evidence and remaining gates.
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
