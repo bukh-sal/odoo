@@ -1,3 +1,7 @@
+## 21 November 2026 - accessible native table selection
+
+Core 0.2.64 gave the existing list selectors names and a mixed state. Installed Partners cleared one and multiple selected rows, retained the active filter, and returned keyboard focus to the unchecked page selector. All 20 compared business and authority tables, 23 outbox events and three protected targets matched. [Installed native selection](meridian-phase4-plan.md#installed-native-selection-result)
+
 ## 21 November 2026 - explicit native Partners drafts
 
 The installed native audit exposed save-on-navigation, unnamed selection controls and lost focus after Clear selection and preferences. One Partners 0.1.16 upgrade made the full-page draft decision explicit. The installed browser verified Keep editing, Escape, Close and Discard with zero row or event changes. One deliberate edit and two normal archives reconciled the synthetic records from the audit. [Native audit and installed draft result](meridian-phase4-plan.md#installed-native-audit-and-next-correction)
