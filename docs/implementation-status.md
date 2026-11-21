@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-04 | Use a customer record alone and across apps.** The connected customer, JSON round trip and move, [internal links and backlinks](meridian-phase3-authoring-plan.md#installed-backlinks) now have installed proof. The [handbook sibling reorder](meridian-phase3-authoring-plan.md#installed-sibling-order) has installed proof. Next, review the existing Taskfiles producer and consumer boundary, then implement and qualify one optional Documents reference for Pages, including current access, revocation and provider absence.
+**M-04 | Use a customer record alone and across apps.** The connected customer, JSON round trip and move, [internal links and backlinks](meridian-phase3-authoring-plan.md#installed-backlinks) now have installed proof. The [handbook sibling reorder](meridian-phase3-authoring-plan.md#installed-sibling-order) has installed proof. Pages now opens a [pinned Documents revision](meridian-phase3-authoring-plan.md#installed-document-pin) after reload even when a newer revision exists. Complete current-access denial, restoration and independent provider removal before moving to the next Pages outcome.
 
 **M-03 passed as the second-app reuse slice.** Workboard 0.2.20 kept the prior data through normal upgrade. On a populated board its title aligned with Meridian at matched light 1280 × 720. The stage selector stayed usable by keyboard and the move persisted. Confirmed a shared border style reaches native Partners and Workboard. The wider phase 4 adoption remains open. Review focus after a cross-column move during accessibility qualification.
 
@@ -42,7 +42,7 @@ For each large section, write its detailed implementation plan when that section
 
 ## Evidence and maintenance
 
-21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61 and Pages 0.1.10 at generation 14. The local capsule identifies the active target and its private evidence.
+21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61, Pages 0.1.12 and Documents 0.1.12. The combined release was installed at generation 16. The local capsule identifies the active target and its private evidence.
 
 When a workflow exposes a limitation, record the user impact, the component that owns it and the reason to fix or retain it. Keep domain behavior in the app. Introduce a shared primitive when reuse or a platform guarantee such as current access requires it. Use an installed counterexample to decide.
 

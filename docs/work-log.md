@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages link to a fixed Documents revision
+
+Pages and Documents 0.1.12 passed the installed pinned-reference workflow. The handbook saved the reference once, reopened it after reload and opened the original revision after a newer upload. The [installed pin evidence](meridian-phase3-authoring-plan.md#installed-document-pin) records the remaining provider lifecycle checks.
+
 ## 21 November 2026 - installed Pages sibling order
 
 Pages 0.1.11 saved a keyboard reorder of the two handbook siblings and kept it after reload. The normal upgrade preserved content and access, and the reorder changed only one page position and its revision history. Refusal checks covered incomplete, duplicate and stale sets and a readable sibling without edit permission. The [authoring plan](meridian-phase3-authoring-plan.md#installed-sibling-order) records the next optional provider check.

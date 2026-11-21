@@ -241,3 +241,12 @@ source. Upload a newer revision and prove the link still opens the original.
 Verify denial and recovery using current permission, and provider absence
 through the normal lifecycle. Keep the existing Pages content and access,
 except for the one intended authoring edit.
+
+
+### Installed document pin
+
+The normal operation installed Documents 0.1.12 and upgraded Pages to 0.1.12 at generation 16. It left the existing Pages content and sharing exact. The reviewed plan authorized the Documents read grant in the two fixture workspaces. The provider itself stayed optional.
+
+Through the installed editor, the author inserted a link to version 1 of a synthetic equipment checklist. Autosave added one page revision. The stored block held only the document, revision and block IDs. All other page content and sharing stayed exact. After an ordinary upload of version 2, the link reopened from the persisted handbook and Documents displayed version 1 as the linked revision and version 2 as current. Closing the new tab returned to Your first week. A nonexistent revision returned 404. Source checks passed 39 Python and 66 JavaScript tests. No core source changed.
+
+A practical keyboard finding is that Control+End reached the last text block but did not bring the final atom into view on this long page. Scrolling the writing column brought the pin into view, after which Enter opened it. Recheck that experience during the remaining Pages accessibility scenes.
