@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748 and normal full removal and empty Home passed on port 18749. The generation 16 paired comparison verified populated Home, the customer task and file return, sharing focus and the Workboard board. It also exposed the stock heading font in Pages. Pages 0.1.25 is installed on port 18745 at generation 17. Next, reopen the saved handoff and verify the computed heading font, keyboard and narrow layout. Actual native 200% in Partners and Pages remains open. [Final comparison and correction](meridian-phase5-plan.md#generation-16-comparison-and-targeted-pages-correction)
+**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748 and normal full removal and empty Home passed on port 18749. The generation 16 paired comparison verified populated Home, the customer task and file return, sharing focus and the Workboard board. Generation 17 verified Pages typography, narrow Insert and Share. The panel-close focus correction is installed as Pages 0.1.26 at generation 18. Next, reopen the saved handoff and verify that Close returns focus to Page panel on desktop and narrow layouts. Actual native 200% in Partners and Pages remains open. [Current Pages qualification](meridian-phase5-plan.md#generation-17-browser-check-and-collaboration-focus)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
@@ -44,7 +44,7 @@ For each large section, write its detailed implementation plan when that section
 
 ## Evidence and maintenance
 
-21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61, Pages 0.1.23, Partners 0.1.15 and Documents 0.1.15 at generation 34. Independent Documents removal remains qualified at generations 17-18. The owned six-app integration site runs core 0.2.67 at generation 17 on port 18745, with Partners 0.1.17, Pages 0.1.25, Workboard 0.2.23 and Delivery 0.1.13. Its fully subtracted counterpart uses port 18749. The local capsule identifies both targets and their private evidence.
+21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61, Pages 0.1.23, Partners 0.1.15 and Documents 0.1.15 at generation 34. Independent Documents removal remains qualified at generations 17-18. The owned six-app integration site runs core 0.2.67 at generation 18 on port 18745, with Partners 0.1.17, Pages 0.1.26, Workboard 0.2.23 and Delivery 0.1.13. Its fully subtracted counterpart uses port 18749. The local capsule identifies both targets and their private evidence.
 
 When a workflow exposes a limitation, record the user impact, the component that owns it and the reason to fix or retain it. Keep domain behavior in the app. Introduce a shared primitive when reuse or a platform guarantee such as current access requires it. Use an installed counterexample to decide.
 

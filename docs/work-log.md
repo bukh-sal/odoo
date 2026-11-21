@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages typography and collaboration focus
+
+Generation 17 used loaded Geist for the saved handoff title and inspector. Narrow Insert and Share remained reachable and returned focus to their trigger. Closing the collaboration panel moved focus to the document body. Pages 0.1.26 routes that close action back to the persistent Page panel toggle, preserving the comment draft. The exact upgrade completed at generation 18, and all 484 JavaScript tests passed. The installed Close recheck and actual native 200% remain open. [Installed typography and panel finding](meridian-phase5-plan.md#generation-17-browser-check-and-collaboration-focus)
+
 ## 21 November 2026 - final paired walkthrough and Pages typography correction
 
 The generation 16 comparison verified the saved task, fixed file revision, customer and filter return, sharing focus, and populated Workboard keyboard return. Reference and live Home used the same bar and rail dimensions. The Pages title still used the inherited stock font. Pages 0.1.25 corrects title, prose and inspector heading inheritance. All 78 Pages JavaScript tests passed and the normal exact upgrade completed at generation 17 with business data preserved. Installed typography and actual native 200% remain open. [Final comparison and correction](meridian-phase5-plan.md#generation-16-comparison-and-targeted-pages-correction)
