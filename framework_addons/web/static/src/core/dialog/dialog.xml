@@ -10,6 +10,8 @@
                 t-att-aria-labelledby="props.header and !props.slots?.header ? id + '_title' : undefined"
                 t-att-aria-label="!props.header or props.slots?.header ? props.title : undefined"
                 t-att-class="{ o_technical_modal: props.technical, o_modal_full: isFullscreen, o_inactive_modal: !data.isActive }"
+                t-on-pointerdown="onBackdropPointerDown"
+                t-on-click="onBackdropClick"
                 t-ref="modalRef"
                 >
                 <div class="modal-dialog modal-dialog-centered" t-attf-class="modal-{{props.size}}">

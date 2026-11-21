@@ -1,5 +1,5 @@
 {
-    'name': 'Modular Platform Core', 'version': '19.0.0.2.75',
+    'name': 'Modular Platform Core', 'version': '19.0.0.2.76',
     'depends': ['mp_identity','bus'], 'license': 'LGPL-3', 'author': 'Modular Platform',
     'data': ['security/ir.model.access.csv', 'views/job_history.xml', 'views/workspace_landing.xml',
              'views/user_preferences.xml'],

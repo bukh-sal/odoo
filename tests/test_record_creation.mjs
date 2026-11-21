@@ -6,6 +6,7 @@ const read=p=>readFile(new URL('../framework_addons/web/static/src/'+p,import.me
 const clean=s=>s.replace(/^import .*;\r?\n/gm,'').replace(/^export /gm,'');
 const parent=clean(await read('views/view_dialogs/form_view_dialog.js'));
 const source=clean(await read('views/view_dialogs/record_create_dialog.js'));
+const dialogSource=(await read('core/dialog/dialog.js')).split('export class Dialog extends Component')[1];
 const helper=clean(await read('views/view_dialogs/record_creation.js'));
 const turn=()=>new Promise(resolve=>setImmediate(resolve));
 
@@ -73,6 +74,30 @@ test('header and Escape use the guarded dismiss owner, including a veto',async()
     dialog.props={requestClose:async()=>{asked++;return false;},sheet:true};dialog.ui={isSmall:false};
     assert.equal(await dialog.dismiss(),false);assert.equal(asked,1);assert.equal(f.closed(),0);
     assert.equal(dialog.contentStyle,'');dialog.props.sheet=false;assert.equal(dialog.contentStyle,'original');
+});
+
+test('only a complete backdrop gesture asks the active opt-in surface to dismiss', async () => {
+    const Dialog = new Function('Component', '_t',
+        'return class Dialog extends Component' + dialogSource)(class {}, text => text);
+    const dialog = new Dialog();
+    const backdrop = {}, content = {};
+    const down = target => dialog.onBackdropPointerDown({target, currentTarget: backdrop, button: 0});
+    const click = target => dialog.onBackdropClick({target, currentTarget: backdrop});
+    let requests = 0;
+    dialog.dismiss = () => { requests++; return false; };
+    dialog.env = { isSmall: false };
+    dialog.data = { isActive: true };
+    dialog.props = { closeOnBackdrop: true };
+    down(content); click(backdrop);
+    down(backdrop); click(content);
+    click(backdrop);
+    dialog.props.fullscreen = true; down(backdrop); click(backdrop);
+    dialog.props.fullscreen = false; dialog.data.isActive = false; down(backdrop); click(backdrop);
+    dialog.data.isActive = true; dialog.props.closeOnBackdrop = false; down(backdrop); click(backdrop);
+    assert.equal(requests, 0);
+    dialog.props.closeOnBackdrop = true; down(backdrop);
+    assert.equal(await click(backdrop), false);
+    assert.equal(requests, 1);
 });
 
 test('successful native save runs once then refreshes and closes; validation keeps the draft',async()=>{

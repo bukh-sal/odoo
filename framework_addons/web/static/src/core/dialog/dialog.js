@@ -57,6 +57,7 @@ export class Dialog extends Component {
         },
         withBodyPadding: { type: Boolean, optional: true },
         onExpand: { type: Function, optional: true },
+        closeOnBackdrop: { type: Boolean, optional: true },
     };
     static defaultProps = {
         contentClass: "",
@@ -81,13 +82,12 @@ export class Dialog extends Component {
                 const btns = document.querySelectorAll(
                     ".o_dialog:not(.o_inactive_modal) .modal-footer button"
                 );
-                const firstVisibleBtn = Array.from(btns).find((btn) => {
+                const visibleButtons = Array.from(btns).filter((btn) => {
                     const styles = getComputedStyle(btn);
                     return styles.display !== "none";
                 });
-                if (firstVisibleBtn) {
-                    firstVisibleBtn.click();
-                }
+                const submit = visibleButtons.find((btn) => btn.hasAttribute("data-dialog-submit"));
+                (submit || visibleButtons[0])?.click();
             },
             { bypassEditableProtection: true }
         );
@@ -137,6 +137,19 @@ export class Dialog extends Component {
 
     onEscape() {
         return this.dismiss();
+    }
+
+    onBackdropPointerDown(event) {
+        this.backdropPressed = this.props.closeOnBackdrop && this.data.isActive &&
+            event.button === 0 && event.target === event.currentTarget;
+    }
+
+    onBackdropClick(event) {
+        const pressed = this.backdropPressed;
+        this.backdropPressed = false;
+        if (pressed && this.data.isActive && !this.isFullscreen && event.target === event.currentTarget) {
+            return this.dismiss();
+        }
     }
 
     async dismiss() {

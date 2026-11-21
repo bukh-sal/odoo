@@ -1,14 +1,21 @@
 .mp-record-create {
+    --mp-form-sheet-padding: 20px;
     color: var(--mp-ui-ink);
     background: var(--mp-ui-surface);
-    .modal-header, .modal-footer { gap: .5rem; padding: 1rem 1.25rem; }
+    .modal-header, .modal-footer { gap: .5rem; padding: .75rem 1.25rem; }
     // The shared dialog's responsive Bootstrap utilities declare alignment !important.
     .modal-footer { justify-content: flex-end !important; }
     .modal-title { font-size: 1.125rem; font-weight: 600; }
+    .mp-create-cancel { color: var(--mp-ui-ink); text-decoration: none; }
+    .mp-create-cancel:hover { background: var(--mp-ui-hover); }
     .mp-create-message { margin: 1rem; padding: .75rem; border: 1px solid var(--mp-ui-line); border-radius: var(--mp-ui-radius); }
     .mp-create-fields { min-inline-size: 0; margin: 0; border: 0; padding: 0; }
     .o_form_sheet_bg { min-height: 0; }
-    .mp-form-surface .o_form_sheet_bg { padding: 0; }
+    .mp-form-surface .o_form_sheet_bg { padding: 0; background: transparent; }
+    .mp-form-surface .o_form_sheet .o_field_widget .o_input:focus-visible {
+        outline-offset: 0;
+        box-shadow: none;
+    }
     .o_form_sheet { margin-block: 0; border: 0; box-shadow: none; }
 }
 @media screen and (min-width: 768px) {

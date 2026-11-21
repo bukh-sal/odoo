@@ -255,7 +255,7 @@
         inline-size: 100%;
         max-inline-size: 52rem;
         margin-inline: 0 auto;
-        padding: 24px;
+        padding: var(--mp-form-sheet-padding, 24px);
         border: 0;
         box-shadow: none;
         background: transparent;
@@ -277,7 +277,7 @@
         min-inline-size: 0;
     }
     .o_web_client .mp-form-surface .o_inner_group[data-mp-form-stack="true"] > .o_wrap_input {
-        margin-block-end: 10px !important;
+        margin-block-end: 6px !important;
     }
     .o_web_client .mp-form-surface .o_inner_group[data-mp-form-stack="true"] > .o_wrap_field_boolean {
         display: flex !important;
@@ -305,6 +305,42 @@
     }
     .o_web_client .mp-form-surface .o_form_sheet textarea.o_input:not([rows="1"]) { min-height: 72px; }
     .o_web_client .mp-form-surface .o_form_sheet .o_field_widget textarea.o_input[rows="1"] { min-height: var(--mp-ui-control); }
+
+    .mp-form-surface .mp-form-choices [role="radiogroup"] {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .mp-form-surface .mp-form-choices .o_radio_item {
+        position: relative;
+        flex: 1 1 8rem;
+        margin: 0;
+        padding: 0;
+    }
+    .mp-form-surface .mp-form-choices .o_radio_input {
+        position: absolute;
+        margin: 0;
+        opacity: 0;
+        pointer-events: none;
+    }
+    .mp-form-surface .mp-form-choices .form-check-label {
+        display: flex;
+        align-items: center;
+        min-block-size: var(--mp-ui-control);
+        padding: 6px 10px;
+        border: 1px solid var(--mp-ui-control-line);
+        border-radius: var(--mp-ui-radius);
+        cursor: pointer;
+    }
+    .mp-form-surface .mp-form-choices .o_radio_input:checked + label {
+        background: var(--mp-ui-hover);
+        border-color: var(--mp-ui-ink);
+        font-weight: 600;
+    }
+    .mp-form-surface .mp-form-choices .o_radio_input:focus-visible + label {
+        outline: 2px solid var(--mp-ui-focus);
+        outline-offset: 2px;
+    }
 }
 
 @media screen and (max-width: 767px) {
