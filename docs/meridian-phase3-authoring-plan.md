@@ -284,3 +284,14 @@ current rename changes the label without rewriting the page. Remove access
 to the customer and verify that the link loses its label and destination
 while the page remains usable. Keep Documents absent on this site and reopen
 its earlier unavailable block alongside the new link.
+
+
+### Installed customer reference
+
+The normal checkpointed operation upgraded Pages to 0.1.13 and installed Partners 0.1.15 at generation 19. It scoped only the new Partners read grant to the two fixture workspaces. All existing Pages content and sharing were exact across the operation. The package changes stayed in Pages and Partners. Source tests passed 41 Python and 67 JavaScript checks for Pages and 9 Python and 38 JavaScript checks for Partners.
+
+The author searched for Cedar Workshop and inserted it with the keyboard. The saved block kept only its block ID and public customer ID. The page gained exactly one revision. After an ordinary CRM rename, the next read showed Cedar Workshop and Design without rewriting the page. Enter opened the current native record in a separate tab with its organization and contact details. Closing it returned to Your first week at the saved location. Documents was still absent and its older pin still had no label or destination.
+
+The same public customer ID returned 404 through Partners in workspace B, with neither a label nor a route. Archiving the synthetic record in workspace A removed both from Pages and showed Linked customer unavailable. Restoring it returned the same link. The archive and restore exercised record availability. Workspace B exercised the authorization boundary. The saved Pages body, history, receipts, comments and sharing were exact throughout those operations.
+
+For Storage handoff, first reconcile the concept's folder projection with the real Documents upload and status contracts. A cross-app export must respect current source and destination permissions. A lost response must leave the original page recoverable and preserve the original submission identity. Qualify any page archive separately from file acknowledgement.

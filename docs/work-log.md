@@ -1,3 +1,7 @@
+## 21 November 2026 - current customer links from Pages
+
+The installed handbook now opens the current native Partners record by keyboard and returns to the same page. A normal customer rename refreshed the label, workspace B could not resolve the record, and archiving removed the label and route until restoration. Pages retained its one saved reference and the earlier unavailable Documents pin. [Installed customer check](meridian-phase3-authoring-plan.md#installed-customer-reference)
+
 ## 21 November 2026 - independent Documents removal
 
 The disposable Pages site completed the Documents-only native uninstall and separate exact source removal. Pages retained its handbook, revision history, receipts and access. The saved reference degraded without a label or link, and the editor stopped offering the absent provider. The installed source-subtracted release kept Pages and the eight core addons. [Provider removal evidence](meridian-phase3-authoring-plan.md#pages-without-the-documents-provider)
