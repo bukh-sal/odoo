@@ -119,3 +119,7 @@ was outside the current browser session/unavailable and untouched. Reference39/
 ## DevTools desktop reflow supplement
 
 On port 18740, DevTools applied a 700 by 446 CSS viewport at device pixel ratio 2. The open customer detail had 700 CSS pixels of document width. Chrome reported native page zoom 1. The override was cleared and the preview returned to 1400 by 893. Meridian was left at its existing zoom. This checks detail reflow under equivalent dimensions. M2-V200-01 still requires the complete corrected native sequence under actual browser zoom.
+
+## Current paired menu, selection and validation scenes
+
+The owned six-app site on port 18745 now has 1280 × 720 light and dark filter and invalid-name originals, and selected-row originals using the same desktop viewport. These captures compare the real filters and feedback with Meridian while the fixtures differ in row count and supported actions. The native control now keeps its invalid explanation alongside the field after the toast closes. The compact form has a 390-pixel installed check. The compact discard focus and the full-page heading exception remain open, along with M2-V200-01. [Installed persistent field result](meridian-phase4-plan.md#installed-persistent-field-result)

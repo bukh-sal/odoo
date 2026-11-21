@@ -125,6 +125,7 @@ Its installed and pending refinements are tracked in the
 | Informational native frame / compact record navigation | core0.2.34 | Standard native record controller. |
 | Named native table selection and keyboard return | core0.2.64 | Standard native selection. Custom tables need their own contextual names and focus return. |
 | Named single-field save feedback | core0.2.65 | Keep an explicit required label and use native field validation. |
+| Persistent native field descriptions | core0.2.66 | Use labelled editable controls and keep error text next to them. |
 
 Declare the minimum for the exports/behavior actually used; these provisional
 minimums are not a future stable ABI promise. The current exact five-app cohort
@@ -136,6 +137,8 @@ layout, data transitions or browser combination.
 ## Header and actions
 
 Keep native selection and validation in the owning list and form controllers. Keep a visible field label so the control and its notification can be understood together. Test Clear selection with a keyboard and confirm focus returns to the list while the current search stays applied. Check the save failure with a blank required field and confirm it receives focus. [Installed selection](meridian-phase4-plan.md#installed-native-selection-result) and [installed validation](meridian-phase4-plan.md#installed-field-feedback-and-preferences-result)
+
+Editable native form fields show their current invalid message under the control and add that message to its accessible description. Keep editable field widgets outside heading elements so their feedback stays out of the document outline. Preserve the field's current help text and use a stable, separate page heading. In a custom form, link the persistent feedback to the control with `aria-describedby` and remove only that reference when the error clears. [Installed inline validation](meridian-phase4-plan.md#installed-persistent-field-result)
 
 ### Native identity cells
 

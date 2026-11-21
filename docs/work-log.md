@@ -1,3 +1,7 @@
+## 21 November 2026 - persistent native field feedback
+
+Core 0.2.66 keeps a required-field explanation beside the focused Name control after the toast closes and supplies it as the textbox description. Full-page light and dark and narrow compact creation passed. The form and confirmation audit exposed two specific remaining native template and focus issues. The checks saved no records and matched the captured data and protected targets. [Installed field result](meridian-phase4-plan.md#installed-persistent-field-result)
+
 ## 21 November 2026 - native validation and preferences focus
 
 Core 0.2.65 names the invalid field in the save notification. Installed Partners held focus on Name in light and dark. My Preferences uses visible contact labels and returned focus to the account button after Discard, Escape and Close. Paired screenshots exposed the remaining need for a persistent field-level explanation. Data, preferences and protected demonstrations remained exact. [Installed native feedback and preferences](meridian-phase4-plan.md#installed-field-feedback-and-preferences-result)
