@@ -5,7 +5,7 @@
 | Exact combination | Installed outcome and scope |
 | --- | --- |
 | Core 0.2.67, Partners 0.1.17, Workboard 0.2.23, Documents 0.1.15, Taskfiles 0.1.8, Delivery 0.1.13 and Pages 0.1.26 | Generation 18 on port 18745 proved the full-width editor, native Partners and connected task and pinned file. The separate port 18750 install and normal removal reached eight addons, zero archives, scopes and bindings, and a usable empty Home. |
-| The same core and five other apps with Pages 0.1.27 | Port 18751 proved the 106-member Share form, save and reload, exact unrelated grant and default preservation, and stale and foreign refusal. Port 18745 upgraded normally to generation 19 and reopened the saved handoff through the scoped service. The read-only removal projection produces the same eight-addon inventory as the executed 0.1.26 removal. |
+| The same core and five other apps with Pages 0.1.27 | Port 18751 proved the 106-member Share form, save and reload, exact unrelated grant and default preservation, and stale and foreign refusal. Port 18745 upgraded normally to generation 19 and reopened the saved handoff and Share in the browser. Port 18752 completed normal native and source removal to the same audited eight-addon inventory. Its empty Home browser check is pending. |
 | Core 0.2.67 and Pages 0.1.24 in the six-app recovery cohort | Port 18748 exercised the controlled fault, closed restore, current revocation and separate resume. It retains its checkpoint and failed source. |
 
 These are exact local combinations. The native 200% checks are open. [Meridian evidence and retained limitations](meridian-phase5-plan.md)

@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Close the final populated desktop review.** Pages 0.1.27 passed the large-directory save and reload on port 18751. Normal upgrade to the same archive completed at generation 19 on port 18745. The saved handoff reopened through the scoped service at revision 6 with its original policy. Check its updated Share form in the in-app browser, then reconcile the five exit gates against the installed evidence. Controlled recovery passed on port 18748. Full removal and empty Home passed on Pages 0.1.26 on port 18750. Native 200% remains a lower-priority accessibility item. [Active slice](meridian-phase5-plan.md#searchable-pages-sharing-directory)
+**M-05 | Check empty Home after exact release removal.** Pages 0.1.27 passed the large-directory save and reload on port 18751 and the upgraded handoff's desktop and narrow Share checks on port 18745. Exact normal removal reached eight addons on port 18752 with both synthetic records retained in the checkpoint. Verify empty Home and its native utilities in the in-app browser. Controlled recovery passed on port 18748. Native 200% remains a lower-priority accessibility item. [Active slice](meridian-phase5-plan.md#exact-pages-0127-removal)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
