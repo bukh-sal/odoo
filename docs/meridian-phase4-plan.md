@@ -68,6 +68,14 @@ Workboard 0.2.23 places Add stage beside the other list controls. At the matched
 
 Using the keyboard, the operator moved the test task from In progress to To do. The new card's stage selector held focus. With Open tasks active, moving it to Done removed it from the results and returned focus to Search tasks. Both moves announced the new stage. The task stayed in Done after clearing the filter and reloading. A read-only comparison found exactly two revision advances on that single task, with every other checked business and authority row and all three protected targets unchanged. The upgrade used normal checkpointed approval and applied only Workboard. Source checks passed 45 JavaScript and 19 Python tests.
 
+## Customer work and native record return
+
+The matched Meridian customer leads with the selected record and compact open and completed task groups. The installed Customer work page puts search and selection first, uses separate card shells for each linked task, and drops focus to the page on Back from Workboard. Keep the shared shell and use a customer-first PageHeader, shared related rows and real open, completed and archived groups. Move customer selection into a disclosure when a record is loaded. Keep the full chooser when no record is selected.
+
+Resolve the native Partner destination through its existing current-actor record-location service. An archived or unavailable record may have no native destination. Keep that decision with Partners. For the task route, remember the submitted customer query and task focus in the current private browser history entry before following the real Workboard link. Remount from fresh Delivery data, restore focus to the matching accessible task, and keep the existing public customer and task URLs. If the row is unavailable, use the customer chooser as a focus fallback.
+
+Test a useful customer with open and completed related work after a one-app checkpointed upgrade on the owned integration site. Verify navigation from the native Work tab, the task's existing exact document pin, Back and Forward, the explicit native return, and narrow layout. Keep other app artifacts, authority and protected sites exact.
+
 ## Remaining consumer slices
 
 Next compare the installed Customer work detail and its return to the native customer with Meridian on the owned integration site. Then review the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
