@@ -22,6 +22,22 @@ Seed the existing action route keys before mounting. Store submitted search, off
 
 [Installed evidence](meridian-phase3-review.md#installed-pages-library-return) covers Back and Forward, the library breadcrumb, focus on the matching row, fresh denial of revoked discovery and the unsent comment guard. The next active slice is a single installed onboarding walkthrough across the existing author and coworker accounts. It should tie together the already tested steps on one set of pages and identify any final Phase 3 gap.
 
+## Onboarding walkthrough
+
+Use the existing private Team handbook on the disposable Pages 0.1.21 deployment. In the browser, add a child with a short access-and-handoff checklist and link its customer context through the existing picker. Save and reopen it. Give the existing coworker read and comment access to that child. In a separate authenticated session, discover the page, read the saved body, and ask one concrete question. The author should review the comment, revise the checklist, preview and restore the previous content as a new version, and reopen the linked customer.
+
+Use the normal UI and service commands, with a baseline before creating or sharing. Confirm the original handbook, other pages, older revisions and policies stay exact. The final page should retain the link, the coworker's comment and its edit history. Compare the installed editor during the walkthrough and record any remaining limitation with its impact.
+
+The [installed walkthrough](meridian-phase3-review.md#installed-onboarding-walkthrough) passed on Pages 0.1.21. The child now has content revision 5, a saved coworker question and a saved author reply. The author drove the in-app browser and the coworker used an independent authenticated application session. Both saw the saved page after reopening the session.
+
+## System recovery qualification
+
+Use only the owned Pages disposable project on port 18742. The read-only preflight verified generation 28, both Pages workspace scopes, and the three installed app versions. The last checkpoint predates the onboarding child and discussion. A new checkpoint must carry the current six pages, revisions, comments, document metadata, filestore and current resource authority.
+
+Review a single current-image Pages native lifecycle plan. Require exact app-only scope, verified checkpoint hashes and a controlled stop after the pinned native child commits and before metadata publication. Reuse the established native fault boundary. Stop on unexpected effects without replay. Capture the onboarding data and the approved coworker read and comment grants before checkpoint. With traffic closed, record an exact scoped post-checkpoint revocation with a monotonic policy revision. Keep the other named policies and workspace memberships intact.
+
+Prepare the supported restore decision only after verifying the failed state and current authority. Restore the checkpoint to a fresh database and filestore namespace, keeping the failed source and checkpoint. At verified closed state, compare pages, revisions, comments, Documents and Partners data and the current reconciled authority. Separately review resume. A fresh author session should reopen the restored checklist and linked customer, and the coworker should no longer discover or read the revoked page. Keep later disable, uninstall and source subtraction separate. Review those operations only after obtaining the recovery evidence.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives

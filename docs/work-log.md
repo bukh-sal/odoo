@@ -1,3 +1,7 @@
+## 21 November 2026 - installed onboarding author and coworker journey
+
+The author created, wrote and shared a real child checklist. A coworker discovered it, read the saved body and asked a question. The author edited the checklist, restored version 3 as version 5, replied and reopened the linked customer by keyboard. Fresh sessions verified the restored content, discussion and access. Existing pages and policies stayed exact. The next active item is checkpointed system recovery with a current revocation. [Installed walkthrough](meridian-phase3-review.md#installed-onboarding-walkthrough)
+
 ## 21 November 2026 - Pages library context on return
 
 Pages 0.1.21 is installed. Browser Back and the library breadcrumb restore the submitted search and focus on the matching row. Forward opens the same page. A prior installed check exercised fresh results after a named share was revoked while its page was open, and confirmed Back preserves an unsent comment. The final upgrade and walkthrough preserved content, authority and history. [Installed return check](meridian-phase3-review.md#installed-pages-library-return)
