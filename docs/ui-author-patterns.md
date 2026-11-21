@@ -771,3 +771,9 @@ block grip, outline and library/template/home. Use Icon and declared semantic
 names; manifest atoms use underscores (file_text), mapped to the same geometry.
 85 selected glyphs; original66 remain exact. Provenance hashes and unchanged
 ISC/Feather notices retained; no React/runtime package/app ID/editor in core.
+
+### Contextual controls in a writing surface
+
+Pages composes the WebClient popover (`usePopover` from `@web/core/popover/popover_hook`) and Dialog around one searchable list of choices. Use a real toolbar button or the editor's current paragraph as the anchor. The shared positioning supports logical `bottom-start`, viewport fit and RTL. Reuse Dialog when the viewport needs a more stable full-width interaction. The app owns the searchable entries, provider availability and the editor command.
+
+On Escape, return focus to the opener if it still exists. For an in-editor invocation, return to the editor's retained selection. On outside click, let the destination receive focus. Before applying a delayed choice, verify the same editor, document and current editability. Test from a populated page and an empty paragraph, in narrow and native RTL layouts, and verify one real edit survives reload. Keep any test writes in a disposable fixture. [Worked installed example](meridian-phase3-review.md#installed-contextual-block-insertion) and [RTL check](meridian-phase3-review.md#installed-pages-in-arabic-right-to-left-layout).

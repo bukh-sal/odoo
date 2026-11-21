@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages in native RTL
+
+The disposable Pages site ran its normal Arabic locale. The handbook mirrored the library and inspector. Insert, Share, keyboard return and the narrow dialog passed. English and the normal viewport were restored. Recorded the contextual-control pattern in the author guide. [RTL checks and custody](meridian-phase3-review.md#installed-pages-in-arabic-right-to-left-layout)
+
 ## 21 November 2026 - installed contextual Pages block insertion
 
 Pages 0.1.23 uses the shared popover from its toolbar and empty paragraph, with a narrow-screen dialog. The installed comparison verified desktop placement, search, keyboard focus return and one saved Heading 2 after reload. The disposable page is isolated from the original handbook and existing content and authority stayed exact. [Installed insertion and custody](meridian-phase3-review.md#installed-contextual-block-insertion)
