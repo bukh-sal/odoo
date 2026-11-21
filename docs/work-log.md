@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Documents browse and exact version return
+
+Documents 0.1.15 puts search and files in the main workspace and uses Details and Versions in the file inspector. The normal upgrades preserved prior data and access. Two saved test versions proved exact older-version preview across reload, missing-pin refusal, filtered Back and Forward, and narrow Escape focus return. [Installed Documents review](meridian-phase4-plan.md#installed-documents-result)
+
 ## 21 November 2026 - installed Pages in native RTL
 
 The disposable Pages site ran its normal Arabic locale. The handbook mirrored the library and inspector. Insert, Share, keyboard return and the narrow dialog passed. English and the normal viewport were restored. Recorded the contextual-control pattern in the author guide. [RTL checks and custody](meridian-phase3-review.md#installed-pages-in-arabic-right-to-left-layout)
