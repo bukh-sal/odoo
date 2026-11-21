@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Workboard task-sheet return
+
+Two normal Workboard upgrades fixed the lost Forward entry and focus after closing a history-restored task. The 620-pixel sheet brings the connected customer and exact pinned file into the first desktop screen. Verified keyboard return on board and narrow list and exact business and authority custody. [Installed Workboard result](meridian-phase4-plan.md#installed-workboard-result)
+
 ## 21 November 2026 - installed Taskfiles pin and workspace review
 
 On a separate six-app site the operator opened a related task from Juniper Works, attached and previewed version 1, reviewed version 2, and returned to the same customer. Scoped file access denial hid the link and filename. Exact restoration preserved the pin and review. Both file hashes, the task revision and the three protected target records matched. [Installed Taskfiles result](meridian-phase4-plan.md#installed-taskfiles-result)
