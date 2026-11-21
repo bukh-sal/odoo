@@ -1,3 +1,7 @@
+## 21 November 2026 - original comparison captures and current paging baseline
+
+Recovered 15 original browser captures from their recorded tool results and verified their dimensions and hashes. At native 100% on generation 18, Partners paged in both directions with the keyboard and showed the long name on page two. The fixture rows, earlier business and authority rows and original event history remained exact. Both tabs are prepared for the actual 200% check. [Exit evidence reconciliation](meridian-phase5-plan.md#exit-evidence-reconciliation)
+
 ## 21 November 2026 - installed Pages focus and exact native zoom fixtures
 
 Pages 0.1.26 returned focus to the collapsed Page panel toggle from desktop Outline and narrow Comments. The same scope retained exact business and authority rows. Eleven named synthetic partners were created in empty Reference B for the two-page native zoom check. Their rows and events are separate from the original customer data. The archive comparison linked the unchanged backend and policy inputs to the earlier 0.1.24 lifecycle run. Actual native 200% in both applications is pending. [Installed focus and native zoom setup](meridian-phase5-plan.md#generation-18-panel-close-and-native-zoom-setup)

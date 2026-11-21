@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748 and normal full removal and empty Home passed on port 18749. Generation 16 verified the populated workflows. Generation 17 verified Pages typography, narrow Insert and Share. Generation 18 verified Pages panel-close focus on desktop and at 390 CSS pixels. The current Partners paging fixture and saved Pages handoff are ready on port 18745 for actual native 200%. Browser zoom remains the open accessibility gate. [Current qualification and exact setup](meridian-phase5-plan.md#generation-18-panel-close-and-native-zoom-setup)
+**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748 and normal full removal and empty Home passed on port 18749. The 15 original browser captures are indexed locally. On generation 18, Pages panel-close focus passed and the Partners paging fixture passed at native 100%. Both prepared port 18745 tabs still need actual native 200%, followed by exact fixture closeout. [Current exit evidence and remaining checks](meridian-phase5-plan.md#exit-evidence-reconciliation)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
