@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages focus and exact native zoom fixtures
+
+Pages 0.1.26 returned focus to the collapsed Page panel toggle from desktop Outline and narrow Comments. The same scope retained exact business and authority rows. Eleven named synthetic partners were created in empty Reference B for the two-page native zoom check. Their rows and events are separate from the original customer data. The archive comparison linked the unchanged backend and policy inputs to the earlier 0.1.24 lifecycle run. Actual native 200% in both applications is pending. [Installed focus and native zoom setup](meridian-phase5-plan.md#generation-18-panel-close-and-native-zoom-setup)
+
 ## 21 November 2026 - installed Pages typography and collaboration focus
 
 Generation 17 used loaded Geist for the saved handoff title and inspector. Narrow Insert and Share remained reachable and returned focus to their trigger. Closing the collaboration panel moved focus to the document body. Pages 0.1.26 routes that close action back to the persistent Page panel toggle, preserving the comment draft. The exact upgrade completed at generation 18, and all 484 JavaScript tests passed. The installed Close recheck and actual native 200% remain open. [Installed typography and panel finding](meridian-phase5-plan.md#generation-17-browser-check-and-collaboration-focus)
