@@ -130,7 +130,7 @@
     }
 }
 .mp-app-picker-menu.o-dropdown--menu {
-    width: min(254px, calc(100vw - 16px)); min-width: 0; padding: 4px;
+    width: 254px; max-width: calc(100vw - 16px); min-width: 0; padding: 4px;
     border-color: var(--mp-ui-divider); border-radius: var(--mp-ui-radius-card);
 }
 .mp-app-chooser {
