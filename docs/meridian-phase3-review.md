@@ -196,3 +196,13 @@ leave warning no longer calls it unresolved.59Node/31Python pass. New editor
 440114B/91e0cd00; worker482599B; same43licensed packages. At this checkpoint the 0.1.7 install was pending.
 The upgrade subsequently completed. Its receipt and the next installed workflow check are indexed by [implementation status](implementation-status.md). Organization/links/providers/recovery/lifecycle,
 phase2native200/4/5 remain. No retry of old operations/source injection/cleanup.
+
+## Installed Pages Home and editor comparison
+
+On 21 November, Meridian and installed Pages matched at 1400 by 893 CSS pixels and 100% browser zoom. The shell and editor paper started at comparable positions. The Pages breadcrumb row was about 9 pixels taller and its cover ended 12 pixels lower. The toolbar wrapped onto a second row, leaving Redo and Organize blocks by themselves. Pages Home put a second search above pinned work. Its first pinned section began about 44 pixels lower than the reference and the recent list was formatted as a library table.
+
+The normal Pages 0.1.15 upgrade reached generation 22 on the disposable site. The installed toolbar is now 38 pixels tall on one row at 1400 CSS pixels, with all 16 controls. At 700 CSS pixels it uses two rows and the page has no horizontal overflow. Text style and alignment still have readable labels and keyboard focus. The Documents copy dialog gives a saved-page reassurance and keeps the same transfer recovery choices. That wording passed the actual Owl dialog test. The installed browser check created no new copy.
+
+In the installed editor, an existing saved link began below the 620-pixel viewport without a resolved destination. Tab reached the reference and Enter opened the correct page. Browser Back returned to the source heading. Opening the native customer with Enter and closing that tab preserved the original link focus in the handbook. A source regression exercised focus-triggered lazy lookup and focus fallback after access revocation. The normal upgrade preserved the checked data exactly. The browser walkthrough only updated the active reader's recent Pages preference. The five pages, 75 revisions, 89 receipts, two comments, five resource policies and the saved Documents file and version remained exact.
+
+Next, use compact pinned cards and readable recent rows on Pages Home. Keep accessible full-library search and pagination available through All pages. Verify the empty and populated states and a keyboard route from Home to an existing page. The broader Phase 3 visual and lifecycle exits remain open.

@@ -1,3 +1,7 @@
+## 21 November 2026 - Pages editor keyboard and layout
+
+The installed Pages 0.1.15 editor keeps all 16 writing controls on one row at the matched desktop width and wraps at narrow width. Keyboard navigation reached an existing below-fold page reference, opened the correct page and returned via history. Closing a linked native customer tab returned focus to its link in the same saved handbook. The upgrade preserved data and access. The installed walkthrough only changed the normal recent Pages preference. The next check is a more useful Pages Home. [Installed comparison](meridian-phase3-review.md#installed-pages-home-and-editor-comparison)
+
 ## 21 November 2026 - Storage copy and lost-response recovery
 
 The installed Pages handoff saved an exact JSON snapshot in Documents. The browser recovered the receipt after the successful response was dropped and the page reloaded. Restricted and stale source cases refused without a write. The original page and policy were preserved, and a same-key replay produced no duplicate. [Storage handoff evidence](meridian-phase3-authoring-plan.md#installed-storage-handoff)
