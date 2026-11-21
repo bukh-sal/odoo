@@ -1,3 +1,7 @@
+## 21 November 2026 - Pages Home and library navigation
+
+Pages 0.1.16 is installed. Pinned pages, recent updates and real workspace templates now lead Home. The browser verified the keyboard route to the saved checklist, the template dialog, full-library search and clear, and the empty second workspace. Home had no horizontal overflow at 700 CSS pixels. The upgrade preserved data and access. [Installed Home comparison](meridian-phase3-review.md#pages-home-installed)
+
 ## 21 November 2026 - Pages editor keyboard and layout
 
 The installed Pages 0.1.15 editor keeps all 16 writing controls on one row at the matched desktop width and wraps at narrow width. Keyboard navigation reached an existing below-fold page reference, opened the correct page and returned via history. Closing a linked native customer tab returned focus to its link in the same saved handbook. The upgrade preserved data and access. The installed walkthrough only changed the normal recent Pages preference. The next check is a more useful Pages Home. [Installed comparison](meridian-phase3-review.md#installed-pages-home-and-editor-comparison)
