@@ -169,3 +169,18 @@ leave warning no longer calls it unresolved.59Node/31Python pass. New editor
 440114B/91e0cd00; worker482599B; same43licensed packages. At this checkpoint the 0.1.7 install was pending.
 The upgrade subsequently completed. Its receipt and the next installed workflow check are indexed by [implementation status](implementation-status.md). Organization/links/providers/recovery/lifecycle,
 phase2native200/4/5 remain. No retry of old operations/source injection/cleanup.
+
+
+## Installed round trip and handbook move
+
+On 21 November the browser exported First-week check-in at revision 2. Its JSON matched the persisted saved body exactly. Pages 0.1.7 refused the Unicode title before sending a request because Fetch could not represent a raw em dash in the binary metadata header. The original submission and downloaded bytes were reconciled against an unchanged database before closing the dialog. Pages 0.1.8 ASCII-escapes Unicode in header JSON and preserves the decoded title and original body. It was upgraded against the identical core 0.2.59 so the import isolated the app change.
+
+On 0.1.8 the import created one separate page with the exact body and its own policy. Its checklist edit added exactly one save revision and survived reload with the table and guide link intact. The move put the copy under Team handbook at revision 3. The move added one update receipt and retained the same body and policy. The corresponding source, existing documents, earlier revisions, comments and resource grants stayed exact.
+
+Reopening the moved page initially exposed a shared navigation crash. When sibling rows contained Icon components, the pinned Owl static recursive template stub lost their distinct component keys. Resolving the recursive call at render time fixed the actual mounted reproduction. A normal core 0.2.61 operation retained the exact Pages 0.1.8 archive and the existing handbook. The in-app browser reopened the already-moved page, showed both child links and switched between the siblings. Read-only reconciliation verified no business or authority write from reopening.
+
+At matched 1400 × 893 and DPR 1, reference and live editor columns were both 696 px wide and their left edges were within 2 px. The live toolbar wrapped at desktop width and the reference grouped its tools in one row. The comparison used a reference page with a cover and a live page without one. Review the toolbar and sidebar action placement with matched cover states during final visual work.
+
+### Next authoring check
+
+Use the two installed handbook children as the first internal-link fixture. The app already validates a Page Reference node containing only a destination UUID. Implement an accessible current-readable destination picker and render a resolved title only after current access is confirmed. Following a reference should use ordinary Pages navigation and preserve the editor's leave protection. Verify save and reopen, follow and return by keyboard, and a newly denied destination on fresh access. Preserve the source page, provider policy, and page history outside the exact test edits.
