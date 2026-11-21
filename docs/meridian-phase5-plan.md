@@ -10,6 +10,8 @@ M-05 starts with the installed six-app composition on port 18745 at generation 1
 
 ## Finish the browser and author checks
 
+Prioritize the full-width desktop workflows. On the exact current release, compare the saved Pages handoff and Share panel at matched desktop dimensions, then reconcile the customer journey and the author examples. Preserve the recorded narrow-window and mobile-width behavior. Native 200% remains an open accessibility check. Take it when the preview is available at that setting and keep desktop work moving in the meantime.
+
 Reconcile open findings before claiming Phase 2 and Phase 3. For Partners, verify actual 200% browser zoom on an appropriate owned fixture, using viewport and protocol measurements to distinguish native zoom from responsive emulation. Exercise maximum list scroll and the full footer, page navigation, the deepest editable field and discard, and the navigation icon identified in the open review. For Pages, verify the editor, toolbar and collaboration side rail at actual 200% and reconcile the remaining keyboard, contrast, RTL and reduced-motion receipts against their exact versions. Responsive checks are useful supplementary evidence. If the browser exposes no way to set native zoom, continue the independent qualification work and leave those two native checks open until they can be observed. Keep the reference at its normal comparison zoom.
 
 Use the installed Workboard recipe and the Pages native-versus-custom split as worked author examples. Show where the common frame, components and tokens are declared, where the domain provider owns actions and permissions, and how an app can use a distinct editor or task reader inside the same shell. Record the normal native component configuration and the custom consumer API, along with the minimum exact combinations verified here.
@@ -84,6 +86,8 @@ The owned Reference B workspace on port 18745 was empty before 11 synthetic orga
 At native 200%, use Partners to expose the complete footer at maximum table scroll, advance to the second page by keyboard, reach the last Notes field in a create draft and discard it. Verify the heading and focus after discard and compare against the recorded fixture rows. In Pages, exercise the toolbar, Share, Comments and panel close on the saved handoff and verify reachable controls, preserved links and focus return. Restore the preview settings after separate captures. Archive only the recorded synthetic Partners fixtures after their checks and verify that the earlier rows remain exact.
 
 At native 100%, the prepared generation 18 Partners tab displayed records 1–10 of 11 and reported the footer at CSS y635–696 in the 720-pixel viewport. Next and Previous worked by keyboard, the second page displayed the long-name organization, and the tab returned to page one with ten rows selected. All 11 fixture rows kept revision 1. The three earlier partner rows, 23 original outbox events, other business rows and authority stayed exact. Both prepared tabs still reported zoom and scale 1. This baseline verifies the fixture and provides the before measurement for the native 200% run.
+
+At a full-width 1400 by 893 desktop viewport on generation 18, the 36-pixel Partners navigation toggle exposed its collapse label and expanded state. The rail and directory SVGs were decorative. All partners announced the current page, and Tab reached it from the toggle with a visible focus outline.
 
 ### Exact Pages 0.1.26 removal
 

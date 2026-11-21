@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748. The exact Pages 0.1.26 combination passed full removal and the empty Home browser check on port 18750. The browser captures are indexed locally. On generation 18, Pages panel-close focus passed and the Partners paging fixture passed at native 100%. Both prepared port 18745 tabs still need actual native 200%, followed by exact fixture closeout. [Current exit evidence and remaining checks](meridian-phase5-plan.md#exit-evidence-reconciliation)
+**M-05 | Finish desktop qualification on the exact release.** Start with the current Pages editor and Share comparison against Meridian at matched full-width desktop settings. Then review the installed customer workflow and address any issue that materially affects the work. Controlled recovery passed on port 18748. Full removal and empty Home passed on the exact Pages 0.1.26 combination on port 18750. The native 200% checks remain recorded as a lower-priority accessibility item. [Current exit evidence and remaining checks](meridian-phase5-plan.md#exit-evidence-reconciliation)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
