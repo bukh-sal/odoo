@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Taskfiles pin and workspace review
+
+On a separate six-app site the operator opened a related task from Juniper Works, attached and previewed version 1, reviewed version 2, and returned to the same customer. Scoped file access denial hid the link and filename. Exact restoration preserved the pin and review. Both file hashes, the task revision and the three protected target records matched. [Installed Taskfiles result](meridian-phase4-plan.md#installed-taskfiles-result)
+
 ## 21 November 2026 - installed Documents browse and exact version return
 
 Documents 0.1.15 puts search and files in the main workspace and uses Details and Versions in the file inspector. The normal upgrades preserved prior data and access. Two saved test versions proved exact older-version preview across reload, missing-pin refusal, filtered Back and Forward, and narrow Escape focus return. [Installed Documents review](meridian-phase4-plan.md#installed-documents-result)

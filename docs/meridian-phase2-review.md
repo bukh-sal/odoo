@@ -114,3 +114,8 @@ Fresh after200-058-01 readonly proof confirms18partners21events/all main10 and
 empty9 baseline tables, protected targets/five old private heads exact. Human38
 was outside the current browser session/unavailable and untouched. Reference39/
 48 retained. Phase2 remains unaccepted; this supersedes the pending-zoom notes.
+
+
+## DevTools desktop reflow supplement
+
+On port 18740, DevTools applied a 700 by 446 CSS viewport at device pixel ratio 2. The open customer detail had 700 CSS pixels of document width. Chrome reported native page zoom 1. The override was cleared and the preview returned to 1400 by 893. Meridian was left at its existing zoom. This checks detail reflow under equivalent dimensions. M2-V200-01 still requires the complete corrected native sequence under actual browser zoom.
