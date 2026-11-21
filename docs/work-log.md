@@ -1,3 +1,7 @@
+## 21 November 2026 - exact removal Home and native utilities
+
+On port 18750 generation 4, keyboard entry reached app-free Home. The launcher listed no apps. Native Preferences opened and closed without edits, and My background jobs showed no records in the same workspace. Captured the desktop result and measured no page-level horizontal overflow at an emulated 390 CSS pixels. Cleared the override and verified the installed target pin. The populated Partners and Pages tabs both still measured native 100%. [Qualification details](meridian-phase5-plan.md#exact-pages-0126-removal)
+
 ## 21 November 2026 - exact six-app removal with Pages 0.1.26
 
 Installed the exact current six-app combination on the separate disposable site on port 18750. Verified the saved synthetic customer and Pages draft without replay after a fixture verifier error. Normal native uninstall retained both records in the verified checkpoint. Normal source removal reached generation 4, with eight core addons, zero app archives, scopes or bindings, and HTTP 404 on all six app contexts. The final layer audit and protected target checks passed. Both populated previews still measured native 100%, and the new empty Home browser check remains open. [Qualification details](meridian-phase5-plan.md#exact-pages-0126-removal)
