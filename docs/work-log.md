@@ -1,3 +1,7 @@
+## 21 November 2026 - current-readable internal Pages links
+
+Installed Pages 0.1.9 added an internal link from the imported checklist to its handbook sibling. The link persisted once, followed by keyboard and returned through Back. Normal sharing revocation made the stale link unavailable without leaving the source. The restored grant brought back the same link. See the [installed reference evidence](meridian-phase3-authoring-plan.md#installed-internal-page-references).
+
 ## 21 November 2026 - installed Pages JSON transfer and handbook navigation
 
 Pages 0.1.8 fixed Unicode metadata in binary uploads. The restored site exported a saved revision, imported one independent copy, and persisted a separate checklist edit. The copy moved under Team handbook without changing sharing. The move exposed a shared nested-navigation crash, fixed and verified after a normal core 0.2.61 upgrade. Browser reopening and sibling navigation changed no business or authority rows. The [authoring plan](meridian-phase3-authoring-plan.md#installed-round-trip-and-handbook-move) records the next internal reference check.

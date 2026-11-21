@@ -184,3 +184,16 @@ At matched 1400 × 893 and DPR 1, reference and live editor columns were both 69
 ### Next authoring check
 
 Use the two installed handbook children as the first internal-link fixture. The app already validates a Page Reference node containing only a destination UUID. Implement an accessible current-readable destination picker and render a resolved title only after current access is confirmed. Following a reference should use ordinary Pages navigation and preserve the editor's leave protection. Verify save and reopen, follow and return by keyboard, and a newly denied destination on fresh access. Preserve the source page, provider policy, and page history outside the exact test edits.
+
+
+## Installed internal page references
+
+Pages 0.1.9 reuses the existing paginated page picker. In link mode it offers currently readable pages, including read-only destinations. Move mode still requires edit access. The editor stores a destination UUID and its ordinary block identity. It resolves the title only through the Pages read service, refreshes visible references when focus returns, and obtains current destination content before following in the same tab. The existing leave decision still applies to drafts.
+
+On the installed site the operator added one reference from the moved First-week check-in at revision 3 to its sibling Your first week. The checklist reopened at revision 4. Enter followed the link and browser Back returned to the checklist. Read-only reconciliation verified one save receipt, one added ID-only node and exact other document data.
+
+The synthetic collaborator could read and follow the reference. The owner removed the destination's member read capability via normal Share. Activating the previously visible reference stayed on the source and replaced its title and href with an unavailable label. A fresh load showed no destination title. The direct current-actor read returned 404 without metadata. Restoring the exact member capability made the same link usable again. Both Share receipts remain auditable. The source and destination bodies and all unrelated authority were preserved.
+
+### Next authoring check
+
+Use the existing reference to qualify a backlink on Your first week. Find relationships from the current readable source heads so historic revisions, drafts and hidden titles stay out of the results. Bound the result list and exercise the reverse permission case. Keep the typed reference format and the ordinary forward link usable during the change. Then qualify sibling ordering and the optional provider workflows.

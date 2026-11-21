@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-04 | Use a customer record alone and across apps.** The [connected customer journey](meridian-connected-customer-plan.md#return-verified-on-customer-work-0112) passed. Pages 0.1.8 and core 0.2.61 verified the [JSON round trip, independent edit and handbook move](meridian-phase3-authoring-plan.md#installed-round-trip-and-handbook-move). Next, make a current-readable internal page reference useful. Start from the moved checklist and link to its existing handbook sibling through a picker. Follow the link and return in context. Verify that lost access hides the target title and prevents opening. Continue with sibling ordering and external providers after this case.
+**M-04 | Use a customer record alone and across apps.** The [connected customer journey](meridian-connected-customer-plan.md#return-verified-on-customer-work-0112), [JSON round trip and handbook move](meridian-phase3-authoring-plan.md#installed-round-trip-and-handbook-move), and [installed internal links](meridian-phase3-authoring-plan.md#installed-internal-page-references) pass. Next, add backlinks based on current readable heads. Use the two installed handbook children to prove the destination finds the existing source and suppresses it when source read access is removed. Sibling ordering and external providers follow.
 
 **M-03 passed as the second-app reuse slice.** Workboard 0.2.20 kept the prior data through normal upgrade. On a populated board its title aligned with Meridian at matched light 1280 × 720. The stage selector stayed usable by keyboard and the move persisted. Confirmed a shared border style reaches native Partners and Workboard. The wider phase 4 adoption remains open. Review focus after a cross-column move during accessibility qualification.
 
@@ -34,7 +34,7 @@ For each large section, write its detailed implementation plan when that section
 | --- | --- | --- |
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
 | 2. Native workflows | In progress. Footer and keyboard reach passed at simulated reduced width. Native zoom confirmation of M2-V200-01 and paired scenes remain open. | [Native observations](meridian-phase2-review.md) |
-| 3. Independent Pages app | In progress. Sharing, comments, revision restore, template copy, conflict recovery, JSON round trip and handbook move have installed evidence. Internal references, ordering, external providers and remaining visual scenes are open. | [Pages review](meridian-phase3-review.md) and [authoring plan](meridian-phase3-authoring-plan.md) |
+| 3. Independent Pages app | In progress. Sharing, comments, revision restore, template copy, conflict recovery, JSON round trip, handbook move and current-authorized internal links have installed evidence. Backlinks, ordering, external providers and remaining visual scenes are open. | [Pages review](meridian-phase3-review.md) and [authoring plan](meridian-phase3-authoring-plan.md) |
 | 4. Cross-app adoption | Open. Workboard reuse and the connected customer journey passed their installed checks. Remaining app adoption and paired scenes are open. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
@@ -42,7 +42,7 @@ For each large section, write its detailed implementation plan when that section
 
 ## Evidence and maintenance
 
-21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site now runs core 0.2.61 from `c4cdb9461e9` and Pages 0.1.8 at generation 12. The local capsule identifies the active target and its private evidence. The historical gate ledger records the R1 spec digest, environment, locks, prior acceptance and exclusions. Local evidence and private app sources stay local.
+21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61 and Pages 0.1.9 at generation 13. The local capsule identifies the active target and its private evidence.
 
 When a workflow exposes a limitation, record the user impact, the component that owns it and the reason to fix or retain it. Keep domain behavior in the app. Introduce a shared primitive when reuse or a platform guarantee such as current access requires it. Use an installed counterexample to decide.
 
