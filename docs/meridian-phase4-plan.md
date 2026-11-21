@@ -131,3 +131,17 @@ Reconcile the remaining Phase 4 scene coverage on the current installed composit
 | Workspace Home and personal utilities | [Populated and app-free Home](#installed-workspace-home-result) | Inspect preferences and job-history presentation through the inherited-template review. Account-level and operator administration use different authority boundaries. |
 
 Use the [app author patterns](ui-author-patterns.md) to document where consumers use shared components and where a specific interaction belongs to the app. Keep the walkthrough, matched scenes and lifecycle cohorts distinct in the exit review.
+
+### Installed native audit and next correction
+
+Generation 10 confirmed that a valid new Partners draft was saved when the user opened Workspace Home. The Partners controller delegates to the native form's save-on-leave behavior. Two synthetic attempts produced two unsolicited records. Keep those identities in the evidence and archive them through the normal Partners action once the fixed build is verified.
+
+Make full-page Partners drafts explicit. Keep the existing Save and Discard commands and optional record section guards. Use the shared confirmation dialog on action navigation, record paging or starting a different draft. Keeping the draft, Escape and closing the dialog must retain the record and produce no write. Explicitly discarding can continue the requested navigation. A hidden browser tab must retain its draft without saving. Use the browser's ordinary unload warning for a dirty form. Leave other native consumers on their existing policy. Qualify the next Partners-only candidate with the exact owned target and confirm no new Partners row or event when a filled draft is kept or discarded. Include the explicit Save path and existing revision and access checks.
+
+| Scene | Observed result | Next disposition |
+| --- | --- | --- |
+| Table selection and action menu | Space selected Juniper Works. The action menu exposed only the installed Duplicate action and Arrow Down reached it. Escape returned to the trigger. The header and row checkboxes have empty labels and Clear selection leaves focus on the document. | Give the shared list renderer contextual checkbox names and return focus after clearing selection. Partners intentionally excludes bulk archive because each archive needs the record's current revision. |
+| Required field | Saving a blank draft focused Name and set `aria-invalid`. The live alert said “Missing required fields.” Meridian names the missing field in its create dialog. | Keep the native invalid-field focus and evaluate field-specific feedback in the shared form. |
+| Personal preferences | My Preferences opened the real profile and locale form. Discard closed it without edits but put focus on the document. Email and phone appeared as icon-only headings, and the avatar actions used inherited glyphs. | Use visible field labels and shared icons, and return focus to the account trigger. Meridian's profile menu and workspace settings are separate surfaces. Keep personal preferences separate from operator administration. |
+
+The first correction addresses the unexpected write. Keep the other findings open for the shared native slice. Browser observations and screenshots are in the private `meridian-native-scenes063-01` directory.
