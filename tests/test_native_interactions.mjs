@@ -5,6 +5,28 @@ import {readFile} from 'node:fs/promises';
 const source=await readFile(new URL('../framework_addons/mp_shell/static/src/native_interactions.js',import.meta.url),'utf8');
 const {NativeInteractions}=await import('data:text/javascript;base64,'+Buffer.from(source).toString('base64'));
 
+test('native validation names a single visible field and keeps generic feedback for multiple fields', async () => {
+    const source = await readFile(new URL('../framework_addons/web/static/src/model/relational_model/record.js', import.meta.url), 'utf8');
+    const method = source.match(/^    _displayInvalidFieldNotification\([^]*?^    }/m)[0];
+    const Record = new Function('_t', 'return class {'+method+'}')((text,value)=>text.replace('%s',value));
+    const record = new Record();
+    record._invalidFields = new Set(['name']);
+    record._unsetRequiredFields = new Set(['name']);
+    record.activeFields = {name:{}};
+    record.fields = {name:{string:'Name'}};
+    record._isInvisible = () => false;
+    record.model = {notification:{add:(message,options)=>[message,options.type]}};
+    const notify = () => record._displayInvalidFieldNotification();
+    assert.deepEqual(notify(), ['Complete Name before saving.', 'danger']);
+    record._unsetRequiredFields.clear();
+    assert.deepEqual(notify(), ['Check Name before saving.', 'danger']);
+    record._isInvisible = () => true;
+    assert.deepEqual(notify(), ['Check the highlighted fields before saving.', 'danger']);
+    record._invalidFields.add('hidden');
+    record._unsetRequiredFields = new Set(record._invalidFields);
+    assert.deepEqual(notify(), ['Missing required fields', 'danger']);
+});
+
 function fixture() {
     const dialogs=[],notices=[],commands=[];
     const dialog={add:(Component,props,options)=>{

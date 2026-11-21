@@ -81,15 +81,26 @@ function separator() {
     };
 }
 
-export function preferencesItem(env) {
+export function preferencesItem(env, { getReturnFocus } = {}) {
     return {
         type: "item",
         id: "preferences",
         description: _t("My Preferences"),
         callback: async function () {
+            const trigger = getReturnFocus?.();
             const actionDescription = await env.services.orm.call("res.users", "action_get");
             actionDescription.res_id = user.userId;
-            env.services.action.doAction(actionDescription);
+            return env.services.action.doAction(actionDescription, {
+                onClose: () => {
+                    // The action invokes onClose before its dialog is removed.
+                    browser.requestAnimationFrame(() => browser.requestAnimationFrame(() => {
+                        if (trigger?.isConnected && trigger.getClientRects().length &&
+                            trigger.ownerDocument.activeElement === trigger.ownerDocument.body) {
+                            trigger.focus();
+                        }
+                    }));
+                },
+            });
         },
         sequence: 50,
     };

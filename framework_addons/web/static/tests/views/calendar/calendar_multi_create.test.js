@@ -807,6 +807,7 @@ test("multi_create: avoid trigger add/del event on specific element", async () =
 
 test.tags("desktop");
 test("multi_create: test required attribute in form", async () => {
+    Event._fields.name.string = "Name";
     patchWithCleanup(notificationService, {
         start: () => ({
             add: (message) => {
@@ -833,7 +834,7 @@ test("multi_create: test required attribute in form", async () => {
     await multiCreateClickAddButton();
     await multiCreatePopoverClickAddButton();
     expect(".o_multi_create_popover .o_form_view [name='name']").toHaveClass("o_required_modifier");
-    expect.verifySteps(["Missing required fields"]);
+    expect.verifySteps(["Complete Name before saving."]);
 
     const { drop: dropOk } = await contains(".fc-day[data-date='2019-03-04']").drag();
     await animationFrame();

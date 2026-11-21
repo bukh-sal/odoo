@@ -8,7 +8,7 @@ import { session } from "@web/session";
 import { Icon } from "@web/interface/icon";
 import { _t } from "@web/core/l10n/translation";
 
-import { Component } from "@odoo/owl";
+import { Component, useRef } from "@odoo/owl";
 import { imageUrl } from "@web/core/utils/urls";
 
 const userMenuRegistry = registry.category("user_menuitems");
@@ -19,6 +19,7 @@ export class UserMenu extends Component {
     static props = {};
 
     setup() {
+        this.accountTrigger = useRef("accountTrigger");
         this.userName = user.name;
         this.userLogin = user.login;
         this.dbName = session.db;
@@ -31,7 +32,7 @@ export class UserMenu extends Component {
     getElements() {
         const sortedItems = userMenuRegistry
             .getAll()
-            .map((element) => element(this.env))
+            .map((element) => element(this.env, { getReturnFocus: () => this.accountTrigger.el }))
             .filter((element) => (element.show ? element.show() : true))
             .sort((x, y) => {
                 const xSeq = x.sequence ? x.sequence : 100;

@@ -657,7 +657,19 @@ export class Record extends DataPoint {
     }
 
     _displayInvalidFieldNotification() {
-        return this.model.notification.add(_t("Missing required fields"), { type: "danger" });
+        let message = this._unsetRequiredFields.size === this._invalidFields.size
+            ? _t("Missing required fields")
+            : _t("Check the highlighted fields before saving.");
+        if (this._invalidFields.size === 1) {
+            const [name] = this._invalidFields;
+            const label = this.fields[name]?.string;
+            if (this.activeFields[name] && !this._isInvisible(name) && typeof label === "string" && label.trim()) {
+                message = this._unsetRequiredFields.has(name)
+                    ? _t("Complete %s before saving.", label)
+                    : _t("Check %s before saving.", label);
+            }
+        }
+        return this.model.notification.add(message, { type: "danger" });
     }
 
     _formatServerValue(fieldType, value) {

@@ -6,6 +6,7 @@ import {
     isMobileOS,
 } from "@web/core/browser/feature_detection";
 import { _t } from "@web/core/l10n/translation";
+import { Icon } from "@web/interface/icon";
 import { registry } from "@web/core/registry";
 import { useService } from "@web/core/utils/hooks";
 import { imageUrl } from "@web/core/utils/urls";
@@ -31,6 +32,7 @@ export class ImageField extends Component {
     static template = "web.ImageField";
     static components = {
         FileUploader,
+        Icon,
     };
     static props = {
         ...standardFieldProps,

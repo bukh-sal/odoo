@@ -6116,7 +6116,7 @@ test("delete the last record (without previous action)", async () => {
 });
 
 test(`empty required fields cannot be saved`, async () => {
-    Partner._fields.foo = fields.Char({ required: true });
+    Partner._fields.foo = fields.Char({ required: true, string: "Foo" });
 
     await mountView({
         resModel: "partner",
@@ -6127,7 +6127,7 @@ test(`empty required fields cannot be saved`, async () => {
     expect(`label.o_form_label`).toHaveClass("o_field_invalid");
     expect(`.o_field_widget[name=foo]`).toHaveClass("o_field_invalid");
     expect(`.o_notification`).toHaveCount(1);
-    expect(`.o_notification_content`).toHaveText("Missing required fields");
+    expect(`.o_notification_content`).toHaveText("Complete Foo before saving.");
     expect(`.o_notification_bar`).toHaveClass("bg-danger");
 
     await contains(`.o_field_widget[name=foo] input`).edit("tralala");
@@ -12601,7 +12601,7 @@ test(`an empty json object does not pass the required check`, async () => {
     mockService("notification", {
         add(message, params) {
             expect.step("notification");
-            expect(message).toBe("Missing required fields");
+            expect(message).toBe("Complete json_field before saving.");
             expect(params).toEqual({ type: "danger" });
         },
     });
@@ -12999,6 +12999,7 @@ test("attach_document widget also works inside a dropdown", async () => {
 });
 
 test(`do not perform button action for records with invalid datas`, async () => {
+    Partner._fields.foo = fields.Char({ string: "Foo" });
     mockService("action", {
         doActionButton(params) {
             expect.step("Perform Action");
@@ -13046,7 +13047,7 @@ test(`do not perform button action for records with invalid datas`, async () => 
     // the action should not be called thanks to the `_checkValidity`
     expect.verifySteps([
         "Check/prepare record datas",
-        "Pop Up: Invalid Field: Missing required fields",
+        "Pop Up: Invalid Field: Complete Foo before saving.",
     ]);
     // Edit the required field
     await contains(`.o_input`).edit("Foo Value");

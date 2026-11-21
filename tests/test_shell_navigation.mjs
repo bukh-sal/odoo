@@ -156,17 +156,41 @@ test('native sidebar follows service breakpoint changes and retains desktop pref
 });
 
 async function appearanceFixture({dark=false,canLeave=true}={}) {
-    const entries = new Map(), calls=[];
+    const entries = new Map(), calls=[], frames=[];
     await load('../framework_addons/web/static/src/webclient/user_menu/user_menu_items.js', {
         Component:class{}, markup:strings=>strings.join(''), isMacOS:()=>false, _t:value=>value,
-        rpc:()=>{}, user:{}, session:{},
+        rpc:()=>{}, user:{userId:17}, session:{},
         registry:{category:()=>({add(key,value){entries.set(key,value);return this;}})},
         cookie:{get:()=>dark?'dark':undefined,set:(...args)=>calls.push(['cookie',...args])},
         clearUncommittedChanges:async()=>{calls.push(['leave']);return canLeave;},
-        browser:{location:{reload:()=>calls.push(['reload'])}},
+        browser:{location:{reload:()=>calls.push(['reload'])},requestAnimationFrame:callback=>frames.push(callback)},
     });
-    return {entries,calls};
+    return {entries,calls,frames};
 }
+
+test('native preferences returns focus after its dialog unmounts, without overriding a new focus target',async()=>{
+    const f=await appearanceFixture();
+    const doc={body:{}};
+    let focused=0, close;
+    const trigger={isConnected:true, ownerDocument:doc, getClientRects:()=>[{}], focus:()=>focused++};
+    const description={type:'ir.actions.act_window',target:'new'};
+    const env={services:{
+        orm:{call:async (...args)=>{assert.deepEqual(args,['res.users','action_get']);return description;}},
+        action:{doAction:(action,options)=>{assert.equal(action.res_id,17);close=options.onClose;}},
+    }};
+    const item=f.entries.get('preferences')(env,{getReturnFocus:()=>trigger});
+    await item.callback();
+    close();
+    f.frames.shift()();
+    doc.activeElement=doc.body;
+    f.frames.shift()();
+    assert.equal(focused,1);
+    close();
+    f.frames.shift()();
+    doc.activeElement={};
+    f.frames.shift()();
+    assert.equal(focused,1);
+});
 
 test('appearance change respects the existing leave guard before cookie or reload',async()=>{
     const f=await appearanceFixture({canLeave:false});

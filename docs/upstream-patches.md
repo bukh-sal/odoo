@@ -463,3 +463,7 @@ The 0.2.62 asset preparation exposed an older Sass compiler limitation with mixe
 ## Native collection selection
 
 Core 0.2.64 adds contextual accessible names to the native list selectors and exposes a partially selected page on the header checkbox. The list controller restores focus to the owning collection when its selection toolbar closes. The shared checkbox accepts an optional name, and the selection toolbar's optional focus callback leaves existing non-list consumers on their current behavior.
+
+## Native validation and personal preferences
+
+Core 0.2.65 names a single visible field in the native validation notification. It retains native form validation and focus handling. My Preferences uses an inherited native form view for visible contact labels and returns focus to the account trigger when the dialog closes and focus would otherwise fall to the document. The shared image widget uses the existing edit and remove glyphs. Existing personal permissions, fields and security actions keep their native definitions.

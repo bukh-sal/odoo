@@ -1625,6 +1625,7 @@ test(`save a record with an invisible required field`, async () => {
 test.tags("desktop");
 test("multi_edit: edit a required field with invalid value", async () => {
     Foo._fields.foo.required = true;
+    Foo._fields.foo.string = "Foo";
 
     stepAllNetworkCalls();
 
@@ -1653,7 +1654,7 @@ test("multi_edit: edit a required field with invalid value", async () => {
     await contains(`.o_field_widget[name=foo] input`).clear();
 
     expect(`.o_notification`).toHaveCount(1);
-    expect(`.o_notification`).toHaveText("Missing required fields");
+    expect(`.o_notification`).toHaveText("Complete Foo before saving.");
     expect(`.o_data_row:eq(0) .o_data_cell[name='foo']`).toHaveText("yop");
     expect(`.o_data_row:eq(0)`).toHaveClass("o_data_row_selected");
     expect(`.o_data_row:eq(0)`).not.toHaveClass("o_selected_row");
@@ -15924,6 +15925,7 @@ test(`Auto save: modify a record and leave action`, async () => {
 });
 
 test(`Auto save: modify a record and leave action (reject)`, async () => {
+    Foo._fields.foo.string = "Foo";
     defineActions([
         {
             id: 1,
@@ -15963,7 +15965,7 @@ test(`Auto save: modify a record and leave action (reject)`, async () => {
     expect(queryAllTexts(`.o_data_cell`)).toEqual(["", "blip", "gnap", "blip"]);
     expect(`.o_selected_row .o_field_widget[name=foo]`).toHaveClass("o_field_invalid");
     expect(`.o_data_row`).toHaveCount(4);
-    expect.verifySteps(["Missing required fields"]);
+    expect.verifySteps(["Complete Foo before saving."]);
 });
 
 test(`Auto save: add a record and change page`, async () => {

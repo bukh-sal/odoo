@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="user_preferences_contact_labels" model="ir.ui.view">
+        <field name="name">res.users.preferences.contact.labels</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form_simple_modif"/>
+        <field name="arch" type="xml">
+            <xpath expr="//h1[field[@name='name']]" position="replace">
+                <div class="mb-2">
+                    <label for="name"/>
+                    <field name="name"/>
+                </div>
+            </xpath>
+            <xpath expr="//h5[@name='h5_email']" position="replace">
+                <div class="mb-2">
+                    <label for="email"/>
+                    <field name="email"/>
+                </div>
+            </xpath>
+            <xpath expr="//h5[@name='h5_phone']" position="replace">
+                <div class="mb-2">
+                    <label for="phone"/>
+                    <field name="phone"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

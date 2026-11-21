@@ -56,7 +56,7 @@ test("html field with required attribute", async () => {
     expect(".o_field_html textarea").toHaveValue("");
 
     await clickSave();
-    expect(queryFirst(".o_notification_content")).toHaveText("Missing required fields");
+    expect(queryFirst(".o_notification_content")).toHaveText("Complete txt before saving.");
 });
 
 test("html fields are correctly rendered (edit)", async () => {

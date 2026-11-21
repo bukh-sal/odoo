@@ -70,6 +70,7 @@ test("radio field on a many2one in a new record", async () => {
 });
 
 test("required radio field on a many2one", async () => {
+    Partner._fields.product_id.string = "Product";
     await mountView({
         type: "form",
         resModel: "partner",
@@ -78,7 +79,7 @@ test("required radio field on a many2one", async () => {
 
     expect(".o_field_radio input:checked").toHaveCount(0);
     await clickSave();
-    expect(".o_notification_content:first").toHaveText("Missing required fields");
+    expect(".o_notification_content:first").toHaveText("Complete Product before saving.");
     expect(".o_notification_bar:first").toHaveClass("bg-danger");
 });
 

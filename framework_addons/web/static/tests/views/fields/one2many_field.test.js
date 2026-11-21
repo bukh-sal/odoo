@@ -12758,10 +12758,11 @@ test("one2many, form view dialog with added custom footer (replace='0')", async 
 });
 
 test('Add a line, click on "Save & New" with an invalid form', async () => {
+    Partner._fields.name.string = "Name";
     mockService("notification", {
         add: (message, params) => {
             expect.step(params.type);
-            expect(message).toBe("Missing required fields");
+            expect(message).toBe("Complete Name before saving.");
         },
     });
     await mountView({

@@ -87,6 +87,7 @@ test("FloatTimeField value formatted on blur", async () => {
 });
 
 test("FloatTimeField with invalid value", async () => {
+    Partner._fields.qux.string = "Time";
     await mountView({
         type: "form",
         resModel: "partner",
@@ -98,7 +99,7 @@ test("FloatTimeField with invalid value", async () => {
 
     await contains(".o_field_float_time[name=qux] input").edit("blabla");
     await clickSave();
-    expect(".o_notification_content").toHaveText("Missing required fields");
+    expect(".o_notification_content").toHaveText("Check Time before saving.");
     expect(".o_notification_bar").toHaveClass("bg-danger");
     expect(".o_field_float_time[name=qux]").toHaveClass("o_field_invalid");
 

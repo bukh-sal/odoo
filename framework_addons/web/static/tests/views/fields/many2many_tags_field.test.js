@@ -1471,7 +1471,7 @@ test("save a record with an empty many2many_tags required", async () => {
     expect.assertions(3);
     mockService("notification", {
         add: (message, params) => {
-            expect(message).toBe("Missing required fields");
+            expect(message).toBe("Complete pokemon before saving.");
             expect(params).toEqual({ type: "danger" });
         },
     });
