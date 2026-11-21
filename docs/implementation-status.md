@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Upgrade, recover and remove the apps with confidence.** The exact six-app combination installed and passed controlled recovery on the separate site on port 18748. Its original content and the later reviewer revocation survived normal restore and resume. Next, use that restored target for reviewed native uninstall and then separate staged source removal. The subtraction image passed the final-layer audit. The canonical host run and remaining browser checks are still open. The [final qualification plan](meridian-phase5-plan.md) tracks evidence and remaining gates.
+**M-05 | Upgrade, recover and remove the apps with confidence.** The exact six-app combination passed controlled recovery on port 18748 and normal full removal on the separate owned site on port 18749. The two sites preserve independent recovery and removal evidence. The final removal target has eight core addons and no app archives, installed scopes or bindings. The canonical host run completed with exit 0, 1,017 passes and two platform skips. Next, verify empty Home on port 18749 and reconcile the outstanding browser checks, including actual native zoom. The [final qualification plan](meridian-phase5-plan.md) tracks evidence and remaining gates.
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 

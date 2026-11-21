@@ -1,6 +1,6 @@
-## 21 November 2026 - controlled recovery of the final Meridian combination
+## 21 November 2026 - controlled recovery and full app removal for the final Meridian combination
 
-The separate six-app lifecycle site passed normal install, a controlled stop, closed restore and reviewed resume. The restored authoring revision, reviewer comment and pinned file matched the original, and the current reviewer revocation remained effective. The subtraction image passed the audit for 104 removed paths and 11 final layers. Native uninstall, staged source removal, final browser checks and the canonical host result remain open. [Installed qualification evidence](meridian-phase5-plan.md#installed-qualification-evidence-so-far)
+The six-app lifecycle site passed controlled stop, closed restore and normal resume. The restored authoring revision, reviewer comment and pinned file matched the original, and the current reviewer revocation remained effective. Independent source-removal review refused the retained failed database. On a separate owned site, the same six apps then passed normal native uninstall and staged subtraction to eight core addons with zero archives, bindings or installed app scopes. The verified uninstall checkpoint retained the synthetic customer. The canonical host run completed with 1,017 passes and two platform skips. Empty Home browser evidence and the remaining accessibility comparisons stay open. [Installed qualification evidence](meridian-phase5-plan.md#installed-qualification-evidence-so-far)
 
 ## 21 November 2026 - creation keyboard return and Phase 4 exit
 
