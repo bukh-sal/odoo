@@ -16,7 +16,7 @@
                     </t>
 
                     <t t-set-slot="layout-buttons">
-                        <button t-if="readFirst and canEdit and !model.root.isNew and !model.root.isInEdition" t-ref="editButton" type="button" class="btn btn-primary o_form_button_edit" data-hotkey="e" t-on-click.stop="editRecord"><Icon name="'pencil'" className="'me-1'"/>Edit</button>
+                        <button t-if="readFirst and canEdit and !model.root.isNew and !model.root.isInEdition" t-ref="editButton" type="button" class="btn btn-outline-secondary mp-action-quiet o_form_button_edit" data-hotkey="e" t-on-click.stop="editRecord"><Icon name="'pencil'" size="16" className="'me-1'"/>Edit</button>
                         <t t-if="env.inDialog">
                             <t t-if="footerArchInfo">
                                 <t t-component="props.Renderer" record="model.root" Compiler="props.Compiler" archInfo="footerArchInfo">
