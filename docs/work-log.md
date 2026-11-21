@@ -1,3 +1,7 @@
+## 21 November 2026 - exact app-free Home after Pages 0.1.27 removal
+
+In-app keyboard entry reached empty Home on port 18752 generation 4. The launcher showed no apps, Preferences opened and closed without edits, and Background Jobs reported no records in the same workspace. The 1280 by 720 original and exact target pin are indexed. [Exact removal and desktop acceptance](meridian-phase5-plan.md#exact-pages-0127-removal)
+
 ## 21 November 2026 - exact Pages 0.1.27 removal
 
 On the separate port 18752 disposable site, the exact latest six apps installed. Normal native uninstall retained the two synthetic records in the verified checkpoint. Separate source removal reached generation 4 with eight addons, zero app archives, installed scopes and bindings, and six HTTP 404 denials. The final-layer audit and protected target checks passed. Empty Home on port 18752 remains the final direct removal browser check. [Exact removal](meridian-phase5-plan.md#exact-pages-0127-removal)

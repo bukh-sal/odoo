@@ -7,7 +7,7 @@ Use the in-app browser at normal desktop width. The populated local demo pairs c
 1. Open the [saved Juniper handoff](http://release-677f3b3904f9.localhost:18745/odoo/pages?workspace=eac11286-e4cf-4d0a-b698-9a153723a287&page=0c441022-15e7-5994-8510-96dc4059294a&pages_view=home). Share shows the workspace default, retained access and member search. Escape returns focus to Share.
 2. Follow **Juniper Works**, open its **Work** section and select **Review Juniper launch brief**. The attached version 1 and reviewed version 2 are distinct. Close the document tab and then the task to return to the same customer and task opener.
 3. Open the [large sharing fixture](http://release-ca75adfadc02.localhost:18751/odoo/pages?workspace=d655b2de-06ae-4998-b30c-940e7ff133e1&page=586d18cb-64cb-5673-81c6-87b6f876c931&pages_view=home). Share can page through 106 eligible members. Searching for **Pages person 104** keeps the saved assignments for 001 and 105 visible.
-4. Open [app-free Home](http://release-382a0749ab9b.localhost:18750/odoo/workspace-home?workspace=00e187d7-ad16-4952-84a8-bcccf8ed47ed). All apps has no entries, while Preferences and My background jobs remain available. This is the executed Pages 0.1.26 removal witness.
+4. Open [app-free Home](http://release-cffff362ed4f.localhost:18752/odoo/workspace-home?workspace=7eb1ba6c-c157-4e98-ad8d-0fbd93bb3077). All apps has no entries, while Preferences and My background jobs remain available. This is the executed Pages 0.1.27 removal witness.
 
 The [running Meridian reference](http://127.0.0.1:5173/#/docs/doc-handbook) remains available for comparison. Use the [qualification record](meridian-phase5-plan.md) for exact versions, recovery scope and open checks.
 

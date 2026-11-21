@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Check empty Home after exact release removal.** Pages 0.1.27 passed the large-directory save and reload on port 18751 and the upgraded handoff's desktop and narrow Share checks on port 18745. Exact normal removal reached eight addons on port 18752 with both synthetic records retained in the checkpoint. Verify empty Home and its native utilities in the in-app browser. Controlled recovery passed on port 18748. Native 200% remains a lower-priority accessibility item. [Active slice](meridian-phase5-plan.md#exact-pages-0127-removal)
+**M-05 | Reconcile final acceptance.** Pages 0.1.27 passed the large-directory save and reload on port 18751 and the upgraded handoff's desktop and narrow Share checks on port 18745. Exact normal removal reached eight addons on port 18752 and verified empty Home, Preferences and Background Jobs in the in-app browser. Controlled recovery passed on port 18748. Native 200% remains a lower-priority accessibility item. [Exit evidence](meridian-phase5-plan.md#exit-evidence-reconciliation)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
