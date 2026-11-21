@@ -14,6 +14,14 @@ Apply the title filter, count and pagination to the same authorized collection. 
 
 Pages 0.1.17 completed the [installed sharing check](meridian-phase3-review.md#installed-shared-with-me). The badge and filtered results followed the named grant and its revocation on fresh requests. One browser path still needs work. After entering Shared with me, opening its page by keyboard and going Back, the installed app landed on Home. The sidebar reached the correct collection again. The next slice should preserve the current collection and its search and establish keyboard focus on return. Verify the real history entry after a fresh direct route, Back and Forward. Check that a revoked page cannot return from cached list state.
 
+## Library return context
+
+The installed reproduction starts in a filtered library, opens one row, then goes Back. The controller reads the restored view but its first history write omits the Pages route keys. This advances the history position and discards Forward. The submitted search also has no entry-specific state.
+
+Seed the existing action route keys before mounting. Store submitted search, offset and a focus key in hidden, workspace-bound browser history state. Carry no result rows or labels forward. Refresh authorization before locating the focused link and fall back to search when it is absent. An explicit library breadcrumb should work as well as browser Back. Use the normal action route guard for drafts. Verify with an installed filtered row, Back and Forward without a history push on remount, and fresh results when a named share disappears.
+
+[Installed evidence](meridian-phase3-review.md#installed-pages-library-return) covers Back and Forward, the library breadcrumb, focus on the matching row, fresh denial of revoked discovery and the unsent comment guard. The next active slice is a single installed onboarding walkthrough across the existing author and coworker accounts. It should tie together the already tested steps on one set of pages and identify any final Phase 3 gap.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives

@@ -226,3 +226,15 @@ In the disposable workspace a temporary named grant moved the operator's Shared 
 The installed table, search and count were compared with Meridian at 1400 by 893 CSS pixels. Pages shows the saved revision author and date. The reference shows ownership, content previews and Storage location, which need separate data decisions. The search is a deliberate submission. Its badge is hidden while results are filtered or refreshing.
 
 Browser Back from the shared page returned to Home in this walkthrough. The sidebar reopened Shared with me. The in-app DevTools focus switch did not refresh the list. The positive browser check used reload, and the revocation check used fresh search and clear. Returning to the same library context and authenticating the automatic refresh behavior remain open.
+
+### Installed Pages library return
+
+The first installed reproduction confirmed that remounting the library created a new history entry and dropped the app-specific route keys. Pages now seeds its action controller from the recognized route before the web client writes history. The browser entry keeps only the workspace, submitted search, offset and link identity. The search stays outside the address. Every return makes a new authorized list request.
+
+The installed 0.1.18 direct-route check opened Team handbook from a filtered library, went Back to the same row with focus, and went Forward to the page. The history length stayed constant across both movements. In an independent named-share check, the share was revoked while its page was open. Back restored Shared with me and its search, returned zero rows and focused search. Clearing the filter showed a zero badge. The named assignment was restored to its previous revoked state, with two intended share receipts and no content or history change.
+
+Back also honored the leave guard for an unsent comment. The browser kept the page and the typed text until the synthetic draft was cleared. The in-app viewport test used a synthetic visibility event to exercise the installed refresh handler. Back and Forward provide direct evidence of fresh reads on actual browser navigation.
+
+The explicit breadcrumb returned the right view and search in intermediate releases. Pages 0.1.19 missed focus when only the layout slot patched. Pages 0.1.20 applied its fallback before the result row rendered. The subsequent change mounts the focus handoff with the rendered library results, so the search fallback runs only when the fresh row is absent. The Owl regression exercises both result states.
+
+Pages 0.1.21 installed at generation 28. The browser returned through the All pages breadcrumb to one filtered result with focus on the same Team handbook link. Back and Forward moved between the original entries and restored the matching row and page. The normal upgrade and verification preserved five pages, 75 revisions, 93 receipts, two comments, five resource policies and the Documents file and version. The browser updated only the reader's recent Pages preference. Meridian remains open.

@@ -1,3 +1,7 @@
+## 21 November 2026 - Pages library context on return
+
+Pages 0.1.21 is installed. Browser Back and the library breadcrumb restore the submitted search and focus on the matching row. Forward opens the same page. A prior installed check exercised fresh results after a named share was revoked while its page was open, and confirmed Back preserves an unsent comment. The final upgrade and walkthrough preserved content, authority and history. [Installed return check](meridian-phase3-review.md#installed-pages-library-return)
+
 ## 21 November 2026 - installed named sharing discovery
 
 Pages 0.1.17 adds Shared with me. The installed owner, recipient, another reader and second workspace checks confirmed the named-grant boundary. The browser count and search showed the granted page and removed it after revocation and refresh. The starting effective policy and saved content were preserved. The return-path check found that browser Back landed on Home, so restoring the same library context is next. [Installed sharing check](meridian-phase3-review.md#installed-shared-with-me)
