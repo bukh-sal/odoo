@@ -99,6 +99,24 @@ The controlled recovery witness remains on port 18748. On the exact port 18750 r
 
 Both populated port 18745 tabs still reported native zoom and visual scale of 1 during this browser run. Their separate 200% checks remain open.
 
+### Generation 18 full-width editor, Share and connected task
+
+At 1400 by 893 CSS pixels, native 100%, and DPR 1, the original light captures show the reference handbook and installed Juniper handoff in the same shell structure. The installed 32-pixel title uses MP Geist. The handoff has no cover or internal headings, so its outline shows the next useful action and its pinned links remain visible. The reference shows a cover and three outline headings on a different document. The five full-width originals and exact installed receipt are in the local scene index.
+
+The installed Share form keeps workspace defaults, retained management access and individual assignments distinct. Its 650 by 561 CSS-pixel panel kept Save access visible at desktop width. Escape closed the panel and restored focus to Share without changing access. Closing Outline restored focus to the Page panel toggle.
+
+From the saved handoff, keyboard navigation opened Juniper Works, the Work section and Review Juniper launch brief. The task displayed the saved decision and distinguished the version 1 attachment from the current version 2 file. Documents opened the exact version 1 link. Closing the task returned focus to its opener on Juniper Works. Closing that tab returned to the original page link. A subsequent read verified the unchanged business and authority records.
+
+The reference also offers member search. Installed Pages loads the entire eligible member directory before enabling any Share controls. The server reads up to 101 rows and refuses if more than 100 exist. The exact installed two-person workflow passed. Source inspection shows that even changing the workspace default is unavailable above the directory limit. The next implementation slice is a bounded, searchable member directory that leaves policy and unrelated assignments intact.
+
+### Searchable Pages sharing directory
+
+Keep this in Pages. Add a bounded, deterministic directory read under the same page-management and workspace checks. Reuse the shared pagination and form styles. Show the current owner and explicit assignments independently from search results so people can understand and revoke existing access. A search result for an unassigned person adds only an unsaved draft entry. Changing the query or page keeps all draft edits.
+
+Build the next submission from the entire approved policy snapshot plus the explicit edits. Keep custom capabilities for untouched recipients, the expected policy revision, the existing idempotency receipt and the authority checks. An unavailable former member remains visible as an existing assignment without leaking a directory identity. Keep its explicit removal path. A failed or superseded directory search cannot reset grants or overwrite the latest result.
+
+Verify a managed page with more than 100 eligible people, including a match beyond the first page, an existing grant outside the search and an unavailable recipient. Exercise search, paging, a draft role change across pages, save and reload. Prove that a stale save and a manager from another workspace still fail closed and existing grants remain exact except for the intended change. Rebuild and qualify the affected Pages archive and browser Share flow through normal operation. Update the lifecycle scope from the actual changed members of the successor archive.
+
 ### Exit evidence reconciliation
 
 | Phase | Evidence ready for exit review | Remaining acceptance work |

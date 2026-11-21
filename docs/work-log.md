@@ -1,3 +1,7 @@
+## 21 November 2026 - full-width Pages and connected customer
+
+On the exact generation 18 release, captured the editor and Share against Meridian at matched 1400 by 893 CSS pixels. Escape returned to Share without saving. Keyboard navigation followed the saved handoff to Juniper Works, its task and the version 1 file, then restored focus at each return. The task still distinguished the pinned version from current version 2. Read-only custody passed. Found a source-backed Share failure above 100 eligible people and selected the bounded directory correction. [Desktop review and next slice](meridian-phase5-plan.md#generation-18-full-width-editor-share-and-connected-task)
+
 ## 21 November 2026 - exact removal Home and native utilities
 
 On port 18750 generation 4, keyboard entry reached app-free Home. The launcher listed no apps. Native Preferences opened and closed without edits, and My background jobs showed no records in the same workspace. Captured the desktop result and measured no page-level horizontal overflow at an emulated 390 CSS pixels. Cleared the override and verified the installed target pin. The populated Partners and Pages tabs both still measured native 100%. [Qualification details](meridian-phase5-plan.md#exact-pages-0126-removal)
