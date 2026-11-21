@@ -62,6 +62,12 @@ Put Add stage beside list settings, keep the three columns readable, and reduce 
 
 Check both desktop and narrow board geometry after an exact Workboard-only upgrade. Verify keyboard movement across a column, a focused current-stage control, persisted task revision, and the filter fallback if a moved task exits the active view. Keep the populated fixture separate from the existing connected task.
 
+### Installed populated board result
+
+Workboard 0.2.23 places Add stage beside the other list controls. At the matched 1280 by 720 viewport, all three columns fit at 288 pixels each. The board uses its 897-pixel width without desktop horizontal scrolling. The populated Meridian board gives its visible columns about 282 pixels and has additional stages to scroll to. Workboard retains the compact stage selector and grouped filters. At 390 CSS pixels only the board scrolls horizontally, and the document has no horizontal overflow.
+
+Using the keyboard, the operator moved the test task from In progress to To do. The new card's stage selector held focus. With Open tasks active, moving it to Done removed it from the results and returned focus to Search tasks. Both moves announced the new stage. The task stayed in Done after clearing the filter and reloading. A read-only comparison found exactly two revision advances on that single task, with every other checked business and authority row and all three protected targets unchanged. The upgrade used normal checkpointed approval and applied only Workboard. Source checks passed 45 JavaScript and 19 Python tests.
+
 ## Remaining consumer slices
 
-Next exercise the populated Workboard multi-stage layout and keyboard focus after a stage move on the owned integration site. Then review Customer work detail and the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
+Next compare the installed Customer work detail and its return to the native customer with Meridian on the owned integration site. Then review the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.

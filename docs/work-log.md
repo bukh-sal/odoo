@@ -1,3 +1,7 @@
+## 21 November 2026 - installed keyboard stage movement
+
+Workboard 0.2.23 fits all three stages at desktop width and keeps horizontal scrolling within the board at narrow width. Keyboard moves retain the stage selector or return to Search tasks if the task leaves the filtered results. Reload confirmed Done and the database matched exactly two intended task revisions. [Installed populated board](meridian-phase4-plan.md#installed-populated-board-result)
+
 ## 21 November 2026 - installed Workboard task-sheet return
 
 Two normal Workboard upgrades fixed the lost Forward entry and focus after closing a history-restored task. The 620-pixel sheet brings the connected customer and exact pinned file into the first desktop screen. Verified keyboard return on board and narrow list and exact business and authority custody. [Installed Workboard result](meridian-phase4-plan.md#installed-workboard-result)
