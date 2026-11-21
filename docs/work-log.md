@@ -1,3 +1,7 @@
+## 21 November 2026 - creation keyboard return and Phase 4 exit
+
+Core 0.2.67 restored focus after compact create cancellation and discard. Partners 0.1.17 separated the page heading from the Name editor while preserving the inline accessible description. Both installed changes passed with data and authority held exact. The adoption review maps each installed consumer to shared patterns and current limits. [Phase 4 exit](meridian-phase4-plan.md#adoption-exit-review) and [final qualification plan](meridian-phase5-plan.md)
+
 ## 21 November 2026 - persistent native field feedback
 
 Core 0.2.66 keeps a required-field explanation beside the focused Name control after the toast closes and supplies it as the textbox description. Full-page light and dark and narrow compact creation passed. The form and confirmation audit exposed two specific remaining native template and focus issues. The checks saved no records and matched the captured data and protected targets. [Installed field result](meridian-phase4-plan.md#installed-persistent-field-result)

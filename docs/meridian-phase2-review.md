@@ -123,3 +123,5 @@ On port 18740, DevTools applied a 700 by 446 CSS viewport at device pixel ratio 
 ## Current paired menu, selection and validation scenes
 
 The owned six-app site on port 18745 now has 1280 × 720 light and dark filter and invalid-name originals, and selected-row originals using the same desktop viewport. These captures compare the real filters and feedback with Meridian while the fixtures differ in row count and supported actions. The native control now keeps its invalid explanation alongside the field after the toast closes. The compact form has a 390-pixel installed check. The compact discard focus and the full-page heading exception remain open, along with M2-V200-01. [Installed persistent field result](meridian-phase4-plan.md#installed-persistent-field-result)
+
+Core 0.2.67 and Partners 0.1.17 subsequently closed the compact discard focus and full-page heading findings. The remaining native 200% sequence stays in final qualification. [Verified heading and return](meridian-phase4-plan.md#installed-creation-heading-and-return)
