@@ -27,7 +27,8 @@
         <span t-else="" class="mp-context-parent-label"><t t-call="web.interface.ContextNav.Label"/></span>
       </div>
       <ul t-if="item.children?.length and expanded(item)" class="mp-context-items mp-context-nested" t-att-id="childrenId(item)">
-        <t t-foreach="item.children" t-as="item" t-key="item.id"><t t-call="web.interface.ContextNav.Item"/></t>
+        <!-- Resolve the recursive template at render time so Owl retains each child's component key. -->
+        <t t-foreach="item.children" t-as="item" t-key="item.id"><t t-call="{{'web.interface.ContextNav.Item'}}"/></t>
       </ul>
     </li>
   </t>
