@@ -76,6 +76,14 @@ Resolve the native Partner destination through its existing current-actor record
 
 Test a useful customer with open and completed related work after a one-app checkpointed upgrade on the owned integration site. Verify navigation from the native Work tab, the task's existing exact document pin, Back and Forward, the explicit native return, and narrow layout. Keep other app artifacts, authority and protected sites exact.
 
+### Installed Customer work result
+
+Delivery 0.1.13 leads with the current customer, puts customer switching in a disclosure, and uses the shared PageHeader, breadcrumb, RecordSection and related rows for the open and completed work. This adopts the customer-first structure of Meridian's Tasks view. Workboard supplies direct linked-task states. Invoice-derived work, assignees and due-date columns are outside this bounded Delivery response. Partners supplies the native link through its own current-actor record-location service.
+
+Starting on the native Juniper Works record, the operator opened its Work tab and Customer work, submitted Juniper in the chooser, then opened the related task with Enter. Its existing link still pointed to document version 1. Browser Back returned to the same selected customer and focused the task row, with the submitted query intact. Forward reopened the same task. The explicit Open in Partners link returned to the exact original native record. At 390 CSS pixels the view had no document horizontal overflow. The same customer ID in the other workspace showed a generic unavailable message without the customer name, related task or native link.
+
+The ordinary checkpointed upgrade changed only Delivery and its archive, with no declaration expansion. The final custody check matched the business and authority snapshots and all three protected targets. The browser test continued to use the original connected task. A separately authorized synthetic completed task provided the second group. Focused source checks passed 20 JavaScript and 3 Python tests.
+
 ## Remaining consumer slices
 
-Next compare the installed Customer work detail and its return to the native customer with Meridian on the owned integration site. Then review the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
+Next compare the populated workspace home, empty workspace and administrative states against Meridian. Start from the owned integration site and use a separately owned empty-core target for any check requiring all apps absent. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.

@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Customer work and native return
+
+Delivery 0.1.13 leads with the customer and groups real tasks using shared components. The native Work entry, exact task and pin, Back and Forward, current-workspace denial and explicit return to the native customer passed on the owned site. Checked business and authority rows stayed exact through the browser walkthrough. [Installed Customer work result](meridian-phase4-plan.md#installed-customer-work-result)
+
 ## 21 November 2026 - installed keyboard stage movement
 
 Workboard 0.2.23 fits all three stages at desktop width and keeps horizontal scrolling within the board at narrow width. Keyboard moves retain the stage selector or return to Search tasks if the task leaves the filtered results. Reload confirmed Done and the database matched exactly two intended task revisions. [Installed populated board](meridian-phase4-plan.md#installed-populated-board-result)
