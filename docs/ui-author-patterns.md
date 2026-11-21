@@ -123,6 +123,8 @@ Its installed and pending refinements are tracked in the
 | Author-selected page/dialog/sheet creation | core0.2.31 | Ordinary native creation; do not emulate uncertain saves. |
 | RecordSection / RecordTabs | core0.2.33 | App-owned semantic sections with shared tokens. |
 | Informational native frame / compact record navigation | core0.2.34 | Standard native record controller. |
+| Named native table selection and keyboard return | core0.2.64 | Standard native selection. Custom tables need their own contextual names and focus return. |
+| Named single-field save feedback | core0.2.65 | Keep an explicit required label and use native field validation. |
 
 Declare the minimum for the exports/behavior actually used; these provisional
 minimums are not a future stable ABI promise. The current exact five-app cohort
@@ -132,6 +134,8 @@ and reduced-motion evidence. That does not automatically qualify another app's
 layout, data transitions or browser combination.
 
 ## Header and actions
+
+Keep native selection and validation in the owning list and form controllers. Keep a visible field label so the control and its notification can be understood together. Test Clear selection with a keyboard and confirm focus returns to the list while the current search stays applied. Check the save failure with a blank required field and confirm it receives focus. [Installed selection](meridian-phase4-plan.md#installed-native-selection-result) and [installed validation](meridian-phase4-plan.md#installed-field-feedback-and-preferences-result)
 
 ### Native identity cells
 

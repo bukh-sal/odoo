@@ -1,3 +1,7 @@
+## 21 November 2026 - native validation and preferences focus
+
+Core 0.2.65 names the invalid field in the save notification. Installed Partners held focus on Name in light and dark. My Preferences uses visible contact labels and returned focus to the account button after Discard, Escape and Close. Paired screenshots exposed the remaining need for a persistent field-level explanation. Data, preferences and protected demonstrations remained exact. [Installed native feedback and preferences](meridian-phase4-plan.md#installed-field-feedback-and-preferences-result)
+
 ## 21 November 2026 - accessible native table selection
 
 Core 0.2.64 gave the existing list selectors names and a mixed state. Installed Partners cleared one and multiple selected rows, retained the active filter, and returned keyboard focus to the unchecked page selector. All 20 compared business and authority tables, 23 outbox events and three protected targets matched. [Installed native selection](meridian-phase4-plan.md#installed-native-selection-result)
