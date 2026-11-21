@@ -1,3 +1,7 @@
+## 21 November 2026 - exact six-app removal with Pages 0.1.26
+
+Installed the exact current six-app combination on the separate disposable site on port 18750. Verified the saved synthetic customer and Pages draft without replay after a fixture verifier error. Normal native uninstall retained both records in the verified checkpoint. Normal source removal reached generation 4, with eight core addons, zero app archives, scopes or bindings, and HTTP 404 on all six app contexts. The final layer audit and protected target checks passed. Both populated previews still measured native 100%, and the new empty Home browser check remains open. [Qualification details](meridian-phase5-plan.md#exact-pages-0126-removal)
+
 ## 21 November 2026 - original comparison captures and current paging baseline
 
 Recovered 15 original browser captures from their recorded tool results and verified their dimensions and hashes. At native 100% on generation 18, Partners paged in both directions with the keyboard and showed the long name on page two. The fixture rows, earlier business and authority rows and original event history remained exact. Both tabs are prepared for the actual 200% check. [Exit evidence reconciliation](meridian-phase5-plan.md#exit-evidence-reconciliation)

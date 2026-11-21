@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748 and normal full removal and empty Home passed on port 18749. The 15 original browser captures are indexed locally. On generation 18, Pages panel-close focus passed and the Partners paging fixture passed at native 100%. Both prepared port 18745 tabs still need actual native 200%, followed by exact fixture closeout. [Current exit evidence and remaining checks](meridian-phase5-plan.md#exit-evidence-reconciliation)
+**M-05 | Upgrade, recover and remove the apps with confidence.** Controlled recovery passed on port 18748. Normal full removal and empty Home passed on port 18749, and the exact Pages 0.1.26 combination passed full removal on port 18750. Its empty Home browser check remains open. The 15 original browser captures are indexed locally. On generation 18, Pages panel-close focus passed and the Partners paging fixture passed at native 100%. Both prepared port 18745 tabs still need actual native 200%, followed by exact fixture closeout. [Current exit evidence and remaining checks](meridian-phase5-plan.md#exit-evidence-reconciliation)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
@@ -44,7 +44,7 @@ For each large section, write its detailed implementation plan when that section
 
 ## Evidence and maintenance
 
-21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61, Pages 0.1.23, Partners 0.1.15 and Documents 0.1.15 at generation 34. Independent Documents removal remains qualified at generations 17-18. The owned six-app integration site runs core 0.2.67 at generation 18 on port 18745, with Partners 0.1.17, Pages 0.1.26, Workboard 0.2.23 and Delivery 0.1.13. Its fully subtracted counterpart uses port 18749. The local capsule identifies both targets and their private evidence.
+21 November 2026 reactivation, branch `platform/r1`. The Pages disposable site runs core 0.2.61, Pages 0.1.23, Partners 0.1.15 and Documents 0.1.15 at generation 34. Independent Documents removal remains qualified at generations 17-18. The owned six-app integration site runs core 0.2.67 at generation 18 on port 18745, with Partners 0.1.17, Pages 0.1.26, Workboard 0.2.23 and Delivery 0.1.13. The matching fully subtracted target uses port 18750. The earlier empty Home browser evidence uses port 18749. The local capsule pins these targets and their private evidence.
 
 When a workflow exposes a limitation, record the user impact, the component that owns it and the reason to fix or retain it. Keep domain behavior in the app. Introduce a shared primitive when reuse or a platform guarantee such as current access requires it. Use an installed counterexample to decide.
 
