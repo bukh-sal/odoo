@@ -117,6 +117,12 @@ Build the next submission from the entire approved policy snapshot plus the expl
 
 Verify a managed page with more than 100 eligible people, including a match beyond the first page, an existing grant outside the search and an unavailable recipient. Exercise search, paging, a draft role change across pages, save and reload. Prove that a stale save and a manager from another workspace still fail closed and existing grants remain exact except for the intended change. Rebuild and qualify the affected Pages archive and browser Share flow through normal operation. Update the lifecycle scope from the actual changed members of the successor archive.
 
+Pages 0.1.27 implements a name search and 20-result directory pages. The policy and individual assignments stay visible independently of search. Existing and draft role selections are carried into the same revision-checked submission. The separate limit of 100 explicit recipients per submission remains in place. An unavailable existing recipient can be removed explicitly. Keeping it in a new submission still invokes the current membership check.
+
+The 45 Python tests and 79 editor tests passed, including the compiled Share form with a result outside the initial directory and a preserved custom assignment. A read-only PostgreSQL probe ran the query against the exact generation 18 database and against 121 generated eligible rows. It verified a bounded page at offset 100, literal search for wildcard characters and an assigned person outside the results. This is source and SQL evidence. The separate installed fixture on port 18751 is used to verify authority, the real sharing interaction and reload without touching the populated or removal demos.
+
+Normal reviewed install completed on port 18751 using the exact 0.1.27 archive. The fixture has 106 eligible people after one synthetic membership was revoked. The installed service returned 20 on page one, six at offset 100 and the exact last named member on search. The original assignment outside the search was still approved. The revoked member was absent from the directory but present in the approved policy, ready for explicit removal. The same operator's request from the other workspace returned 404. Next use the installed Share form to apply that one removal and one addition, then check reload, the exact surviving policy and a stale save.
+
 ### Exit evidence reconciliation
 
 | Phase | Evidence ready for exit review | Remaining acceptance work |

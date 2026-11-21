@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-05 | Make Pages sharing work beyond 100 members.** The current desktop editor, Share and customer-to-task-to-pinned-file walkthrough passed on generation 18. Source review found that Pages refuses the whole sharing form above 100 eligible workspace members. Implement and verify the bounded directory while preserving current authority and unchanged assignments. Controlled recovery passed on port 18748. Full removal and empty Home passed on the exact Pages 0.1.26 combination on port 18750. Native 200% remains a lower-priority accessibility item. [Next implementation slice](meridian-phase5-plan.md#searchable-pages-sharing-directory)
+**M-05 | Verify the larger Pages sharing directory.** The desktop editor, Share and customer-to-task-to-pinned-file walkthrough passed on generation 18. Pages 0.1.27 addresses the 100-member directory failure and passed focused source and PostgreSQL checks. Qualify it on the separate port 18751 fixture, including off-page search, exact grant preservation and stale or foreign requests. Controlled recovery passed on port 18748. Full removal and empty Home passed on Pages 0.1.26 on port 18750. Native 200% remains a lower-priority accessibility item. [Active slice](meridian-phase5-plan.md#searchable-pages-sharing-directory)
 
 **M-04 passed across its recorded cohorts.** The [same-customer journey](meridian-connected-customer-plan.md), [adoption exit](meridian-phase4-plan.md#adoption-exit-review) and [Pages review](meridian-phase3-review.md) preserve the standalone, combined and removed-provider evidence separately.
 
