@@ -164,6 +164,40 @@ test('parser-invalid creation with unchanged model data requires the existing di
 });
 
 const listSource=await read('views/list/list_controller.js');
+test('compact native creation returns focus after completion without overriding a different destination',async()=>{
+    const method=listSource.match(/^    async onClickCreate\([^]*?^    }/m)[0];
+    const frames=[],doc={body:{}};
+    let focusCount=0;
+    const trigger={isConnected:true,ownerDocument:doc,getClientRects:()=>[{}],focus:()=>focusCount++};
+    const root={contains:node=>node===trigger};
+    const Controller=new Function('executeButtonCallback','browser','return class{'+method+'}')(
+        async (owner,create)=>{assert.equal(owner,root);return create();},
+        {requestAnimationFrame:callback=>frames.push(callback)});
+    const controller=new Controller();
+    controller.rootRef={el:root};
+    controller.props={context:{create_surface:'dialog'}};
+    controller.createRecord=async()=>true;
+    assert.equal(await controller.onClickCreate({currentTarget:trigger}),true);
+    frames.shift()();
+    doc.activeElement=doc.body;
+    frames.shift()();
+    assert.equal(focusCount,1);
+    for(const alter of [()=>{doc.activeElement={};},()=>{trigger.isConnected=false;},()=>{controller.rootRef.el={};}]) {
+        controller.rootRef.el=root;
+        trigger.isConnected=true;
+        doc.activeElement=doc.body;
+        await controller.onClickCreate({currentTarget:trigger});
+        frames.shift()();
+        alter();
+        frames.shift()();
+        assert.equal(focusCount,1);
+    }
+    controller.rootRef.el=root;
+    controller.props.context.create_surface='page';
+    await controller.onClickCreate({currentTarget:trigger});
+    assert.equal(frames.length,0);
+});
+
 test('explicit native list creation overrides inline only by author choice; save callback reloads',async()=>{
     const method=listSource.match(/^    async createRecord\([^]*?^    }/m)[0];class DynamicRecordList {}
     const {creationSurface}=new Function('RecordCreateDialog',helper+';return {creationSurface};')(class{});

@@ -1,5 +1,6 @@
 import { Icon } from "@web/interface/icon";
 import { TablePagination } from "@web/interface/table_pagination";
+import { browser } from "@web/core/browser/browser";
 import { _t } from "@web/core/l10n/translation";
 import { evaluateExpr, evaluateBooleanExpr } from "@web/core/py_js/py";
 import { user } from "@web/core/user";
@@ -400,8 +401,25 @@ export class ListController extends Component {
         }
     }
 
-    async onClickCreate() {
-        return executeButtonCallback(this.rootRef.el, () => this.createRecord());
+    async onClickCreate(event) {
+        const root = this.rootRef.el;
+        const trigger = event?.currentTarget;
+        const surface = this.props.context.create_surface;
+        const restoreFocus = (surface === "dialog" || surface === "sheet") && trigger && root.contains(trigger);
+        try {
+            return await executeButtonCallback(root, () => this.createRecord());
+        } finally {
+            if (restoreFocus) {
+                // The close callback can resolve before both the form and its confirmation unmount.
+                browser.requestAnimationFrame(() => browser.requestAnimationFrame(() => {
+                    const document = trigger.ownerDocument;
+                    if (this.rootRef.el === root && trigger.isConnected && root.contains(trigger) && !trigger.disabled &&
+                        trigger.getClientRects().length && document.activeElement === document.body) {
+                        trigger.focus();
+                    }
+                }));
+            }
+        }
     }
 
     async onClickDiscard() {
