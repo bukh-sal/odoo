@@ -1,3 +1,7 @@
+## 21 November 2026 - explicit native Partners drafts
+
+The installed native audit exposed save-on-navigation, unnamed selection controls and lost focus after Clear selection and preferences. One Partners 0.1.16 upgrade made the full-page draft decision explicit. The installed browser verified Keep editing, Escape, Close and Discard with zero row or event changes. One deliberate edit and two normal archives reconciled the synthetic records from the audit. [Native audit and installed draft result](meridian-phase4-plan.md#installed-native-audit-and-next-correction)
+
 ## 21 November 2026 - installed customer handoff and Pages routing
 
 The owned six-app fixture verified authoring a Juniper handoff in Pages, opening the native customer and related task, reading the original file pin and recording one decision. Keyboard return, persistence after reload and current-workspace denial passed. A Pages-only 0.1.24 upgrade corrected the sidebar links produced on first launch from Home. Fresh-tab opens verified both the library and saved page. [Installed customer walkthrough and route correction](meridian-phase4-plan.md#installed-six-app-result)
