@@ -216,3 +216,13 @@ Home shows the five most recently updated readable pages. The sidebar's Recent p
 Tab from Browse all pages reached the first recent row. Enter opened the saved checklist and moved focus to its title. The keyboard returned Home through its breadcrumb. Use template opened the existing independent-copy form and Cancel left the source intact. Reference B had no pages and displayed an actionable first-page prompt without any sample cards. At 700 CSS pixels the updated rows wrapped without page-level horizontal overflow. This used a DevTools layout override, which was cleared. The reference remains open.
 
 The exact upgrade preserved the checked Pages and Documents rows. The browser walkthrough only refreshed the reader's recent preference. The next outstanding library surface is Shared with me. It needs a defined recipient scope and installed proof that revoking a share removes the page and its count under current access.
+
+### Installed Shared with me
+
+Pages 0.1.17 reached generation 24 through a normal upgrade. Shared with me displays active named read grants to the current recipient using the same resource-scoped query for results and count. A workspace-readable page without a named grant stays reachable through All pages. A named grant adds the page to the recipient's collection without making it appear for the owner, another workspace reader or the second workspace.
+
+In the disposable workspace a temporary named grant moved the operator's Shared with me badge from zero to one. Searching for the fixture returned one row. A request beyond the first page reported the same count and no rows. Tab reached the result and Enter opened the saved page. Revoking the named grant removed it from both filtered and unfiltered results and returned the badge to zero. The existing workspace access and effective policy were restored. The two intended share receipts and one revoked assignment tombstone remain. Content, revisions, comments and the Documents copy stayed exact.
+
+The installed table, search and count were compared with Meridian at 1400 by 893 CSS pixels. Pages shows the saved revision author and date. The reference shows ownership, content previews and Storage location, which need separate data decisions. The search is a deliberate submission. Its badge is hidden while results are filtered or refreshing.
+
+Browser Back from the shared page returned to Home in this walkthrough. The sidebar reopened Shared with me. The in-app DevTools focus switch did not refresh the list. The positive browser check used reload, and the revocation check used fresh search and clear. Returning to the same library context and authenticating the automatic refresh behavior remain open.

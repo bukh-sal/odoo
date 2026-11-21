@@ -1,3 +1,7 @@
+## 21 November 2026 - installed named sharing discovery
+
+Pages 0.1.17 adds Shared with me. The installed owner, recipient, another reader and second workspace checks confirmed the named-grant boundary. The browser count and search showed the granted page and removed it after revocation and refresh. The starting effective policy and saved content were preserved. The return-path check found that browser Back landed on Home, so restoring the same library context is next. [Installed sharing check](meridian-phase3-review.md#installed-shared-with-me)
+
 ## 21 November 2026 - Pages Home and library navigation
 
 Pages 0.1.16 is installed. Pinned pages, recent updates and real workspace templates now lead Home. The browser verified the keyboard route to the saved checklist, the template dialog, full-library search and clear, and the empty second workspace. Home had no horizontal overflow at 700 CSS pixels. The upgrade preserved data and access. [Installed Home comparison](meridian-phase3-review.md#pages-home-installed)

@@ -6,6 +6,14 @@ Activated16November against installed015/config8 and source6636aa6e. Full goal
 all5phases/1accepted remains. Current owned3pages64heads74receipts2comments,
 copy4/source-template7/handbook53/current authority preserved. No operation replay.
 
+## Shared with me
+
+Activated 21 November on installed Pages 0.1.16. Show pages with an approved, individually named read grant to the current recipient, matching Meridian's personal sharing view. Keep owned pages and pages readable only through workspace membership in All pages. A named assignment is a discovery filter on the normal resource-scoped search. The existing workspace, installation and page checks remain the authority for both rows and counts.
+
+Apply the title filter, count and pagination to the same authorized collection. Use the shared navigation, search table and empty state. Show the badge only while the current Shared with me results are visible. Refresh those results on return to the tab. Check a newly named recipient, a different reader, the owner, a second workspace and the revoked recipient. Confirm disappearance from both the searched and unsearched result, and restore the starting policy through the normal sharing command. Use the disposable site, and preserve page content, activity and history.
+
+Pages 0.1.17 completed the [installed sharing check](meridian-phase3-review.md#installed-shared-with-me). The badge and filtered results followed the named grant and its revocation on fresh requests. One browser path still needs work. After entering Shared with me, opening its page by keyboard and going Back, the installed app landed on Home. The sidebar reached the correct collection again. The next slice should preserve the current collection and its search and establish keyboard focus on return. Verify the real history entry after a fresh direct route, Back and Forward. Check that a revoked page cannot return from cached list state.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives
