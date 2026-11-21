@@ -324,3 +324,12 @@ a tombstone. Then use the normal staged retained-scope reinstall of Documents.
 Verify the same saved structured bytes, restricted-source and stale-revision
 refusals, unchanged Pages content and access, one receipt and one Documents
 version for the submitted key, and a useful installed return path.
+
+
+### Installed Storage handoff
+
+The checkpointed Pages 0.1.14 upgrade and the separately reviewed Documents 0.1.13 retained-scope reinstall completed on the disposable site. Pages content, receipts, comments and sharing matched the generation 19 baseline. Pages and Documents source tests passed 43 and 36 Python checks respectively. JavaScript passed 68 Pages checks and 30 Documents checks.
+
+The installed endpoint refused the workspace-restricted Team handbook even for its manager. It also refused a stale request for Your first week. Neither refusal wrote a file or changed the source. The browser then sent one copy of revision 10. DevTools dropped only its successful HTTP response and the interception was cleared. After closing the dialog and reloading, Check transfer recovered the existing receipt without another submission. The link opened saved version 1 in Documents and closing that tab returned to Pages. Independent readback matched the exact saved source bytes and one file, one version and one receipt. Same-key replay returned the same result, and another page could not recover it. No source page was archived.
+
+The copy is intentionally an independent JSON snapshot because live folders and per-file sharing are absent from Documents. The browser test exposed generic uncertainty wording about keeping a draft even though the source was already saved. Use explicit copy wording in the next Pages visual refinement, and verify keyboard reach of references below the fold and focus return in that same slice. The standalone removal proof and the earlier protected demonstrations remain separate evidence.

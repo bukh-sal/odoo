@@ -1,3 +1,7 @@
+## 21 November 2026 - Storage copy and lost-response recovery
+
+The installed Pages handoff saved an exact JSON snapshot in Documents. The browser recovered the receipt after the successful response was dropped and the page reloaded. Restricted and stale source cases refused without a write. The original page and policy were preserved, and a same-key replay produced no duplicate. [Storage handoff evidence](meridian-phase3-authoring-plan.md#installed-storage-handoff)
+
 ## 21 November 2026 - current customer links from Pages
 
 The installed handbook now opens the current native Partners record by keyboard and returns to the same page. A normal customer rename refreshed the label, workspace B could not resolve the record, and archiving removed the label and route until restoration. Pages retained its one saved reference and the earlier unavailable Documents pin. [Installed customer check](meridian-phase3-authoring-plan.md#installed-customer-reference)
