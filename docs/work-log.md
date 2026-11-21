@@ -1,3 +1,7 @@
+## 21 November 2026 - product north star
+
+Adopted the [team and app-author promises](product-platform-roadmap.md#north-star-and-starting-point). The first major product demonstration after Workboard now follows a customer in Partners alone and with connected work and documents.
+
 ## 21 November 2026 - paused project standing review
 
 Reconciled the 0.1.7 completion receipt, corrected the restart pointer and reviewed progress and sequencing. The implementing agent now starts from a single selected workflow and advances against installed evidence. Archived the old status ledgers and pointed phase notes and the private capsule to the live queue. Acceptance remains one of five Meridian milestones. See the [21 November standing review and restart order](project-standing-review-2026-11-21.md).

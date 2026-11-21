@@ -6,11 +6,13 @@ PP01 through PP05 are complete within their recorded scopes. This roadmap explai
 
 ## North star and starting point
 
-Enable independently owned applications that people can use together to do
-useful work, on a small application-free core. Applications own their business
-models and interactions; reusable platform capabilities belong in core. Judge
-the result by a complete user journey, visible usability, authority and data
-integrity, and a practical application/deployment lifecycle.
+> A team can assemble a workspace around the way it works. Each app earns its place by doing a job well. When apps are used together, people can follow work between them without re-entering information, losing context, or losing control of who can see it.
+
+**Promise to app authors.** Shared styles and components make ordinary workflows easy to build consistently. Authors can also design interactions that fit the job, from a quick-create panel for a simple record to a full transaction form with related reminders. When an app hits a limit, identify the user impact, who owns the limit and the reason to keep or change it.
+
+**First product demonstration after the Workboard authoring check.** With Partners alone, a user can find a customer and maintain their contact details. With the relevant apps installed, the user opens that same customer, sees permitted work and documents, acts on a related item, then returns to the customer in context. Existing relationships carry between screens. Revoking access keeps restricted details private.
+
+The eight-addon app-free core is an architectural commitment. Independent apps own their business models and interactions. Meridian is the visual benchmark. Current access, data preservation, recovery and normal app removal let a team change its workspace with confidence.
 
 The demonstrated default is the eight-addon core in
 [candidate support](candidate-support.md), provisional core0.2.1. Partners,
