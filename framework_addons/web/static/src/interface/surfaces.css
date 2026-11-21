@@ -118,9 +118,15 @@
     .mp-native-table-tools { display: flex; gap: 8px; align-items: center; }
     .mp-native-table-tools .o_control_panel_navigation { flex-grow: 0 !important; }
     .mp-native-table-tools .o_control_panel_navigation:empty { display: none !important; }
-    .mp-native-table-query .o_cp_searchview { width: 100%; max-width: 560px; gap: 8px; flex-wrap: nowrap; }
-    .mp-native-table-query .o_searchview { min-width: 0; border-inline-end: 1px solid var(--mp-ui-control-line) !important; border-radius: var(--mp-ui-radius) !important; }
-    .mp-native-table-query .o_searchview_dropdown_toggler { display: inline-flex; gap: 8px; align-items: center; border-radius: var(--mp-ui-radius) !important; margin-inline-start: 0 !important; }
+    .mp-native-table-query .o_cp_searchview { width: 100%; max-width: 480px; gap: 8px; flex-wrap: nowrap; }
+    .mp-native-table-query :is(.o_searchview, .o_searchview_dropdown_toggler) {
+        border: 1px solid var(--mp-ui-divider) !important; border-radius: var(--mp-ui-radius) !important;
+        background: var(--mp-ui-surface);
+    }
+    .mp-native-table-query .o_searchview { min-width: 0; }
+    .mp-native-table-query .o_searchview_dropdown_toggler { display: inline-flex; gap: 8px; align-items: center; margin-inline-start: 0 !important; }
+    .mp-native-table-query .o_searchview_dropdown_toggler:hover { background: var(--mp-ui-hover); }
+    .mp-native-table-query :is(.o_searchview:focus-within, .o_searchview_dropdown_toggler[aria-expanded="true"]) { border-color: var(--mp-ui-control-line) !important; }
     .mp-native-table-query .mp-search-filter-label { display: inline; }
     .mp-native-table-query .o_searchview_input_container { min-width: 0; }
     .mp-native-table-query .o_searchview_input { min-width: 4ch; width: 4ch !important; }

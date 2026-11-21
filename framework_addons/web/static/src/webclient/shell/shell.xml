@@ -6,7 +6,7 @@
         <div class="mp-shell-workspace" role="group" aria-label="Workspace">
           <button class="mp-shell-home" t-on-click="openHome" t-att-aria-label="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
                   t-att-title="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
-                  t-att-aria-current="homeActive ? 'page' : undefined"><Icon name="'house'" size="20"/></button>
+                  t-att-aria-current="homeActive ? 'page' : undefined"><img src="/web/static/img/workspace-brand.webp" width="20" height="20" alt=""/></button>
           <t t-foreach="workspaceUtilities" t-as="item" t-key="item.key">
             <ErrorHandler onError="error => this.handleItemError(error)"><t t-component="item.Component"/></ErrorHandler>
           </t>
@@ -20,20 +20,6 @@
         </div>
       </header>
       <nav class="mp-app-rail" aria-label="Applications">
-        <Dropdown>
-          <button class="mp-rail-button mp-all-apps" aria-label="All apps" title="All apps"><Icon name="'grid-2x2'" size="20"/></button>
-          <t t-set-slot="content">
-            <div class="mp-app-chooser">
-              <span class="dropdown-header">Applications</span>
-              <DropdownItem t-foreach="apps" t-as="app" t-key="app.id" attrs="{href: href(app)}" onSelected="() => menu.selectMenu(app)">
-                <Icon name="icon(app)" size="20"/><span t-esc="app.name"/>
-              </DropdownItem>
-              <span t-if="!apps.length" class="dropdown-item-text" t-esc="emptyChooserLabel"/>
-              <div role="separator" class="dropdown-divider"/>
-              <DropdownItem onSelected="() => this.openRailSettings()"><Icon name="'settings-2'" size="16"/><span>Customize sidebar</span></DropdownItem>
-            </div>
-          </t>
-        </Dropdown>
         <div class="mp-rail-apps">
           <a t-foreach="pinnedApps" t-as="app" t-key="app.id" class="mp-rail-button" t-att-href="href(app)"
              t-att-data-tone="appTone(app)"
@@ -42,7 +28,29 @@
             <Icon name="icon(app)" size="20"/>
           </a>
         </div>
-        <div class="mp-rail-account"><UserMenu/></div>
+        <div class="mp-rail-footer">
+          <Dropdown position="'top-start'" menuClass="'mp-app-picker-menu'" beforeOpen.bind="resetAppPicker">
+            <button class="mp-rail-button mp-all-apps" aria-label="More apps" title="More apps"><Icon name="'grid-2x2'" size="20"/></button>
+            <t t-set-slot="content">
+              <div class="mp-app-chooser">
+                <div class="mp-app-picker-heading" t-esc="state.showAllApps ? 'All apps' : 'More apps'"/>
+                <span t-if="!apps.length" class="dropdown-item-text" t-esc="emptyChooserLabel"/>
+                <span t-elif="!pickerApps.length" class="dropdown-item-text">All available apps are pinned.</span>
+                <DropdownItem t-foreach="pickerApps" t-as="app" t-key="app.id"
+                    attrs="{href: href(app), 'data-tone': appTone(app), 'aria-current': current?.id === app.id ? 'page' : undefined}"
+                    onSelected="() => menu.selectMenu(app)">
+                  <Icon name="icon(app)" size="16"/><span t-esc="app.name"/>
+                </DropdownItem>
+                <div role="separator" class="dropdown-divider"/>
+                <DropdownItem t-if="apps.length" closingMode="'none'" onSelected.bind="toggleAppPickerScope">
+                  <Icon name="'grid-2x2'" size="16"/><span t-esc="state.showAllApps ? 'Show unpinned apps' : 'Show all apps'"/>
+                </DropdownItem>
+                <DropdownItem onSelected="() => this.openRailSettings()"><Icon name="'settings-2'" size="16"/><span>Customize sidebar</span></DropdownItem>
+              </div>
+            </t>
+          </Dropdown>
+          <div class="mp-rail-account"><UserMenu/></div>
+        </div>
       </nav>
       <div class="mp-shell-context-controls">
           <button t-if="nativeContext and (contextCollapsed or ui.isSmall)" class="mp-context-toggle btn" t-ref="contextTrigger"

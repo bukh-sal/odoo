@@ -42,7 +42,7 @@ export class Shell extends Component {
         this.command = useService("command");
         this.ui = useService("ui");
         this.dialog = useService("dialog");
-        this.state = useState({ revision: 0, contextOpen: false });
+        this.state = useState({ revision: 0, contextOpen: false, showAllApps: false });
         useSubEnv({ interfaceContextTarget: ".mp-shell-context-controls", customizeAppRail: () => this.openRailSettings() });
         this.railPreference = useRailPreferences(() => this.apps);
         this.contextPreference = useContextPreference(() => this.current?.pluginID);
@@ -72,6 +72,13 @@ export class Shell extends Component {
 
     get apps() { return this.menu.getApps(); }
     get pinnedApps() { return this.railPreference.apps; }
+    get pickerApps() {
+        if (this.state.showAllApps) return this.apps;
+        const pinned = new Set(this.pinnedApps.map(railAppId));
+        return this.apps.filter(app => !pinned.has(railAppId(app)));
+    }
+    resetAppPicker() { this.state.showAllApps = false; }
+    toggleAppPickerScope() { this.state.showAllApps = !this.state.showAllApps; }
     get homeKey() {
         return this.menu.workspaceScoped && workspaceHomeKey(user.userId, session.db,
             new URLSearchParams(browser.location.search).get("workspace"));
@@ -173,6 +180,7 @@ export class Shell extends Component {
             case "file-text": return "blue";
             case "folder": return "slate";
             case "list-checks": return "violet";
+            case "list-tree": return "green";
             default: return tone;
         }
     }

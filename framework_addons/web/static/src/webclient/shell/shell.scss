@@ -5,7 +5,7 @@
 }
 .mp-app-rail {
     position: absolute; inset-inline-start: 0; inset-block-start: var(--mp-ui-bar); inset-block-end: 0; width: var(--mp-shell-rail);
-    display: flex; flex-direction: column; align-items: center; gap: 12px; padding-block: 10px;
+    display: flex; flex-direction: column; align-items: center; gap: 8px; padding-block: 6px 12px;
     background: var(--mp-ui-surface); border-inline-end: 1px solid var(--mp-ui-divider); z-index: 10;
 }
 .mp-rail-button {
@@ -24,8 +24,12 @@
     width: 100%; min-height: 0; padding-block: 4px; overflow: auto; scrollbar-width: thin;
     .mp-rail-button { flex-shrink: 0; }
 }
+.mp-rail-footer {
+    display: flex; flex-direction: column; align-items: center; gap: 10px;
+    margin-block-start: auto; padding-block-start: 8px; width: 100%;
+    border-block-start: 1px solid var(--mp-ui-divider);
+}
 .mp-rail-account {
-    margin-block-start: auto;
     .o_user_menu { display: block !important; }
     .o_user_menu > button, .o_user_menu .dropdown-toggle { border: 0; padding: 0; background: transparent; }
     .oe_topbar_name { display: none !important; }
@@ -33,14 +37,16 @@
 }
 .mp-shell-topbar {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, var(--mp-ui-command-width)) minmax(0, 1fr);
-    align-items: center; gap: 24px; flex: 0 0 var(--mp-ui-bar);
-    padding-inline: 12px; background: var(--mp-ui-canvas); border-bottom: 1px solid var(--mp-ui-divider);
+    align-items: center; gap: 20px; flex: 0 0 var(--mp-ui-bar);
+    padding-inline: 14px; background: var(--mp-ui-surface); border-block-end: 1px solid var(--mp-ui-divider);
 }
 .mp-shell-workspace { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .mp-shell-home {
-    display: grid; place-items: center; flex: 0 0 32px; width: 32px; height: 32px;
-    border: 0; border-radius: var(--mp-ui-radius); color: var(--mp-ui-ink); background: var(--mp-ui-surface);
-    &:hover { background: var(--mp-ui-hover); }
+    display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px;
+    padding: 0; border: 1px solid var(--mp-ui-divider); border-radius: var(--mp-ui-radius);
+    background: #fafafa;
+    img { display: block; object-fit: contain; }
+    &:hover { border-color: var(--mp-ui-control-line); }
     &:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: 2px; }
 }
 .mp-shell-workspace .mp_stock_workspace {
@@ -51,7 +57,7 @@
 .mp-command-trigger {
     display: flex; gap: 10px; align-items: center; text-align: start;
     width: 100%; min-width: 0; height: var(--mp-ui-search); padding: 0 12px;
-    color: var(--mp-ui-muted); background: var(--mp-ui-surface); border: 1px solid var(--mp-ui-divider);
+    color: var(--mp-ui-muted); background: var(--mp-ui-canvas); border: 1px solid var(--mp-ui-divider);
     border-radius: var(--mp-ui-radius); font-size: 13px;
     > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     &:hover { border-color: var(--mp-ui-control-line); }
@@ -123,7 +129,19 @@
         .mp-home-apps { grid-template-columns: minmax(0, 1fr); }
     }
 }
-.mp-app-chooser { min-width: 240px; width: 380px; max-width: 95vw; max-height: 70vh; overflow-y: auto; .dropdown-item { display: flex; gap: 12px; white-space: normal; } }
+.mp-app-picker-menu.o-dropdown--menu {
+    width: min(254px, calc(100vw - 16px)); min-width: 0; padding: 4px;
+    border-color: var(--mp-ui-divider); border-radius: var(--mp-ui-radius-card);
+}
+.mp-app-chooser {
+    max-height: 68vh; overflow-y: auto;
+    .mp-app-picker-heading { padding: 7px 8px 5px; color: var(--mp-ui-muted); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+    .dropdown-item-text { padding: 4px 8px 8px; color: var(--mp-ui-muted); font-size: 12px; white-space: normal; }
+    .dropdown-item { display: flex; align-items: center; gap: 8px; min-height: 32px; padding: 4px 8px; border-radius: var(--mp-ui-radius); white-space: normal; }
+    .dropdown-item[aria-current="page"] { background: var(--mp-ui-hover); }
+    .mp-icon { flex: none; color: var(--mp-context-accent, var(--mp-ui-muted)); }
+    .dropdown-divider { margin: 4px 0; border-color: var(--mp-ui-divider); }
+}
 .mp-shell-context-controls { display: flex; flex: 0 0 auto; align-items: center; margin-inline-start: var(--mp-shell-rail); padding-inline: 12px; border-block-end: 1px solid var(--mp-ui-divider); }
 .mp-shell-context-controls:empty { display: none; }
 .mp-context-toggle {

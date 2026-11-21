@@ -52,9 +52,23 @@ test('rail tones follow semantic icons with a neutral fallback and allow an expl
     const app = { id: 1, pluginID: 'example.owner', appIcon: 'file-text' };
     assert.equal(shell.appTone(app), 'blue');
     assert.equal(shell.appTone({ ...app, appIcon: 'list-checks' }), 'violet');
+    assert.equal(shell.appTone({ ...app, appIcon: 'list-tree' }), 'green');
     assert.equal(shell.appTone({ ...app, appIcon: 'box' }), 'neutral');
     providers.set(app.pluginID, { tone: 'green' });
     assert.equal(shell.appTone(app), 'green');
+});
+
+test('picker shows unpinned authorized apps first and resets after showing all apps', async () => {
+    const { shell } = await shellFixture();
+    const pinned = { id: 1 };
+    const unpinned = { id: 2 };
+    shell.menu.getApps = () => [pinned, unpinned];
+    shell.railPreference = { apps: [{ id: 1 }, { id: 3 }] };
+    assert.deepEqual(shell.pickerApps, [unpinned]);
+    shell.toggleAppPickerScope();
+    assert.deepEqual(shell.pickerApps, [pinned, unpinned]);
+    shell.resetAppPicker();
+    assert.deepEqual(shell.pickerApps, [unpinned]);
 });
 
 test('optional context selects only current accessible app, supplies normal menu context and bounds its tone',async()=>{
