@@ -34,6 +34,12 @@ The new disposable integration site used the eight-addon core 0.2.61, followed b
 
 A scoped test on this site revoked only Taskfiles' Documents read grant. The same task stayed visible and the file area showed a generic unavailable message without a filename or document link. Restoring the exact grant brought back the original pin and review. A read-only database check found one pin, one review, the original task revision and both unchanged file digests. All three protected target records matched. Source checks passed 16 JavaScript and 18 Python tests. Physical provider removal on the final composition remains a separate gate.
 
+## Workboard list, board and task-sheet return
+
+On the owned six-app site, the Juniper query survived the keyboard transition from list to board. Escape restored the original card. Native Back retained the board and query but moved focus to the document and consumed Forward. The route remount omitted the explicit cleared task key. The matched Meridian captures use the same 1280 by 720 viewport and show the shared list/board/task hierarchy. Progress columns reflect the current Workboard list and group, while the task sheet includes actual customer links and pinned files.
+
+In Workboard, preserve explicit cleared task keys during native remount. Put return focus identity on the existing private history entry and resolve it only against a visible card or row after the scoped query finishes. Keep task links and permission checks on the existing route. Qualify one exact Workboard-only upgrade on the integration site, then repeat keyboard Escape and native Back and Forward on the same filtered board and verify the task and its related data.
+
 ## Remaining consumer slices
 
 Next inspect Workboard list, board and task-sheet return on the owned integration site. Then review Customer work detail and the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
