@@ -1,3 +1,7 @@
+## 21 November 2026 - final paired walkthrough and Pages typography correction
+
+The generation 16 comparison verified the saved task, fixed file revision, customer and filter return, sharing focus, and populated Workboard keyboard return. Reference and live Home used the same bar and rail dimensions. The Pages title still used the inherited stock font. Pages 0.1.25 corrects title, prose and inspector heading inheritance. All 78 Pages JavaScript tests passed and the normal exact upgrade completed at generation 17 with business data preserved. Installed typography and actual native 200% remain open. [Final comparison and correction](meridian-phase5-plan.md#generation-16-comparison-and-targeted-pages-correction)
+
 ## 21 November 2026 - app-free Home and final source checks
 
 Reference Bob opened the fully subtracted workspace in the in-app browser, reached empty Home with the keyboard, and opened native preferences and background jobs. The 390 CSS-pixel emulated viewport fit the document, and the desktop viewport was restored. All 483 JavaScript tests and the 122-file contract freeze passed. Both exact images rehashed successfully, with six original archive digests and 3,750 retained inventory paths verified. The comparison index records the release scope of earlier captures. Exact final visual pairings and native 200% remain open. [Final scene index](meridian-phase5-plan.md#final-scene-index)
