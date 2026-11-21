@@ -1,3 +1,7 @@
+## 21 November 2026 - Pages checkpoint recovery with current authority
+
+A controlled native commit fault on the disposable site produced a verified checkpoint and kept traffic closed. A named Pages revocation applied after the checkpoint survived restore to a fresh database and separately reviewed resume. The author recovered the exact checklist and discussion. The coworker lost access only to the revoked child. Partners and Documents data matched the checkpoint. [Installed recovery](meridian-phase3-review.md#installed-system-recovery)
+
 ## 21 November 2026 - installed onboarding author and coworker journey
 
 The author created, wrote and shared a real child checklist. A coworker discovered it, read the saved body and asked a question. The author edited the checklist, restored version 3 as version 5, replied and reopened the linked customer by keyboard. Fresh sessions verified the restored content, discussion and access. Existing pages and policies stayed exact. The next active item is checkpointed system recovery with a current revocation. [Installed walkthrough](meridian-phase3-review.md#installed-onboarding-walkthrough)

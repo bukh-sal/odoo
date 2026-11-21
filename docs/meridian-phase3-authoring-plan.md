@@ -38,6 +38,8 @@ Review a single current-image Pages native lifecycle plan. Require exact app-onl
 
 Prepare the supported restore decision only after verifying the failed state and current authority. Restore the checkpoint to a fresh database and filestore namespace, keeping the failed source and checkpoint. At verified closed state, compare pages, revisions, comments, Documents and Partners data and the current reconciled authority. Separately review resume. A fresh author session should reopen the restored checklist and linked customer, and the coworker should no longer discover or read the revoked page. Keep later disable, uninstall and source subtraction separate. Review those operations only after obtaining the recovery evidence.
 
+The [installed recovery](meridian-phase3-review.md#installed-system-recovery) completed on the owned deployment at generation 30. Separate fresh sessions verified the author retained version 5 and the coworker lost both discovery and reads on the revoked child. The coworker's other shared page remained readable. The failed database and checkpoint were retained. Do the next Pages disable and re-enable qualification against the restored target. Verify the enabled workspace, independent apps, saved content and restored revocation throughout. Use separate reviews for later native uninstall and source subtraction.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives
