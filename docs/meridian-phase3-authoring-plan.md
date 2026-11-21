@@ -197,3 +197,16 @@ The synthetic collaborator could read and follow the reference. The owner remove
 ### Next authoring check
 
 Use the existing reference to qualify a backlink on Your first week. Find relationships from the current readable source heads so historic revisions, drafts and hidden titles stay out of the results. Bound the result list and exercise the reverse permission case. Keep the typed reference format and the ordinary forward link usable during the change. Then qualify sibling ordering and the optional provider workflows.
+
+
+## Installed backlinks
+
+Pages 0.1.10 adds a Linked from section in Page information. A bounded read service uses the existing native current-resource search and checks each admitted source's current saved head. It returns only source IDs and titles, counts only readable matches, and pages the results in groups of 20. The query uses the current workspace and its existing page and storage limits. It has no separate index or reconciliation state. Maximum-quota latency has not been measured.
+
+On the installed site, Your first week showed one source. When the owner revoked member read access to the checklist, the collaborator remained on the destination. Activating the stale result did not navigate. Fresh Page information showed zero entries and the exact source read returned 404. Restoring member read made that backlink followable again.
+
+Removing the reference from the current checklist created revision 5. The backlink was absent even though revision 4 remained in history. Restoring revision 4 through Version history created revision 6 with the exact linked body. The backlink reappeared on the destination. The database retained all prior versions, both sharing receipts, and exact unrelated pages, comment and policy data.
+
+### Next authoring check
+
+Use the two installed handbook siblings as the ordering fixture. Add a keyboard-operable author control with an explicit saved order. The command must verify a complete eligible sibling set and its versions under the existing workspace mutation boundary. Refuse partial visibility, changed parents, and stale versions without altering order. Show the new order after reload and verify each body and policy. Preserve the completed move and links while qualifying the reorder.

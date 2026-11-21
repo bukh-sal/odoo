@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages backlinks and revision recovery
+
+Pages 0.1.10 reports current-readable linking pages in Page information. Through normal Share, a collaborator lost and regained a backlink. Removing the link from the current revision hid the backlink while the old revision stayed available. Restoring through history produced a new exact body and returned the link. The [authoring plan](meridian-phase3-authoring-plan.md#installed-backlinks) records the remaining ordering and provider work.
+
 ## 21 November 2026 - current-readable internal Pages links
 
 Installed Pages 0.1.9 added an internal link from the imported checklist to its handbook sibling. The link persisted once, followed by keyboard and returned through Back. Normal sharing revocation made the stale link unavailable without leaving the source. The restored grant brought back the same link. See the [installed reference evidence](meridian-phase3-authoring-plan.md#installed-internal-page-references).
