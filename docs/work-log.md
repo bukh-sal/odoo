@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Pages sibling order
+
+Pages 0.1.11 saved a keyboard reorder of the two handbook siblings and kept it after reload. The normal upgrade preserved content and access, and the reorder changed only one page position and its revision history. Refusal checks covered incomplete, duplicate and stale sets and a readable sibling without edit permission. The [authoring plan](meridian-phase3-authoring-plan.md#installed-sibling-order) records the next optional provider check.
+
 ## 21 November 2026 - installed Pages backlinks and revision recovery
 
 Pages 0.1.10 reports current-readable linking pages in Page information. Through normal Share, a collaborator lost and regained a backlink. Removing the link from the current revision hid the backlink while the old revision stayed available. Restoring through history produced a new exact body and returned the link. The [authoring plan](meridian-phase3-authoring-plan.md#installed-backlinks) records the remaining ordering and provider work.

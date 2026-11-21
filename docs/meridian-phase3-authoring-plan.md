@@ -210,3 +210,9 @@ Removing the reference from the current checklist created revision 5. The backli
 ### Next authoring check
 
 Use the two installed handbook siblings as the ordering fixture. Add a keyboard-operable author control with an explicit saved order. The command must verify a complete eligible sibling set and its versions under the existing workspace mutation boundary. Refuse partial visibility, changed parents, and stale versions without altering order. Show the new order after reload and verify each body and policy. Preserve the completed move and links while qualifying the reorder.
+
+## Installed sibling order
+
+Pages 0.1.11 completed a normal upgrade on the owned site at generation 15. In the in-app browser, the author opened Page information, moved the imported checklist above Your first week by keyboard and saved. Focus moved to the corresponding Move down button after the reorder. The sidebar kept the new order after a reload. Your first week gained one revision for its new position. Both saved bodies and sharing stayed exact. The fixture verified 409 responses for incomplete, duplicate and stale sets and 403 for a readable sibling without edit access. No page changes resulted from those refusals. The explicit reorder is bounded to 100 siblings. Meridian guided the tree presentation. The audited Meridian tree had no equivalent reorder interaction.
+
+Next, trace the installed Taskfiles Documents lookup and its current-access checks. Use the existing declared service boundary to plan one optional Pages reference, including absence and revocation, before changing Pages or the core.

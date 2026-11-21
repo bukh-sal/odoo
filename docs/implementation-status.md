@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-04 | Use a customer record alone and across apps.** The connected customer, JSON round trip and move, [internal links and backlinks](meridian-phase3-authoring-plan.md#installed-backlinks) now have installed proof. Next, let an author organize the two handbook siblings using a complete current set and explicit order. Verify the changed order after reload, preserve both bodies and sharing, and refuse a stale or partial set. Then qualify external providers.
+**M-04 | Use a customer record alone and across apps.** The connected customer, JSON round trip and move, [internal links and backlinks](meridian-phase3-authoring-plan.md#installed-backlinks) now have installed proof. The [handbook sibling reorder](meridian-phase3-authoring-plan.md#installed-sibling-order) has installed proof. Next, review the existing Taskfiles producer and consumer boundary, then implement and qualify one optional Documents reference for Pages, including current access, revocation and provider absence.
 
 **M-03 passed as the second-app reuse slice.** Workboard 0.2.20 kept the prior data through normal upgrade. On a populated board its title aligned with Meridian at matched light 1280 × 720. The stage selector stayed usable by keyboard and the move persisted. Confirmed a shared border style reaches native Partners and Workboard. The wider phase 4 adoption remains open. Review focus after a cross-column move during accessibility qualification.
 
@@ -34,7 +34,7 @@ For each large section, write its detailed implementation plan when that section
 | --- | --- | --- |
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
 | 2. Native workflows | In progress. Footer and keyboard reach passed at simulated reduced width. Native zoom confirmation of M2-V200-01 and paired scenes remain open. | [Native observations](meridian-phase2-review.md) |
-| 3. Independent Pages app | In progress. Sharing, comments, revision restore, template copy, conflict recovery, JSON round trip, handbook move, internal links and backlinks have installed evidence. Ordering, external providers and remaining visual scenes are open. | [Pages review](meridian-phase3-review.md) and [authoring plan](meridian-phase3-authoring-plan.md) |
+| 3. Independent Pages app | In progress. Sharing, comments, revision restore, template copy, conflict recovery, JSON round trip, handbook move, internal links, backlinks and sibling ordering have installed evidence. External providers and remaining visual scenes are open. | [Pages review](meridian-phase3-review.md) and [authoring plan](meridian-phase3-authoring-plan.md) |
 | 4. Cross-app adoption | Open. Workboard reuse and the connected customer journey passed their installed checks. Remaining app adoption and paired scenes are open. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
