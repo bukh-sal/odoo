@@ -1,3 +1,7 @@
+## 21 November 2026 - independent Pages uninstall and source subtraction
+
+A disposable checkpoint clone completed native Pages uninstall and a separately reviewed staged source removal. The first checkpoint retained the checklist and discussion. The staged image removed exactly 21 Pages paths. Both operations preserved the exact Documents bytes, the Cedar Partners record and current membership and sharing rows. The authoring site remains available for the remaining Pages visual checks. [Installed removal](meridian-phase3-review.md#installed-independent-pages-removal)
+
 ## 21 November 2026 - scoped Pages suspension and re-enable
 
 The installed feature cycle hid Pages and denied its stored body in one workspace while Pages stayed usable in the other. The exact Documents download and native customer record stayed available. Re-enable restored the saved checklist, discussion and linked customer without reviving the revoked share. Data and published release stayed exact. [Installed feature cycle](meridian-phase3-review.md#installed-pages-feature-cycle)

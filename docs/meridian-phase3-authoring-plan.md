@@ -46,6 +46,14 @@ Use the restored disposable site at generation 30. Suspend Pages in workspace A 
 
 The [installed feature cycle](meridian-phase3-review.md#installed-pages-feature-cycle) passed both operations. The authoring and recovery walkthrough stays available on port 18742. Use a separate owned cohort for the remaining native uninstall and source subtraction so the walkthrough remains available.
 
+## Independent Pages removal
+
+Use the verified pre-suspension checkpoint from the restored Pages 0.1.21 site. It contains both enabled Pages scopes, the current six pages, the onboarding discussion, revoked share and independent Documents and Partners records. Provision a fresh loopback port, database, filestore and networks for removal. Keep the exact application image and logical resource IDs inside that isolated clone. Check the clone's stored rows, authority, release and normal application reads before changing it. Keep port 18742 and the source checkpoint available.
+
+Review one current-image native uninstall covering only Pages in both workspaces. Verify the Pages app stops being offered while its archive and code remain in the immutable image. Confirm the independent Documents version and Partners record still open and the operation retained a checkpoint containing the Pages content. Then stage one separately audited clean subtraction image with only Pages package paths removed. Review the source-removal plan, require exact removals and unchanged survivor files, and verify absence of Pages executable source and launch routes after apply. Record the retained core and surviving apps. This is the Pages-only removal step. Full removal to the eight-addon image belongs to the final installed combination.
+
+The [installed removal check](meridian-phase3-review.md#installed-independent-pages-removal) passed both operations and verified the surviving apps after source subtraction. The original authoring site is available for the remaining visual comparison.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives
