@@ -40,6 +40,10 @@ On the owned six-app site, the Juniper query survived the keyboard transition fr
 
 In Workboard, preserve explicit cleared task keys during native remount. Put return focus identity on the existing private history entry and resolve it only against a visible card or row after the scoped query finishes. Keep task links and permission checks on the existing route. Qualify one exact Workboard-only upgrade on the integration site, then repeat keyboard Escape and native Back and Forward on the same filtered board and verify the task and its related data.
 
+### Remaining visual differences in Workboard
+
+At the same desktop viewport the content gutter aligns, but the task sheet spans about 760 pixels versus Meridian's 560. The wide overview, nested facts background and repeated section cards push the connected file below the first screen. Use a capped sheet and keep the title, description, status and related items in a compact reading order. Keep the explicit Edit action for the native form. On the board, the visible column is about 340 pixels versus Meridian's 282. Review a populated multi-stage list before selecting a narrower cap. Keep query controls grouped and avoid the prototype's separate shortcut strip. Saved views, intake and labels require separate capability evidence before they can appear as live controls.
+
 ## Remaining consumer slices
 
 Next inspect Workboard list, board and task-sheet return on the owned integration site. Then review Customer work detail and the home, empty and admin states against the existing acceptance matrix. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
