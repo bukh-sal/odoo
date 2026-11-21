@@ -1,5 +1,7 @@
 # Phase3 remaining authoring and integration execution plan
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 Activated16November against installed015/config8 and source6636aa6e. Full goal
 all5phases/1accepted remains. Current owned3pages64heads74receipts2comments,
 copy4/source-template7/handbook53/current authority preserved. No operation replay.
@@ -164,8 +166,6 @@ producer/consumer fixture succeeds; forged old null-title witness still refuses.
 Link is now direct exact3.31.3 already in old lock, every transitive entry exact.
 Import copy distinguishes original validation from normalization; known400 save
 leave warning no longer calls it unresolved.59Node/31Python pass. New editor
-440114B/91e0cd00; worker482599B; same43licensed packages. No017 image/install yet.
-Full goal all5 ACTIVE1/5; phase3 no exit acceptance. NEXT normal017 package/ONE
-clean same-core build/independent upgrade, then continue the retained useful
-transfer/edit/export workflow. Organization/links/providers/recovery/lifecycle,
+440114B/91e0cd00; worker482599B; same43licensed packages. At this checkpoint the 0.1.7 install was pending.
+The upgrade subsequently completed. Its receipt and the next installed workflow check are indexed by [implementation status](implementation-status.md). Organization/links/providers/recovery/lifecycle,
 phase2native200/4/5 remain. No retry of old operations/source injection/cleanup.

@@ -1,10 +1,10 @@
 # Meridian fidelity plan
 
-16 November 2026 · Audit and implementation roadmap · Proposed, zero implementation milestones accepted
+Created 16 November 2026. This plan defines the product outcome and five exit gates. On every resumption use the [implementation status](implementation-status.md) to select work. The goal's original instruction to begin with phase 1 was fulfilled by the [first installed comparison](meridian-phase1-review.md).
 
 ## Implementation goal
 
-**Deliver a coherent, reusable interface across native views and independent apps, using Meridian as the design baseline. Prove it with an installed Partners workflow, a useful page-authoring app and adoption across the existing apps.**
+**Enable a user to find and edit a partner, collaborate on an onboarding handbook and follow related work across independently installed apps. Enable an app author to reproduce Meridian's quality using the documented shared components. Qualify the resulting combination for current access, data preservation and normal removal to the eight-addon core.**
 
 Carry over Meridian's details wherever they help someone navigate, understand a record or finish work. Keep the roomier sizing, wider context pane, quieter filters and below-table pagination. Where the real workflow, access rules or accessibility call for a different design, show the reason and the installed result. The earlier [delivery acceptance](ui-delivery-acceptance.md) establishes the starting point.
 
@@ -58,7 +58,7 @@ The implementation owner maintains one inventory against the pinned reference. F
 
 ## Implementation sequence and exit gates
 
-Only the next phase gets a detailed task plan at activation. Each phase below specifies enough to evaluate the outcome. Record new discrepancies as they appear and update the next phase brief using installed evidence.
+The numbered phases group acceptance evidence. The [delivery order](implementation-status.md#delivery-order) schedules the installed checklist save, the Partners usability correction and an early Workboard reuse demonstration before wider Pages and cross-app work. Phase 4 remains open until all its consumers and the connected journey pass. Only the next large section gets a detailed task plan at activation. Each phase below specifies enough to evaluate the outcome. Record new discrepancies as they appear and update the next phase brief using installed evidence.
 
 | Phase | Implementation and dependencies | Evidence needed to exit |
 | --- | --- | --- |
@@ -91,4 +91,4 @@ Evaluate all remaining controls in the reference editor (mentions, block handles
 * **Review rule.** At phases 1, 3 and 5 show reference and installed originals at comparable scale while following the same task. Use overlays and measurements to locate drift. Judge each finding by its effect on recognition, clarity, ease of use and consistency between apps. Keep an intentional improvement when the installed walkthrough demonstrates its benefit.
 * **Release discipline.** Implement source changes in coherent slices, update affected substrate/asset records and package identities, run targeted regressions during iteration and a canonical host regression on frozen final source. Qualify the real installed desktop routes and narrow fallbacks. Keep the eight-addon image app-free and demonstrate that Pages and its dependencies leave the core through normal removal. Reuse unchanged recovery evidence only with an explicit source boundary.
 
-**Resume point:** write the phase-1 execution plan against the then-current shell, renderer, private Partners source and accepted target frames. Deliver the first installed Partners comparison before authorizing wider visual rollout. This audit adds no implementation or release acceptance points.
+**Resume from the [selected item](implementation-status.md#next-on-reactivation).** Record the installed outcome there and advance in delivery order.

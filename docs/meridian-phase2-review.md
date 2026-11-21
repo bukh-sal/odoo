@@ -1,5 +1,7 @@
 # Meridian phase2: installed review and open visual gates
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 16 November2026. The populated technical implementation is installed on core0.2.56;
 empty core57 now proves the next backend prerequisite with unchanged web56 UI.
 Phase2 is **not accepted yet**: native100% paired captures are now recorded, while

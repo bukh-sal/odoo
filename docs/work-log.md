@@ -1,3 +1,7 @@
+## 21 November 2026 - paused project standing review
+
+Reconciled the 0.1.7 completion receipt, corrected the restart pointer and reviewed progress and sequencing. The implementing agent now starts from a single selected workflow and advances against installed evidence. Archived the old status ledgers and pointed phase notes and the private capsule to the live queue. Acceptance remains one of five Meridian milestones. See the [21 November standing review and restart order](project-standing-review-2026-11-21.md).
+
 ## Meridian phase2 independent Partners12 source adoption - 16 November2026
 
 Private app12 consumes ContextNav and RecordHeader/Layout; counts are ordinary

@@ -1,5 +1,11 @@
 # Modular Platform implementation
 
+## Starting or resuming work
+
+Read [implementation status](docs/implementation-status.md) first. It owns the pause state, selected item, next executable check and evidence needed to advance. The [Meridian plan](docs/meridian-fidelity-plan.md) owns the phase exits. Use the local capsule linked from status for site identifiers and receipts. Historical plans, work logs and chat handoffs record what was known at the time. If an old instruction names a completed step, use the receipt and current status to resume at the first outstanding user outcome.
+
+On reactivation, take one selected item through its installed user or author workflow. Report what the user could do, what persisted or failed, and which decision the evidence supports. Batch compatible changes; choose focused checks during iteration and retain the required final qualification. For a repeated failure, follow specification section 25.4: use the previous result to select a different hypothesis or reconcile an uncertain operation before another write. When the item passes, update the status and continue with its successor. Create the next large section's detailed plan at activation.
+
 ## Product direction (user clarification, 7 November 2026)
 
 This is an independently owned hard fork, not an Odoo-compatible distribution.
@@ -21,7 +27,7 @@ The user authorized implementing the local-only planning specification (currentl
 `.local/removed-from-public/planning/modular_platform_spec.md`) v1.1 through R1,
 with local Git commits and disposable container tests. No publication, paid services, production deployment or destruction of existing user data is authorized.
 
-Before work, read `docs/implementation-status.md` and the active gate's linked evidence/ADRs. Read the local-only specification in full on first implementation, and relevant sections on resumption. Follow its section 25 sequencing and loop rules. The required path is G0 baseline, G1 feasibility, G2 contract freeze, then G3-G7 R1 vertical slices and qualification. R2/R3 are excluded. Do not restart completed work or mark a gate passed without real evidence.
+Read the selected item's linked evidence and ADRs. Read the local-only specification in full on first implementation, and relevant sections on resumption. Section 25 governs sequencing, evidence and repeated failures. R1 completed the G0 baseline, G1 feasibility, G2 contract freeze and G3-G7 vertical slices and qualification for its recorded combinations. Revalidate an affected guarantee when its inputs change. R2/R3 are excluded.
 
 Keep one active work item. Update the status/checklist, acceptance results, blocker register, work log and next-action resume capsule after meaningful results and before stopping. Give rough progress using the gate weights and actual verified work, separately from acceptance counts. Do not inflate progress for documentation or generated files.
 

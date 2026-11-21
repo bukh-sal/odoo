@@ -1,5 +1,7 @@
 # Phase2 - shared navigation, collections and record surfaces
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 Activated16November2026 after the first installed phase1 comparison. Runtime
 source839136685d3/core46/Partners11 is on fresh18740/config6 with14contacts.
 The empty eight-addon45 counterpart is on18741/config1. Original demos stay

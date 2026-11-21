@@ -1,5 +1,7 @@
 # Meridian phase1 installed review
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 16 November2026. Phase1 first-slice technical review is complete. Source839136685d3;
 installed core46/Partners0.1.11 on18740/config6. Eight-addon45 on18741/config1,
 with46's isolated column-budget delta explicitly distinguished. The prototype

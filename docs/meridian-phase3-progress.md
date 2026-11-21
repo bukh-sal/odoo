@@ -1,5 +1,7 @@
 # Phase3 implementation checkpoint
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 16 November 2026. Full Meridian goal remains active; milestones1/5. Phase2's
 visual gates remain open. Core57 is installed on empty18741/config4; the populated
 Partners review remains core56/config18. Pages014 is installed on owned18742; full phase3 remains unaccepted. The latest checkpoint below supersedes earlier next-action notes.
@@ -742,8 +744,6 @@ producer/consumer fixture succeeds; forged old null-title witness still refuses.
 Link is now direct exact3.31.3 already in old lock, every transitive entry exact.
 Import copy distinguishes original validation from normalization; known400 save
 leave warning no longer calls it unresolved.59Node/31Python pass. New editor
-440114B/91e0cd00; worker482599B; same43licensed packages. No017 image/install yet.
-Full goal all5 ACTIVE1/5; phase3 no exit acceptance. NEXT normal017 package/ONE
-clean same-core build/independent upgrade, then continue the retained useful
-transfer/edit/export workflow. Organization/links/providers/recovery/lifecycle,
+440114B/91e0cd00; worker482599B; same43licensed packages. At this checkpoint the 0.1.7 install was pending.
+The upgrade subsequently completed. Its receipt and the next installed workflow check are indexed by [implementation status](implementation-status.md). Organization/links/providers/recovery/lifecycle,
 phase2native200/4/5 remain. No retry of old operations/source injection/cleanup.

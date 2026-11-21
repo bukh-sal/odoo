@@ -2,8 +2,7 @@
 
 Established 13 November 2026 (Asia/Riyadh), from source baseline
 `69a053bd64b11a30835c2f7ff7b4ed3260373847` and the [research record](roadmap-research.md).
-This is the next implementation roadmap. The completed app-free-core/R1 and
-CW-L01 records remain historical acceptance, not unfinished phases of this work.
+PP01 through PP05 are complete within their recorded scopes. This roadmap explains the north star and its earlier qualification. For today's work use the [implementation status](implementation-status.md).
 
 ## North star and starting point
 

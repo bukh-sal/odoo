@@ -1,5 +1,7 @@
 # Phase3: real Pages authoring, sharing and recovery
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 Activated16November2026 against source1b3dfcd951f/core56 and the installed
 phase2 review. One active implementation item is now this phase's prerequisite
 and Pages vertical slice. Phase2's manual visual gates stay open in

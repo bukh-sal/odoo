@@ -1,5 +1,7 @@
 # Phase 1 — shared shell and the Partners directory
 
+> Phase record from November 2026. Use its requirements and observations for the matching item in [implementation status](implementation-status.md). Scheduling notes below describe the work at the time.
+
 Activated 16 November 2026 against source3944c5ecba1 and installed core0.2.41.
 This is the first phase of the [Meridian roadmap](meridian-fidelity-plan.md).
 The first installed slice is qualified within its scope. The corrected46frame,

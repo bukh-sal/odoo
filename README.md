@@ -28,9 +28,9 @@ spelling identifies an internal ABI retained for our archives, not compatibility
 with external Odoo packages.
 
 Use the pinned isolated Python/operator environment and project-owned Docker
-resources described in [PLATFORM.md](PLATFORM.md). The active candidate policy is
-`deploy/distribution-r1-foundation.json`; older policy files/evidence retain their
-historical scope and require the corresponding historical source. Runtime and
+resources described in [PLATFORM.md](PLATFORM.md). The historical foundation candidate used
+`deploy/distribution-r1-foundation.json`. Select the current cohort and its pinned policy
+from the implementation status and linked evidence. Runtime and
 operator deployment use the Docker/release-kit tooling. Obsolete vendor pip and
 OS installer recipes have been retired; the SDK retains its own package metadata.
 
