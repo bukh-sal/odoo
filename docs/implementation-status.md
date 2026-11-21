@@ -1,17 +1,14 @@
 # Implementation status
 
-**Paused by the user.** No implementation is active. On explicit reactivation, take the first open item below. This page selects the work. The [Meridian plan](meridian-fidelity-plan.md) defines acceptance, and the [standing review](project-standing-review-2026-11-21.md) explains the scheduling decision.
+**Active.** M-02 is selected. The [Meridian plan](meridian-fidelity-plan.md) defines acceptance.
 
 **Outcome.** The [product north star](product-platform-roadmap.md#north-star-and-starting-point) guides this round. Partners should earn its place on its own. A team adding work and document apps should be able to act on related items from the customer record and return in context. Pages demonstrates independent handbook authoring and collaboration. An app author can deliver that quality using documented shared components. Removing the apps leaves the eight-addon core. Meridian supplies the visual reference. Current access, data preservation and normal recovery are part of the product.
 
 ## Next on reactivation
 
-**M-01 | Make an imported checklist editable after reload.** Owner: the implementing agent. Existing installed Pages 0.1.7 contains the correction. This is the only selected item.
+**M-02 | Make the Partners footer and full-page create form usable at native 200%.** The native collection query now defaults to scrolling with its table and footer. The application rail uses the shared icon normalizer. Build the candidate, use the owned Partners fixture, and repeat the zoom, keyboard and reference checks in the delivery order below.
 
-1. Read the local capsule at `.local/core-reset/08-current-status.md` for the exact target and receipts. Check the owned target and the current page head read-only. If an earlier session already saved the intended edit, verify that result. If the target or outcome differs, reconcile it before writing.
-2. In the in-app browser, open **First-week check-in** on the owned Pages site. Toggle one task using the ordinary editor, save, then reopen the page. Verify the task state, existing link and surrounding content. Use a fresh edit of the existing page. The previous rejected draft and the completed upgrade are historical evidence.
-3. Pass when a fresh read shows the intended edit and exactly one corresponding new revision and save receipt, with previous history and authority preserved. Record the before/after head and receipt and the browser result. Advance to M-02.
-4. On a refused save, capture the actual response and durable head. On an uncertain save, reconcile the receipt before another write. Diagnose any mismatch at the editor/server boundary, preserve the draft, and change the smallest responsible component. An installation or test run alone cannot close M-01.
+**M-01 passed.** The original Docker assets disappeared during the pause. A fresh disposable site restored the last Pages checkpoint, verified the saved rows and filestore, and upgraded through a new ordinary operation with the exact Pages 0.1.7 image. In the in-app browser, one checklist edit autosaved and survived reload. The page gained exactly one revision and receipt. Its link, table, prior history, comments and access were preserved. Receipts and the active target are in the local capsule.
 
 ## Delivery order
 
@@ -19,7 +16,7 @@ One item at a time. Move the selection when its observable outcome is recorded. 
 
 | Item | User or author outcome | Evidence that advances the queue |
 | --- | --- | --- |
-| M-01 | Reopen and edit an imported checklist. | Installed save and reload as specified above. |
+| M-01 | Reopen and edit an imported checklist. | Passed on the restored disposable site. |
 | M-02 | Use the native Partners directory and create form comfortably at 200%. | Entire footer visible at maximum scroll, pager operable, last creation field reachable by keyboard. Recheck the navigation icon finding and matched native menu, selection and error scenes in light/dark. Resolve material findings and record remaining phase 2 exits. [Native review](meridian-phase2-review.md) |
 | M-03 | Build a second app workflow from the author guide. | Using the [shared UI author guide](ui-author-patterns.md), switch Workboard list to board, open a task and return to the same context. Demonstrate that Partners and Workboard consume a common styling change. Record exports used, app-owned behavior, workarounds and paired installed/reference captures. This is the first phase 4 slice. |
 | M-04 | Use a customer record alone and across apps. | First demonstrate finding and editing a customer with Partners alone. With work and document apps installed, open that customer, follow an authorized task or file, act on it and return to the same customer without re-entering information. Check missing-provider and revoked-access behavior. Then finish the remaining Pages handbook, transfer, organization and provider cases and other phase 4 adoptions. [Phase exits and scene list](meridian-fidelity-plan.md) |
@@ -29,11 +26,11 @@ For each large section, write its detailed implementation plan when that section
 
 ## Acceptance and open findings
 
-| Meridian phase | Standing at pause | Evidence |
+| Meridian phase | Standing | Evidence |
 | --- | --- | --- |
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
 | 2. Native workflows | In progress. Sticky search covers the footer at native 200% (M2-V200-01). Deep keyboard reach remains unverified. | [Native observations](meridian-phase2-review.md) |
-| 3. Independent Pages app | In progress. Installed sharing, comments, revision restore, template copy and conflict recovery; imported-content save is the first open task. Generic rail fallback M3-I014 belongs in the shared UI batch. | [Pages review](meridian-phase3-review.md) and [dated evidence](meridian-phase3-progress.md) |
+| 3. Independent Pages app | In progress. Installed sharing, comments, revision restore, template copy and conflict recovery; imported-content save and reload passed. Generic rail fallback M3-I014 belongs in the shared UI batch. | [Pages review](meridian-phase3-review.md) and [dated evidence](meridian-phase3-progress.md) |
 | 4. Cross-app adoption | Open. Next proof is Workboard after the native batch. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
@@ -41,7 +38,7 @@ For each large section, write its detailed implementation plan when that section
 
 ## Evidence and maintenance
 
-21 November 2026 planning review, branch `platform/r1`. Last installed source `b8622729f83`. The private 0.1.7 upgrade completion and target agree on generation 10. Runtime availability on reactivation needs a fresh check. The historical gate ledger records the R1 spec digest, environment, locks, prior acceptance and exclusions. Local evidence and private app sources stay local.
+21 November 2026 reactivation, branch `platform/r1`. Last installed source `b8622729f83`. The private 0.1.7 upgrade completion and target agree on generation 10. The live replacement and matched receipts are identified in the local capsule. The historical gate ledger records the R1 spec digest, environment, locks, prior acceptance and exclusions. Local evidence and private app sources stay local.
 
 When a workflow exposes a limitation, record the user impact, the component that owns it and the reason to fix or retain it. Keep domain behavior in the app. Introduce a shared primitive when reuse or a platform guarantee such as current access requires it. Use an installed counterexample to decide.
 

@@ -74,12 +74,22 @@ test('local icons accept semantic/explicit legacy aliases and fall back for unkn
     const icon = new Icon({name: 'constructor', size: NaN});
     assert.equal(icon.nodes, geometry.box); assert.equal(icon.size, 18);
 });
-test('pinned geometry contains only declarative SVG shapes and attributes, never an execution or asset seam', () => {
+test('application rail uses the shared icon normalizer for manifest names', async () => {
+    const source = await read('webclient/shell/shell.js');
+    const method = source.match(/^    icon\(app\) \{[^]*?^    }/m)[0];
+    const Shell = new Function('iconName', 'return class {' + method + '}')(iconName);
+    const shell = new Shell();
+    assert.equal(shell.icon({appIcon: 'file_text'}), 'file-text');
+    assert.equal(shell.icon({appIcon: 'https://icons.invalid/pic'}), 'box');
+    assert.equal(shell.icon({}), 'box');
+});
+test('pinned geometry uses stable positional keys and contains only declarative SVG shapes', async () => {
     const tags = new Set(['path', 'line', 'polyline', 'polygon', 'rect', 'circle', 'ellipse']);
     for (const nodes of Object.values(geometry)) for (const node of nodes) {
-        assert.ok(tags.has(node.tag)); assert.equal(typeof node.key, 'string');
+        assert.ok(tags.has(node.tag));
         for (const key of Object.keys(node.attrs)) assert.ok(!/^on|href|style|src/i.test(key));
     }
+    assert.match(await read('interface/icon.xml'), /t-foreach="nodes" t-as="node" t-key="node_index"/);
 });
 const translation = (text, ...args) => text.replace(/%s/g, () => args.shift());
 const {BreadcrumbTrail} = new Function('Component', 'Icon', '_t', clean(await read('interface/breadcrumb_trail.js')) + ';return {BreadcrumbTrail};')(class{}, Icon, translation);

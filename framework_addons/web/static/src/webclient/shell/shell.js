@@ -10,7 +10,7 @@ import { user } from "@web/core/user";
 import { _t } from "@web/core/l10n/translation";
 import { PageHeader } from "@web/interface/page_header";
 import { StatusMessage } from "@web/interface/status_message";
-import { Icon } from "@web/interface/icon";
+import { Icon, iconName } from "@web/interface/icon";
 import { useContextPreference } from "@web/interface/context_preference";
 import { ContextNav, contextTone } from "@web/interface/context_nav";
 import { useRailPreferences, railAppId } from "@web/interface/rail_preferences";
@@ -144,8 +144,7 @@ export class Shell extends Component {
     get workspaceUtilities() { return this.utilities.filter(item => item.region === "workspace"); }
     get trailingUtilities() { return this.utilities.filter(item => item.region !== "workspace"); }
     icon(app) {
-        const icon = app.appIcon;
-        return /^[a-z][a-z0-9-]*$/.test(icon || "") ? icon : "box";
+        return iconName(app.appIcon);
     }
     appTone(app) { return this.contextPresentation(app).tone; }
     href(menu) {

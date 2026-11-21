@@ -38,6 +38,9 @@ test('actual native display keeps query during selection and honors explicit aut
     const p=new Producer();p.hasSelectedRecords=true;p.collectionMeta='15 matching records';
     const flags={searchBar:true};p.props={display:{controlPanel:flags}};
     assert.equal(p.display.controlPanel.layoutActions,true);assert.equal(p.display.controlPanel.table,true);assert.deepEqual(flags,{searchBar:true});
+    assert.equal(p.display.controlPanel.adaptToScroll, false);
+    flags.adaptToScroll = true;
+    assert.equal(p.display.controlPanel.adaptToScroll, true);
     flags.layoutActions=false;assert.equal(p.display.controlPanel.layoutActions,false);
     p.props.display.controlPanel=false;assert.equal(p.display,p.props.display);
 });

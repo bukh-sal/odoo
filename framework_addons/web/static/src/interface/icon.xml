@@ -5,7 +5,7 @@
          class="mp-icon" t-att-class="props.className + (props.directional ? ' is-directional' : '')"
          t-att-width="size" t-att-height="size" focusable="false"
          t-att-aria-hidden="props.label ? undefined : 'true'" t-att-role="props.label ? 'img' : undefined" t-att-aria-label="props.label">
-      <t t-foreach="nodes" t-as="node" t-key="node.key"><t t-tag="node.tag" t-att="node.attrs"/></t>
+      <t t-foreach="nodes" t-as="node" t-key="node_index"><t t-tag="node.tag" t-att="node.attrs"/></t>
     </svg>
   </t>
 </templates>

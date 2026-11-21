@@ -523,6 +523,8 @@ export class ListController extends Component {
             controlPanel: {
                 ...controlPanel,
                 table: true,
+                // On short screens the table, query and footer share one vertical flow.
+                adaptToScroll: controlPanel.adaptToScroll ?? false,
                 layoutActions: controlPanel.layoutActions !== false,
                 collectionMeta: this.collectionMeta,
             },

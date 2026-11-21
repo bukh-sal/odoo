@@ -1,3 +1,7 @@
+## 21 November 2026 - imported checklist persisted
+
+M-01 passed on a fresh disposable clone of the pre-upgrade checkpoint. The original daemon no longer had the site assets. The preserved database and filestore matched the existing business and authority snapshots. A fresh reviewed operation deployed the retained Pages 0.1.7 image. One task toggle autosaved and persisted after reload, with exactly one matching revision and receipt. The existing link, table, history and access were verified. M-02 is current. Local operation and browser evidence are indexed by the private capsule.
+
 ## 21 November 2026 - product north star
 
 Adopted the [team and app-author promises](product-platform-roadmap.md#north-star-and-starting-point). The first major product demonstration after Workboard now follows a customer in Partners alone and with connected work and documents.
