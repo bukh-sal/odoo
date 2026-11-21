@@ -8,7 +8,7 @@
 | The same core and five other apps with Pages 0.1.27 | Port 18751 proved the 106-member Share form, save and reload, exact unrelated grant and default preservation, and stale and foreign refusal. Port 18745 upgraded normally to generation 19 and reopened the saved handoff and Share in the browser. Port 18752 completed normal native and source removal to the same audited eight-addon inventory. The desktop browser verified empty Home, Preferences and Background Jobs. |
 | Core 0.2.67 and Pages 0.1.24 in the six-app recovery cohort | Port 18748 exercised the controlled fault, closed restore, current revocation and separate resume. It retains its checkpoint and failed source. |
 
-These are exact local combinations. The native 200% checks are open. [Meridian evidence and retained limitations](meridian-phase5-plan.md)
+These are the accepted local desktop combinations. Native 200% is deferred and unverified on the final release. [Meridian evidence and retained limitations](meridian-phase5-plan.md)
 
 ## Earlier shared UI qualification
 

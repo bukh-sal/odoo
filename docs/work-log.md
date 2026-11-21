@@ -1,3 +1,7 @@
+## 21 November 2026 - Meridian desktop acceptance closed
+
+The owner accepted desktop completion and deferred native 200% to accessibility follow-up. Archived only the 11 synthetic paging records. Their archive events were verified, along with the exact prior Partners rows, prior outbox events and current Pages revision and authority. All five Meridian phases passed in the accepted scope. [Final exit review](meridian-phase5-plan.md#exit-evidence-reconciliation)
+
 ## 21 November 2026 - exact app-free Home after Pages 0.1.27 removal
 
 In-app keyboard entry reached empty Home on port 18752 generation 4. The launcher showed no apps, Preferences opened and closed without edits, and Background Jobs reported no records in the same workspace. The 1280 by 720 original and exact target pin are indexed. [Exact removal and desktop acceptance](meridian-phase5-plan.md#exact-pages-0127-removal)
