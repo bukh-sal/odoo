@@ -1,3 +1,7 @@
+## 21 November 2026 - installed contextual Pages block insertion
+
+Pages 0.1.23 uses the shared popover from its toolbar and empty paragraph, with a narrow-screen dialog. The installed comparison verified desktop placement, search, keyboard focus return and one saved Heading 2 after reload. The disposable page is isolated from the original handbook and existing content and authority stayed exact. [Installed insertion and custody](meridian-phase3-review.md#installed-contextual-block-insertion)
+
 ## 21 November 2026 - installed Pages sharing and history refinement
 
 Compared the handbook's sharing, history, menu, insertion and discussion with Meridian. Pages 0.1.22 explains default, retained and additional access separately, brings version history next to the current revision, and gives distinct loading and error states. Installed light and dark sharing, narrow keyboard reach, delayed history and recovery from a failed read passed. Page content, history, comments and authority matched their baseline. [Paired visual and workflow review](meridian-phase3-review.md#matched-collaboration-and-editor-controls)
