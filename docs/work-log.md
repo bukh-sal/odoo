@@ -1,6 +1,6 @@
 ## 21 November 2026 - installed Pages link to a fixed Documents revision
 
-Pages and Documents 0.1.12 passed the installed pinned-reference workflow. The handbook saved the reference once, reopened it after reload and opened the original revision after a newer upload. The [installed pin evidence](meridian-phase3-authoring-plan.md#installed-document-pin) records the remaining provider lifecycle checks.
+Pages and Documents 0.1.12 passed the installed pinned-reference workflow. The handbook saved the reference once, reopened it after reload and opened the original revision after a newer upload. Suspending Documents in the fixture workspace hid the label and link while keeping the page usable. Re-enable restored the exact pin. A byte-verified standalone Pages image is ready for the independent uninstall and source subtraction check. [Installed evidence](meridian-phase3-authoring-plan.md#installed-document-pin)
 
 ## 21 November 2026 - installed Pages sibling order
 
