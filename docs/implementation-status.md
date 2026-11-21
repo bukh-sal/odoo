@@ -1,12 +1,14 @@
 # Implementation status
 
-**Active.** M-02 is selected. The [Meridian plan](meridian-fidelity-plan.md) defines acceptance.
+**Active.** M-03 is selected. The [Meridian plan](meridian-fidelity-plan.md) defines acceptance.
 
 **Outcome.** The [product north star](product-platform-roadmap.md#north-star-and-starting-point) guides this round. Partners should earn its place on its own. A team adding work and document apps should be able to act on related items from the customer record and return in context. Pages demonstrates independent handbook authoring and collaboration. An app author can deliver that quality using documented shared components. Removing the apps leaves the eight-addon core. Meridian supplies the visual reference. Current access, data preservation and normal recovery are part of the product.
 
 ## Next on reactivation
 
-**M-02 | Make the Partners footer and full-page create form usable at native 200%.** The native collection query now defaults to scrolling with its table and footer. The application rail uses the shared icon normalizer. Build the candidate, use the owned Partners fixture, and repeat the zoom, keyboard and reference checks in the delivery order below.
+**M-03 | Prove shared UI reuse in Workboard.** Use the [Workboard implementation plan](meridian-workboard-reuse-plan.md). Build the matching empty-core and Workboard candidates, then install through normal staging on a fresh owned site. The reference stays open in the in-app browser.
+
+**M-02 partial installed proof.** Core 0.2.60 is installed on an isolated Partners fixture. At a simulated 622 × 394 CSS viewport the whole footer was visible at maximum scroll, the keyboard advanced to page 2, and Tab reached the last Notes field. A blank create produced the required-name error and was discarded. All 18 partner rows remained exact. Browser dev tools reported native zoom 100%. Close native 200% and remaining paired scenes before accepting Phase 2. Workboard can proceed independently.
 
 **M-01 passed.** The original Docker assets disappeared during the pause. A fresh disposable site restored the last Pages checkpoint, verified the saved rows and filestore, and upgraded through a new ordinary operation with the exact Pages 0.1.7 image. In the in-app browser, one checklist edit autosaved and survived reload. The page gained exactly one revision and receipt. Its link, table, prior history, comments and access were preserved. Receipts and the active target are in the local capsule.
 
@@ -31,7 +33,7 @@ For each large section, write its detailed implementation plan when that section
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
 | 2. Native workflows | In progress. Sticky search covers the footer at native 200% (M2-V200-01). Deep keyboard reach remains unverified. | [Native observations](meridian-phase2-review.md) |
 | 3. Independent Pages app | In progress. Installed sharing, comments, revision restore, template copy and conflict recovery; imported-content save and reload passed. Generic rail fallback M3-I014 belongs in the shared UI batch. | [Pages review](meridian-phase3-review.md) and [dated evidence](meridian-phase3-progress.md) |
-| 4. Cross-app adoption | Open. Next proof is Workboard after the native batch. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
+| 4. Cross-app adoption | Open. Workboard is the selected reuse proof. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
 **Meridian acceptance: 1/5.** Earlier R1 passed 99/99 required checks and earned 100 weighted points. PP01-05 and UI-D03-06 passed their recorded scopes. Those figures describe distinct releases. R2/R3 remain excluded.

@@ -1,3 +1,7 @@
+## 21 November 2026 - installed short-viewport Partners proof
+
+Fresh disposable Partners checkpoint clone upgraded through the exact reviewed core 0.2.60 operation. The final image passed a 14-layer audit. In the in-app browser at simulated CSS 622 × 394, the query scrolled away, the full pagination footer cleared it at maximum scroll, and keyboard Next reached records 11–18. Tab reached Notes in full-page creation. Blank save focused missing Name and discard left all 18 records exact. Desktop evidence at 1280 × 720 places both titles on x344, with the reference title at y109 and live y80. Native 200% remains pending. M-03 is ready and has an [implementation plan](meridian-workboard-reuse-plan.md).
+
 ## 21 November 2026 - imported checklist persisted
 
 M-01 passed on a fresh disposable clone of the pre-upgrade checkpoint. The original daemon no longer had the site assets. The preserved database and filestore matched the existing business and authority snapshots. A fresh reviewed operation deployed the retained Pages 0.1.7 image. One task toggle autosaved and persisted after reload, with exactly one matching revision and receipt. The existing link, table, history and access were verified. M-02 is current. Local operation and browser evidence are indexed by the private capsule.
