@@ -165,7 +165,17 @@ export class Shell extends Component {
     icon(app) {
         return iconName(app.appIcon);
     }
-    appTone(app) { return this.contextPresentation(app).tone; }
+    appTone(app) {
+        const { tone } = this.contextPresentation(app);
+        if (tone !== "neutral") return tone;
+        switch (this.icon(app)) {
+            case "users": return "amber";
+            case "file-text": return "blue";
+            case "folder": return "slate";
+            case "list-checks": return "violet";
+            default: return tone;
+        }
+    }
     href(menu) {
         const path = menu.actionPath || "action-" + menu.actionID;
         const workspace = new URLSearchParams(browser.location.search).get("workspace");

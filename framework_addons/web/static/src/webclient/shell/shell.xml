@@ -6,7 +6,7 @@
         <div class="mp-shell-workspace" role="group" aria-label="Workspace">
           <button class="mp-shell-home" t-on-click="openHome" t-att-aria-label="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
                   t-att-title="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
-                  t-att-aria-current="homeActive ? 'page' : undefined"><Icon name="'grid-2x2'" size="20"/></button>
+                  t-att-aria-current="homeActive ? 'page' : undefined"><Icon name="'house'" size="20"/></button>
           <t t-foreach="workspaceUtilities" t-as="item" t-key="item.key">
             <ErrorHandler onError="error => this.handleItemError(error)"><t t-component="item.Component"/></ErrorHandler>
           </t>

@@ -19,7 +19,11 @@
     }
     &:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: 2px; }
 }
-.mp-rail-apps { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; min-height: 0; }
+.mp-rail-apps {
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    width: 100%; min-height: 0; padding-block: 4px; overflow: auto; scrollbar-width: thin;
+    .mp-rail-button { flex-shrink: 0; }
+}
 .mp-rail-account {
     margin-block-start: auto;
     .o_user_menu { display: block !important; }

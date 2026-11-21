@@ -47,6 +47,16 @@ test('home uses the normal action transition and distinguishes a stale app from 
     assert.equal(shell.blocked,true);
 });
 
+test('rail tones follow semantic icons with a neutral fallback and allow an explicit app tone', async () => {
+    const { shell, providers } = await shellFixture();
+    const app = { id: 1, pluginID: 'example.owner', appIcon: 'file-text' };
+    assert.equal(shell.appTone(app), 'blue');
+    assert.equal(shell.appTone({ ...app, appIcon: 'list-checks' }), 'violet');
+    assert.equal(shell.appTone({ ...app, appIcon: 'box' }), 'neutral');
+    providers.set(app.pluginID, { tone: 'green' });
+    assert.equal(shell.appTone(app), 'green');
+});
+
 test('optional context selects only current accessible app, supplies normal menu context and bounds its tone',async()=>{
     const f=await shellFixture();const app={id:1,pluginID:'example.owner',name:'Directory',actionID:10};
     class OwnerContext extends f.Component {}
