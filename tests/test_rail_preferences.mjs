@@ -5,6 +5,7 @@ import test from 'node:test';
 const root=new URL('../framework_addons/web/static/src/',import.meta.url);
 const source=async path=>(await readFile(new URL(path,root),'utf8')).replace(/^import .*;\r?\n/gm,'').replace(/^export /gm,'');
 const preference=await source('interface/rail_preferences.js');
+const home=await source('webclient/shell/workspace_home.js');
 const editor=await source('interface/rail_customization.js');
 const A='84fa4ab9-24d7-4bc2-bf5b-4dde890494b5',B='39b81592-aac8-4918-8e15-349679c1a2db';
 const apps=[{id:1,xmlid:'a.root',name:'Alpha'},{id:2,pluginID:'example.b',name:'Beta'},{id:3,name:'Gamma'}];
@@ -18,6 +19,25 @@ function fixture() {
     return {api,values,events,effects,listeners,user,session,browser,bus};
 }
 const api=fixture().api;
+
+test('workspace home remembers recent app visits within one scope and resolves only current apps',()=>{
+    const f=fixture(),storage=f.browser.localStorage;
+    const {workspaceHomeKey,rememberWorkspaceApp,recentWorkspaceApps}=new Function(
+        'railAppId','railPreferenceKey','readRailPins','writeRailPins',
+        home+';return {workspaceHomeKey,rememberWorkspaceApp,recentWorkspaceApps};')(
+        ...['railAppId','railPreferenceKey','readRailPins','writeRailPins'].map(name=>api[name]));
+    const key=workspaceHomeKey(5,'db',A);
+    assert.notEqual(key,api.railPreferenceKey(5,'db',A));
+    assert.equal(workspaceHomeKey(5,'db','none'),null);
+    const visits=[...apps,...[4,5,6].map(id=>({id,name:'App '+id}))];
+    for(const app of visits)assert.equal(rememberWorkspaceApp(storage,key,app),true);
+    assert.deepEqual(recentWorkspaceApps(storage,key,visits).map(app=>app.id),[6,5,4,3,2]);
+    assert.equal(rememberWorkspaceApp(storage,key,visits.at(-1)),false);
+    assert.deepEqual(recentWorkspaceApps(storage,key,apps).map(app=>app.name),['Gamma','Beta']);
+    for(const different of [workspaceHomeKey(5,'db',B),workspaceHomeKey(6,'db',A),workspaceHomeKey(5,'other',A)]){
+        assert.deepEqual(recentWorkspaceApps(storage,different,visits),[]);
+    }
+});
 
 test('rail identity is stable and its key isolates account, database and workspace',()=>{
     assert.deepEqual(apps.map(api.railAppId),['xmlid:a.root','plugin:example.b','menu:3']);

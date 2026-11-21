@@ -8,7 +8,10 @@ import { useBus, useService } from "@web/core/utils/hooks";
 import { ActionContainer } from "./actions/action_container";
 import { NavBar } from "./navbar/navbar";
 import { Shell } from "./shell/shell";
+import { WORKSPACE_HOME, workspaceHomeKey } from "./shell/workspace_home";
+import "./shell/workspace_home_action";
 import { session } from "@web/session";
+import { user } from "@web/core/user";
 
 import { Component, onMounted, onWillStart, useExternalListener, useState } from "@odoo/owl";
 import { router, routerBus } from "@web/core/browser/router";
@@ -150,6 +153,10 @@ export class WebClient extends Component {
     }
 
     _loadDefaultApp() {
+        if (this.sharedShell && this.menuService.workspaceScoped &&
+            workspaceHomeKey(user.userId, session.db, router.current.workspace)) {
+            return this.actionService.doAction(WORKSPACE_HOME, { clearBreadcrumbs: true });
+        }
         // Selects the first root menu if any
         const root = this.menuService.getMenu("root");
         const firstApp = root.children[0];

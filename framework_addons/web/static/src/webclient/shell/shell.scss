@@ -72,8 +72,47 @@
 .mp-shell-action { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 .mp-shell-action.is-empty { flex: 0 0 0; }
 .mp-shell-action[hidden] { display: none; }
+.mp-shell-action:has(+ .mp-workspace-home) { flex: 0 0 auto; }
 .o_web_client:has(.mp-shell-action[hidden]) .o_dialog.o_inactive_modal { visibility: hidden; }
 .mp-shell-empty { padding: 40px; max-width: 620px; }
+.mp-workspace-home {
+    flex: 1;
+    min-block-size: 0;
+    overflow: auto;
+    padding: clamp(20px, 4vw, 48px);
+    h1 { font: 650 28px/1.3 var(--mp-ui-font); margin-block: 0 24px; }
+    h2 { color: var(--mp-ui-ink); font: 600 15px/1.4 var(--mp-ui-font); margin-block: 0 10px; }
+    section + section { margin-block-start: 24px; }
+    .mp-home-apps {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 205px), 1fr));
+        gap: 10px;
+        margin: 0;
+        padding: 0;
+        max-inline-size: 960px;
+        list-style: none;
+        li { min-inline-size: 0; }
+        a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-block-size: 56px;
+            padding: 10px 12px;
+            border: 1px solid var(--mp-ui-divider);
+            border-radius: var(--mp-ui-radius);
+            background: var(--mp-ui-surface);
+            color: var(--mp-ui-ink);
+            font: 500 14px/1.4 var(--mp-ui-font);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+            &:hover { background: var(--mp-ui-hover); }
+            &:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: 2px; }
+            .mp-icon { flex: none; }
+            .mp-home-app-arrow { color: var(--mp-ui-muted); margin-inline-start: auto; }
+        }
+    }
+    .mp-home-recents a { min-block-size: 44px; }
+}
 .mp-app-chooser { min-width: 240px; width: 380px; max-width: 95vw; max-height: 70vh; overflow-y: auto; .dropdown-item { display: flex; gap: 12px; white-space: normal; } }
 .mp-shell-context-controls { display: flex; flex: 0 0 auto; align-items: center; margin-inline-start: var(--mp-shell-rail); padding-inline: 12px; border-block-end: 1px solid var(--mp-ui-divider); }
 .mp-shell-context-controls:empty { display: none; }

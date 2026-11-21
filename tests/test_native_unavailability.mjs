@@ -9,6 +9,7 @@ const target=root;
 const base='framework_addons/web/static/src/';
 const strip=text=>text.replace(/^import[\s\S]*?from\s*["'][^"']+["'];\r?\n/gm,'').replace(/\bexport (?=(?:class|const|function)\b)/g,'');
 async function evaluate(path,context,returns,at=target){
+ if(path==='webclient/shell/shell.js')context={WORKSPACE_HOME:'workspace-home',...context};
  const code=strip(await readFile(resolve(at,base+path),'utf8'));
  return new Function(...Object.keys(context),code+'\nreturn {'+returns+'};')(...Object.values(context));
 }

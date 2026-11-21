@@ -84,6 +84,14 @@ Starting on the native Juniper Works record, the operator opened its Work tab an
 
 The ordinary checkpointed upgrade changed only Delivery and its archive, with no declaration expansion. The final custody check matched the business and authority snapshots and all three protected targets. The browser test continued to use the original connected task. A separately authorized synthetic completed task provided the second group. Focused source checks passed 20 JavaScript and 3 Python tests.
 
+## Workspace home, empty state and administration
+
+Meridian Home collects the next things a user can act on. The installed workspace instead opens its first app, and its populated launcher is only a menu. Introduce a native workspace home with the shared header, authorized app cards and recent app destinations. Persist only bounded navigation identities for the current user, database and workspace in the tab session. Resolve names and destinations from the current scoped menu on every render. Do not infer record recents, notification groups or favorite tasks from the shell.
+
+Use the workspace home as the successful scoped default and a normal action with the existing draft leave guard. Keep scope-free raw web and direct app routes working. A genuinely app-free workspace shows an explanatory empty state and keeps the account and workspace utilities. A failed or revoked menu source stays in the existing unavailable state. Compare populated, empty and narrow home on installed images. Verify app opening and Back, recents with two real app visits, keyboard access to job history and the account preferences route.
+
+Meridian's settings are a reference for organization and spacing. The app-free core intentionally owns personal job history and preferences. Workspace membership and application lifecycle administration use the existing operator boundary. Evaluate those available entry points without adding prototype controls for billing, permissions edits or policy changes.
+
 ## Remaining consumer slices
 
 Next compare the populated workspace home, empty workspace and administrative states against Meridian. Start from the owned integration site and use a separately owned empty-core target for any check requiring all apps absent. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.

@@ -14,10 +14,12 @@ async function shellFixture() {
     const focused = [], effects = [], refs = {}, ui = {isSmall:true}, providers=new Map(),dialogs=[];
     const blank = class {};
     const module = await load('../framework_addons/web/static/src/webclient/shell/shell.js', {
-        Icon: blank, useSubEnv: () => {}, useContextPreference: () => ({collapsed:false,toggle(){}}),
+        Icon: blank, iconName: name => name || 'grid-2x2',
+        useSubEnv: () => {}, useContextPreference: () => ({collapsed:false,toggle(){}}),
         useRailPreferences: apps => ({get apps(){return apps();},pins:null,save:()=>true}),
         railAppId: app => 'menu:'+app.id, contextTone: tone => ['amber','green','blue','violet','slate'].includes(tone)?tone:'neutral',
-        RailCustomization: blank, WorkspaceHelp: blank,
+        RailCustomization: blank, WorkspaceHelp: blank, WORKSPACE_HOME: 'workspace-home',
+        session: {db:'test-db'}, workspaceHomeKey: () => 'current-home',
         Component: blank, Dialog: class {static props = {};}, Dropdown: blank, DropdownItem: blank,
         xml: strings => strings.join(''), window: {}, document: {activeElement:null},
         ErrorHandler: blank, UserMenu: blank, PageHeader: blank, StatusMessage: blank, ContextNav: blank,
@@ -29,6 +31,21 @@ async function shellFixture() {
     const shell = new module.Shell(); shell.env = {bus:{},isSmall:true}; shell.setup();
     return {shell, ui, focused, effects, refs,providers,dialogs,Component:blank};
 }
+
+test('home uses the normal action transition and distinguishes a stale app from workspace denial',async()=>{
+    const {shell}=await shellFixture();
+    const calls=[];
+    shell.menu={workspaceScoped:true,unavailable:false,currentAppUnavailable:true};
+    shell.action={currentController:{action:{tag:'old-app'}},doAction:(...args)=>calls.push(args)};
+    assert.equal(shell.blocked,true);
+    shell.openHome();
+    assert.deepEqual(calls,[['workspace-home',{clearBreadcrumbs:true}]]);
+    shell.action.currentController={action:{tag:'workspace-home'}};
+    assert.equal(shell.current,undefined);
+    assert.equal(shell.blocked,false);
+    shell.menu.unavailable=true;
+    assert.equal(shell.blocked,true);
+});
 
 test('optional context selects only current accessible app, supplies normal menu context and bounds its tone',async()=>{
     const f=await shellFixture();const app={id:1,pluginID:'example.owner',name:'Directory',actionID:10};

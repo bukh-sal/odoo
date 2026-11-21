@@ -4,7 +4,9 @@
     <div class="mp-shell-frame" t-att-data-navigation-revision="state.revision" t-on-keydown="closeContext">
       <header class="mp-shell-topbar">
         <div class="mp-shell-workspace" role="group" aria-label="Workspace">
-          <button class="mp-shell-home" t-on-click="reopenWorkspace" aria-label="Open workspace in a new tab" title="Open workspace in a new tab"><Icon name="'grid-2x2'" size="20"/></button>
+          <button class="mp-shell-home" t-on-click="openHome" t-att-aria-label="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
+                  t-att-title="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
+                  t-att-aria-current="homeActive ? 'page' : undefined"><Icon name="'grid-2x2'" size="20"/></button>
           <t t-foreach="workspaceUtilities" t-as="item" t-key="item.key">
             <ErrorHandler onError="error => this.handleItemError(error)"><t t-component="item.Component"/></ErrorHandler>
           </t>
@@ -69,6 +71,32 @@
             <p>The current view is hidden because its access or deployment could not be verified. Unsaved changes are kept in this tab.</p>
             <button class="btn btn-primary" t-on-click="reopenWorkspace">Reopen workspace in a new tab</button>
           </section>
+          <main t-elif="homeActive" class="mp-workspace-home" aria-labelledby="mp-workspace-home-title">
+            <h1 id="mp-workspace-home-title">Workspace home</h1>
+            <t t-if="homeKey and apps.length">
+              <section t-if="recentApps.length" aria-labelledby="mp-workspace-recent">
+                <h2 id="mp-workspace-recent">Recently opened</h2>
+                <ul class="mp-home-apps mp-home-recents">
+                  <li t-foreach="recentApps" t-as="app" t-key="app.id">
+                    <a t-att-href="href(app)" t-on-click="event => this.select(event, app)">
+                      <Icon name="icon(app)" size="18"/><bdi t-esc="app.name"/>
+                    </a>
+                  </li>
+                </ul>
+              </section>
+              <section aria-labelledby="mp-workspace-apps">
+                <h2 id="mp-workspace-apps">Applications</h2>
+                <ul class="mp-home-apps">
+                  <li t-foreach="apps" t-as="app" t-key="app.id">
+                    <a t-att-href="href(app)" t-on-click="event => this.select(event, app)" t-att-data-tone="appTone(app)">
+                      <Icon name="icon(app)" size="21"/><bdi t-esc="app.name"/><Icon className="'mp-home-app-arrow'" name="'chevron-right'" directional="true" size="15"/>
+                    </a>
+                  </li>
+                </ul>
+              </section>
+            </t>
+            <StatusMessage t-else="" kind="'empty'" title="noAppsTitle" message="noAppsDescription"/>
+          </main>
           <section t-elif="!current and !action.currentController" class="mp-shell-empty">
             <PageHeader title="workspaceTitle"/>
             <StatusMessage kind="'empty'" title="noAppsTitle" message="noAppsDescription"/>

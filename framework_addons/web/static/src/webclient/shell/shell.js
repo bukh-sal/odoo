@@ -16,6 +16,8 @@ import { ContextNav, contextTone } from "@web/interface/context_nav";
 import { useRailPreferences, railAppId } from "@web/interface/rail_preferences";
 import { RailCustomization } from "@web/interface/rail_customization";
 import { WorkspaceHelp } from "@web/interface/workspace_help";
+import { session } from "@web/session";
+import { WORKSPACE_HOME, recentWorkspaceApps, rememberWorkspaceApp, workspaceHomeKey } from "./workspace_home";
 
 /** A failed optional app context leaves its normal authorized pages reachable. */
 export class ContextContributionBoundary extends Component {
@@ -60,6 +62,9 @@ export class Shell extends Component {
         useBus(this.env.bus, "ACTION_MANAGER:UI-UPDATED", () => {
             this.state.revision++;
             this.state.contextOpen = false;
+            if (!this.blocked && this.current) {
+                rememberWorkspaceApp(this.recentStorage, this.homeKey, this.current);
+            }
         });
         useBus(registry.category("systray"), "UPDATE", () => this.state.revision++);
         useExternalListener(window, "focus", () => this.menu.reload());
@@ -67,6 +72,19 @@ export class Shell extends Component {
 
     get apps() { return this.menu.getApps(); }
     get pinnedApps() { return this.railPreference.apps; }
+    get homeKey() {
+        return this.menu.workspaceScoped && workspaceHomeKey(user.userId, session.db,
+            new URLSearchParams(browser.location.search).get("workspace"));
+    }
+    get homeActive() { return this.action?.currentController?.action?.tag === WORKSPACE_HOME; }
+    get recentStorage() {
+        try { return browser.sessionStorage; } catch { return null; }
+    }
+    get recentApps() { return recentWorkspaceApps(this.recentStorage, this.homeKey, this.apps); }
+    openHome() {
+        if (!this.homeKey) return this.reopenWorkspace();
+        if (!this.homeActive) return this.action.doAction(WORKSPACE_HOME, { clearBreadcrumbs: true });
+    }
     openHelp() {
         this.dialog.add(WorkspaceHelp, {onCommands: () => this.openCommands(),
             onCustomize: this.blocked ? undefined : () => this.openRailSettings()});
@@ -95,13 +113,14 @@ export class Shell extends Component {
         return this.menu.unavailable ? _t("Applications unavailable. Reload to try again.") : _t("No applications available in this workspace.");
     }
     get current() {
+        if (this.homeActive) return undefined;
         const app = this.menu.getCurrentApp();
         return this.apps.find(item => item.id === app?.id);
     }
     get nativeContext() {
         return !this.blocked && this.current && !registry.category("shell_context").contains(this.action.currentController?.action?.tag);
     }
-    get blocked() { return this.menu.unavailable || this.menu.currentAppUnavailable; }
+    get blocked() { return this.menu.unavailable || (!this.homeActive && this.menu.currentAppUnavailable); }
     get emptyCanvas() { return !this.current && !this.action.currentController; }
     get sections() { return this.current ? this.menu.getMenuAsTree(this.current.id).childrenTree : []; }
     contextPresentation(app) {
