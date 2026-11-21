@@ -133,6 +133,16 @@
     width: 254px; max-width: calc(100vw - 16px); min-width: 0; padding: 4px;
     border-color: var(--mp-ui-divider); border-radius: var(--mp-ui-radius-card);
 }
+.mp-app-picker-menu.o_popover {
+    // The rail footer is fixed to the viewport. Anchor above its switcher row.
+    --mp-app-picker-offset: 100px;
+    inset-block-start: auto !important;
+    inset-block-end: var(--mp-app-picker-offset) !important;
+    inset-inline-start: 8px !important;
+    inset-inline-end: auto !important;
+    max-height: calc(100dvh - var(--mp-ui-bar) - var(--mp-app-picker-offset) - 8px) !important;
+    overflow-y: auto;
+}
 .mp-app-chooser {
     max-height: 68vh; overflow-y: auto;
     .mp-app-picker-heading { padding: 7px 8px 5px; color: var(--mp-ui-muted); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }

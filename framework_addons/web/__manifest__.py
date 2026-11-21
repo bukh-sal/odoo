@@ -4,7 +4,7 @@
 {
     'name': 'Web',
     'category': 'Hidden',
-    'version': '19.0.2.70.0',
+    'version': '19.0.2.71.0',
     'description': """
 Odoo Web core module.
 ========================
