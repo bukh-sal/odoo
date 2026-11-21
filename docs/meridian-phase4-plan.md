@@ -100,6 +100,16 @@ The separate app-free site published with exactly eight native addons and zero a
 
 The 0.2.62 asset boundary refused a Sass expression on both test paths. The failed empty publication remains isolated. The populated site's checkpoint restored into a fresh database with traffic closed, then resumed after a separate exact decision. The corrected 0.2.63 asset compiled with the locked toolchain. An independent exact plan then upgraded the populated site to generation 9. The business and authority snapshot matched across recovery, upgrade and browser checks. All three protected targets matched. Source checks passed 41 JavaScript, 12 asset-closure and 28 core-upgrade tests.
 
+## Current six-app customer walkthrough
+
+Run on the generation 9 integration workspace with the protected demonstrations held separate. Use Juniper Works and its existing task and two-version file. Add one genuine handoff page with the customer and pinned-file references through the normal Pages editor. From Pages follow the native customer record, open the related task, record one handoff decision and preview the original pinned bytes. Check keyboard return to the customer and page, then reload the handbook to prove its links and content endure.
+
+Keep the scoped no-access and optional-provider absence results tied to their exact installed cohorts. On generation 9, recheck the customer denial for the other workspace without modifying grants. Retain a read-only before and after comparison of business rows and app and authority pins. Reconcile the Phase 4 scene inventory with the existing matched evidence before counting the gate.
+
+### Cold launch route correction
+
+On the first render after Home opened Pages, the library sidebar inherited the previous Home pathname. Opening the observed All pages link in a new tab loaded Workspace home. Generate library and page links from the known Pages route and current workspace, with only the intended view and page identity. Preserve native history and same-tab actions. Verify both links after a normal Pages-only upgrade and compare the saved handoff content and authority.
+
 ## Remaining consumer slices
 
 Next run the connected customer walkthrough against the same current six-app image, including a permitted page or file and return to the customer. Use that walkthrough to reconcile Phase 4 scene coverage and remaining inherited-template differences before final qualification. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
