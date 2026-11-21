@@ -1,3 +1,11 @@
+## 21 November 2026 - verified Share upgrade on the populated demo
+
+Upgraded only Pages to 0.1.27 at generation 19 on port 18745 through normal independent review. Twenty business and authority tables and seven protected target pins remained exact. A fresh scoped service read reopened the saved Juniper handoff at revision 6 and the original policy at revision 1. Read-only subtraction of the exact image matches the earlier audited app-free inventory. [Updated qualification](meridian-phase5-plan.md#searchable-pages-sharing-directory)
+
+## 21 November 2026 - desktop Share save on the large directory
+
+On installed Pages 0.1.27, keyboard paging reached the last six of 106 members. One new read assignment survived a different search before Save. The explicit removal of the unavailable member and the new assignment persisted through reload. An existing assignment and the default remained exact. A stale write returned 409 without changing policy. The private screenshot and receipt capture the reopened policy. [Installed sharing evidence](meridian-phase5-plan.md#searchable-pages-sharing-directory)
+
 ## 21 November 2026 - bounded Pages sharing directory
 
 Locally committed Pages 0.1.27 with an authorized searchable directory, 20-result paging and policy drafts that preserve assignments outside the current search. All 45 Python and 79 editor tests passed. The clean candidate changed six Pages runtime paths and the two archive paths. Core and the other five apps matched exactly. A normal install on port 18751 supported 106 eligible directory entries, found the last matching person and returned 404 from the other workspace. The authorized browser save and stale-save checks remain. [Sharing qualification](meridian-phase5-plan.md#searchable-pages-sharing-directory)

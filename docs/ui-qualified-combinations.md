@@ -1,6 +1,18 @@
 # Shared UI qualification and support boundaries
 
-The current local candidate is **core0.2.41 / mp_core19.0.0.2.41 /
+## Meridian desktop qualification
+
+| Exact combination | Installed outcome and scope |
+| --- | --- |
+| Core 0.2.67, Partners 0.1.17, Workboard 0.2.23, Documents 0.1.15, Taskfiles 0.1.8, Delivery 0.1.13 and Pages 0.1.26 | Generation 18 on port 18745 proved the full-width editor, native Partners and connected task and pinned file. The separate port 18750 install and normal removal reached eight addons, zero archives, scopes and bindings, and a usable empty Home. |
+| The same core and five other apps with Pages 0.1.27 | Port 18751 proved the 106-member Share form, save and reload, exact unrelated grant and default preservation, and stale and foreign refusal. Port 18745 upgraded normally to generation 19 and reopened the saved handoff through the scoped service. The read-only removal projection produces the same eight-addon inventory as the executed 0.1.26 removal. |
+| Core 0.2.67 and Pages 0.1.24 in the six-app recovery cohort | Port 18748 exercised the controlled fault, closed restore, current revocation and separate resume. It retains its checkpoint and failed source. |
+
+These are exact local combinations. The native 200% checks are open. [Meridian evidence and retained limitations](meridian-phase5-plan.md)
+
+## Earlier shared UI qualification
+
+The earlier UI-D03–D06 candidate was **core0.2.41 / mp_core19.0.0.2.41 /
 web19.0.2.41.0**, executable source
 `fce79cff1f99d0ce1e8117d6725d1f6d75407a03`. Taskfiles 0.1.7 adopts the shared
 palette; the other four app archives are unchanged. The

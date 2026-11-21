@@ -795,4 +795,6 @@ On Escape, return focus to the opener if it still exists. For an in-editor invoc
 
 Check the computed font of semantic headings inside a custom surface. Stock heading styles can supply their own family even when the parent uses the shared interface font. The Pages stylesheet explicitly inherits the family for its page title, prose headings and inspector headings. The app still chooses the editorial sizes and hierarchy. [Installed comparison and correction](meridian-phase5-plan.md#generation-16-comparison-and-targeted-pages-correction)
 
-The pinned integration combination uses core 0.2.67, Partners 0.1.17, Workboard 0.2.23 and Pages 0.1.24. The qualification plan identifies the exact scope of each installed witness and open browser checks. [Pinned qualification](meridian-phase5-plan.md)
+**Separate a directory from the edits it helps people make.** Pages Share uses `Dialog` and `TablePagination` for a scoped member lookup. The page policy supplies the complete existing assignments and the expected revision. Keep that draft separate from the current search results, then submit only through the app's reviewed command. The installed Pages 0.1.27 example reaches the sixth page and preserves an existing assignment while the operator searches for a different person. [Installed sharing example](meridian-phase5-plan.md#searchable-pages-sharing-directory)
+
+The [qualified combinations](ui-qualified-combinations.md#meridian-desktop-qualification) identify the exact Meridian releases, the older recovery and removal scopes, and the open browser checks.
