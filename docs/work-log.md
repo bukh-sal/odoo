@@ -1,3 +1,7 @@
+## 21 November 2026 - second installed UI consumer
+
+Fresh empty core 0.2.60 published and Workboard 0.2.19 installed through a normal reviewed operation. All 3,747 core files match. The browser workflow creates a task, keeps its query and list between List and Board, restores focus on closing the keyboard-opened reader, and preserves the stage change after reload. Read-only database confirms one task at revision 2. A temporary shared border token change reached the Partners footer and Workboard card and was reverted. The matched light comparison exposed board header and card clutter. The [Workboard plan](meridian-workboard-reuse-plan.md) records the next batch and the remaining visual evidence.
+
 ## 21 November 2026 - installed short-viewport Partners proof
 
 Fresh disposable Partners checkpoint clone upgraded through the exact reviewed core 0.2.60 operation. The final image passed a 14-layer audit. In the in-app browser at simulated CSS 622 × 394, the query scrolled away, the full pagination footer cleared it at maximum scroll, and keyboard Next reached records 11–18. Tab reached Notes in full-page creation. Blank save focused missing Name and discard left all 18 records exact. Desktop evidence at 1280 × 720 places both titles on x344, with the reference title at y109 and live y80. Native 200% remains pending. M-03 is ready and has an [implementation plan](meridian-workboard-reuse-plan.md).

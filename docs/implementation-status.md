@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-03 | Prove shared UI reuse in Workboard.** Use the [Workboard implementation plan](meridian-workboard-reuse-plan.md). Build the matching empty-core and Workboard candidates, then install through normal staging on a fresh owned site. The reference stays open in the in-app browser.
+**M-03 | Prove shared UI reuse in Workboard.** Use the [Workboard implementation plan](meridian-workboard-reuse-plan.md). Workboard 0.2.19 is installed beside native Partners on the same core. The installed filtered List, Board, keyboard task open and return, and stage change after reload passed. Both apps respond to a single shared border token. Next, tighten the board hierarchy based on the paired browser comparison. Preserve the accessible stage action and verify the result on a populated board. Meridian stays open in the in-app browser.
 
 **M-02 partial installed proof.** Core 0.2.60 is installed on an isolated Partners fixture. At a simulated 622 × 394 CSS viewport the whole footer was visible at maximum scroll, the keyboard advanced to page 2, and Tab reached the last Notes field. A blank create produced the required-name error and was discarded. All 18 partner rows remained exact. Browser dev tools reported native zoom 100%. Close native 200% and remaining paired scenes before accepting Phase 2. Workboard can proceed independently.
 

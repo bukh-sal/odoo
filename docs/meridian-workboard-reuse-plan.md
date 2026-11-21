@@ -9,3 +9,13 @@ M-03, activated 21 November 2026. The installed Partners comparison uses core 0.
 5. Record paired captures, the useful workflow and an author example with the exact installed versions. Advance to the connected customer workflow when the evidence proves the reuse slice. The remaining Phase 2 visual checks and Phase 4 adoptions stay in their existing gates.
 
 [Shared UI author guide](ui-author-patterns.md) · [Delivery order](implementation-status.md#delivery-order) · [Meridian phase exits](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates)
+
+## First installed comparison
+
+Workboard 0.2.19 on fresh core 0.2.60 completed normal installation. The two images have 3,747 identical core files. The in-app workflow created one list and one handover task. Query and selected list persisted from List through Board, the task opened and closed by keyboard with focus returned to its card, and the task stayed In progress after reload. Read-only verification found one task at revision 2, one list and three stages.
+
+The same temporary `--mp-ui-line` override changed the native Partners footer and Workboard card from neutral gray to the same blue. The original values were restored. At 390 × 844 CSS pixels, the board had local horizontal overflow and a keyboard focus target. The whole document fit the viewport.
+
+At matched CSS 1280 × 720 in light theme, title x was 344 on both boards. The reference title began at y80 and the installed Workboard title at y106. The generic Workspace / list breadcrumb adds a row without offering a useful return from this screen. In the scoped list, each card repeats the list name and displays a full-width stage control. Make the board easier to scan by removing those repeated labels in that context and reducing the stage control's visual weight while retaining its labels, keyboard affordance and app-owned checks. Keep useful list identity for the global view. Judge the result on a populated list before counting this slice's visual proof. The title size difference can be judged alongside these changes using the roomier baseline.
+
+Reconciliation, installed state, task data and visual measurements remain indexed in the private capsule. The original installation succeeded. Its wrapper's final check assumed projected installation rows contain the raw version; a separate read-only check verified one raw installation and two matching enabled workspace rows.
