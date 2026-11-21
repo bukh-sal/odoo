@@ -459,3 +459,7 @@ meridian-phase3-progress.md record exact source/installed evidence boundaries.
 The owned webclient uses a regular client action for workspace home. The scoped default and top-bar action use the existing leave guard and route. The shell renders authorized application cards and resolves recent application identities through the current menu projection. Recents are tab-local and scoped to account, database and workspace. The unavailable-access overlay remains authoritative. Core 0.2.62 updates the platform, native core and web image identities for the changed shipped sources. The existing eight-addon dependency closure and API contracts stay in force.
 
 The 0.2.62 asset preparation exposed an older Sass compiler limitation with mixed units passed to a nested CSS function. Core 0.2.63 uses a fixed desktop track minimum and a one-column narrow layout. The locked image's compiler accepted the corrected stylesheet before the next build.
+
+## Native collection selection
+
+Core 0.2.64 adds contextual accessible names to the native list selectors and exposes a partially selected page on the header checkbox. The list controller restores focus to the owning collection when its selection toolbar closes. The shared checkbox accepts an optional name, and the selection toolbar's optional focus callback leaves existing non-list consumers on their current behavior.

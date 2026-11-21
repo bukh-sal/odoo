@@ -691,6 +691,16 @@ export class ListRenderer extends Component {
         }
     }
 
+    getRowSelectionLabel(record, index) {
+        const nameColumn = this.getColumns(record).find(({ type, name, invisible }) =>
+            type === "field" && (name === "name" || name === "display_name") &&
+            !this.evalInvisible(invisible, record)
+        );
+        const name = nameColumn && record.data[nameColumn.name];
+        if (typeof name === "string" && name.trim()) return _t("Select %s", name.trim());
+        return Number.isInteger(index) ? _t("Select row %s", index + 1) : _t("Select row");
+    }
+
     computeAggregates() {
         let values;
         if (this.props.list.selection.length) {

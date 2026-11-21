@@ -10,6 +10,7 @@
             t-att-disabled="props.disabled"
             t-att-checked="props.value"
             t-att-name="props.name"
+            t-att-aria-label="props.ariaLabel"
             t-att-indeterminate="props.indeterminate"
             t-on-change="onChange"
         />

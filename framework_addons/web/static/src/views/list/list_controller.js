@@ -71,6 +71,15 @@ export class ListController extends Component {
         allowOpenAction: true,
     };
 
+    focusAfterClearSelection(trigger) {
+        const root = this.rootRef.el;
+        if (!root || root.ownerDocument.activeElement !== trigger) return;
+        const renderer = root.querySelector(".o_list_renderer");
+        const selector = renderer?.querySelector(":scope > table > thead .o_list_record_selector input:not(:disabled)");
+        const target = selector?.getClientRects().length ? selector : renderer;
+        if (target?.getClientRects().length) target.focus();
+    }
+
     setup() {
         this.actionService = useService("action");
         this.dialogService = useService("dialog");

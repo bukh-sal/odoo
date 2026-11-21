@@ -62,7 +62,7 @@
                 </t>
                 <t t-set-slot="control-panel-selection-actions">
                     <div t-if="hasSelectedRecords" class="o_selection_container m-1 m-md-0 d-flex gap-1">
-                        <SelectionBox root="this.model.root"/>
+                        <SelectionBox root="this.model.root" onClearFocus.bind="focusAfterClearSelection"/>
                         <t t-if="!env.isSmall">
                             <t t-foreach="archInfo.headerButtons" t-as="button" t-key="button.id" t-if="!evalViewModifier(button.invisible)">
                                 <MultiRecordViewButton
