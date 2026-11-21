@@ -40,6 +40,12 @@ Prepare the supported restore decision only after verifying the failed state and
 
 The [installed recovery](meridian-phase3-review.md#installed-system-recovery) completed on the owned deployment at generation 30. Separate fresh sessions verified the author retained version 5 and the coworker lost both discovery and reads on the revoked child. The coworker's other shared page remained readable. The failed database and checkpoint were retained. Do the next Pages disable and re-enable qualification against the restored target. Verify the enabled workspace, independent apps, saved content and restored revocation throughout. Use separate reviews for later native uninstall and source subtraction.
 
+## Scoped Pages feature lifecycle
+
+Use the restored disposable site at generation 30. Suspend Pages in workspace A through the ordinary feature nomination and independent operator approval. Verify the Pages context and saved-body route deny access in A while the empty Pages library stays usable in B. Read the saved Documents version and customer record through their own APIs in A. Compare the captured application and authority rows. Then independently review and enable the same Pages scope. Reopen the saved onboarding checklist, thread and customer reference. Verify the superseding revocation still denies the coworker in A. The feature operation should keep the installed image and published release identities.
+
+The [installed feature cycle](meridian-phase3-review.md#installed-pages-feature-cycle) passed both operations. The authoring and recovery walkthrough stays available on port 18742. Use a separate owned cohort for the remaining native uninstall and source subtraction so the walkthrough remains available.
+
 ## Findings and implementation sequence
 
 1. JSON/Markdown transfer and editor controls. Core BinaryEndpoint already gives

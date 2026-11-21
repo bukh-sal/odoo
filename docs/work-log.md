@@ -1,3 +1,7 @@
+## 21 November 2026 - scoped Pages suspension and re-enable
+
+The installed feature cycle hid Pages and denied its stored body in one workspace while Pages stayed usable in the other. The exact Documents download and native customer record stayed available. Re-enable restored the saved checklist, discussion and linked customer without reviving the revoked share. Data and published release stayed exact. [Installed feature cycle](meridian-phase3-review.md#installed-pages-feature-cycle)
+
 ## 21 November 2026 - Pages checkpoint recovery with current authority
 
 A controlled native commit fault on the disposable site produced a verified checkpoint and kept traffic closed. A named Pages revocation applied after the checkpoint survived restore to a fresh database and separately reviewed resume. The author recovered the exact checklist and discussion. The coworker lost access only to the revoked child. Partners and Documents data matched the checkpoint. [Installed recovery](meridian-phase3-review.md#installed-system-recovery)
