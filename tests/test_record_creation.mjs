@@ -100,6 +100,30 @@ test('only a complete backdrop gesture asks the active opt-in surface to dismiss
     assert.equal(requests, 1);
 });
 
+test('dialog keyboard submit prefers a marked action when Cancel appears first', () => {
+    const calls = [];
+    const shortcut = new Map();
+    const buttons = [
+        {hasAttribute: () => false, click: () => calls.push('cancel')},
+        {hasAttribute: name => name === 'data-dialog-submit', click: () => calls.push('create')},
+    ];
+    const args = {
+        Component: class {}, _t: text => text,
+        useForwardRefToParent: () => () => {}, useActiveElement: () => {},
+        useState: value => value, useChildSubEnv: () => {}, onWillDestroy: () => {}, hasTouch: () => false,
+        useHotkey: (key, callback) => shortcut.set(key, callback),
+        document: {querySelectorAll: () => buttons}, getComputedStyle: () => ({display: 'inline-flex'}),
+    };
+    const Dialog = new Function(...Object.keys(args),
+        'return class Dialog extends Component' + dialogSource)(...Object.values(args));
+    const dialog = new Dialog();
+    dialog.props = {header: false};
+    dialog.env = {dialogData: {id: 1}};
+    dialog.setup();
+    shortcut.get('control+enter')();
+    assert.deepEqual(calls, ['create']);
+});
+
 test('successful native save runs once then refreshes and closes; validation keeps the draft',async()=>{
     const f=fixture();assert.equal(await f.c.viewProps.saveRecord(f.record),true);
     assert.deepEqual(f.calls,[['save',{reload:false}],'refresh']);assert.equal(f.closed(),1);
