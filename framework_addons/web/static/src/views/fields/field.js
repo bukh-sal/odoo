@@ -1,7 +1,9 @@
 import { Domain } from "@web/core/domain";
+import { _t } from "@web/core/l10n/translation";
 import { evaluateBooleanExpr, evaluateExpr } from "@web/core/py_js/py";
 import { registry } from "@web/core/registry";
 import { utils } from "@web/core/ui/ui_service";
+import { uniqueId } from "@web/core/utils/functions";
 import { exprToBoolean } from "@web/core/utils/strings";
 import { getFieldContext } from "@web/model/relational_model/utils";
 import { X2M_TYPES, getClassNameFromDecoration } from "@web/views/utils";
@@ -362,19 +364,48 @@ export class Field extends Component {
             this.field = getFieldFromRegistry(fieldType, this.props.type);
         }
         const fieldRef = useRef("field");
+        this.validationId = uniqueId("mp-field-error-");
         useEffect(() => {
             const { invalid, readonly } = this.visualFeedback;
+            const message = this.validationMessage;
+            const described = [];
             for (const input of fieldRef.el?.querySelectorAll("input, textarea, select, [contenteditable]") || []) {
                 // Relational widgets can contain independent nested fields.
                 if (input.closest(".o_field_widget") === fieldRef.el) {
                     input.setAttribute("aria-invalid", invalid && !readonly ? "true" : "false");
+                    if (message && !input.matches(":disabled, [readonly], [type='hidden'], [contenteditable='false']")) {
+                        const tokens = new Set((input.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean));
+                        tokens.add(this.validationId);
+                        input.setAttribute("aria-describedby", [...tokens].join(" "));
+                        described.push(input);
+                    }
                 }
             }
             if (this.env.onNativeRecordFieldReady && this.props.record.id === this.env.model?.root.id) {
                 this.env.onNativeRecordFieldReady();
             }
+            return () => {
+                for (const input of described) {
+                    const tokens = (input.getAttribute("aria-describedby") || "").split(/\s+/)
+                        .filter((token) => token && token !== this.validationId);
+                    if (tokens.length) input.setAttribute("aria-describedby", tokens.join(" "));
+                    else input.removeAttribute("aria-describedby");
+                }
+            };
         }, () => [this.props.record.isInEdition, this.visualFeedback.invalid,
-            this.visualFeedback.readonly, this.props.record.resId]);
+            this.visualFeedback.readonly, this.props.record.resId, this.validationMessage]);
+    }
+
+    get validationMessage() {
+        const { name, record, fieldInfo, readonly } = this.props;
+        if (fieldInfo?.viewType !== "form" || !record.isInEdition || readonly || !record.isFieldInvalid(name)) return null;
+        const feedback = this.visualFeedback;
+        if (feedback.readonly || !feedback.invalid) return null;
+        const label = fieldInfo.string || record.fields[name].string;
+        if (record.isFieldMissingRequired(name)) {
+            return label ? _t("Complete %s before saving.", label) : _t("This field is required.");
+        }
+        return label ? _t("Check %s before saving.", label) : _t("Check this field before saving.");
     }
 
     get visualFeedback() {

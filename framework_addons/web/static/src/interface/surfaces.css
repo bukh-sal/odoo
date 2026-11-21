@@ -183,6 +183,14 @@
     .mp-form-status { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
     .mp-form-save-state { color: var(--mp-ui-muted); font-size: 12px; line-height: 20px; }
     .mp-form-status.is-invalid .mp-form-save-state { color: var(--mp-ui-danger-ink); }
+    .mp-native-field-error {
+        color: var(--mp-ui-danger-ink);
+        margin-block-start: 0.375rem;
+        font-size: 0.8125rem;
+        font-weight: 500;
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
     .o_web_client .o_list_renderer .mp-choose-columns { min-width: 36px; min-height: 36px; border-radius: var(--mp-ui-radius); }
     .mp-choose-columns:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: -2px; }
     .o_web_client .o_form_view .o_form_sheet .oe_title { margin-bottom: 24px; }

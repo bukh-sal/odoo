@@ -251,6 +251,10 @@ export class Record extends DataPoint {
         return this._invalidFields.has(fieldName);
     }
 
+    isFieldMissingRequired(fieldName) {
+        return this._unsetRequiredFields.has(fieldName);
+    }
+
     load() {
         if (arguments.length > 0) {
             throw new Error("Record.load() does not accept arguments");

@@ -467,3 +467,5 @@ Core 0.2.64 adds contextual accessible names to the native list selectors and ex
 ## Native validation and personal preferences
 
 Core 0.2.65 names a single visible field in the native validation notification. It retains native form validation and focus handling. My Preferences uses an inherited native form view for visible contact labels and returns focus to the account trigger when the dialog closes and focus would otherwise fall to the document. The shared image widget uses the existing edit and remove glyphs. Existing personal permissions, fields and security actions keep their native definitions.
+
+Core 0.2.66 renders field-specific feedback in the editable native form. It uses the native record's existing invalid state and adds the message to each owned editable control's description. Other descriptions and nested field ownership are preserved, and current validation, persistence and focus remain with the native record.

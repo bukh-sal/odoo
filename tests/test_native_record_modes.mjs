@@ -142,18 +142,56 @@ test('actual Field validation semantics and readiness stay scoped across reactiv
         const el={};const own={closest:()=>el,setAttribute:(...args)=>attributes.push(args)};
         const nested={closest:()=>({}),setAttribute:()=>assert.fail('Do not change nested fields')};
         el.querySelectorAll=()=>[own,nested];
-        const Field=new Function('useEffect','useRef','getFieldFromRegistry','return class {'+setup+'}')(
-            (fn,deps)=>effects.push({fn,deps}),()=>({el}),()=>({}));
+        const Field=new Function('useEffect','useRef','uniqueId','getFieldFromRegistry','return class {'+setup+'}')(
+            (fn,deps)=>effects.push({fn,deps}),()=>({el}),prefix=>prefix+'test',()=>({}));
         const field=new Field();field.env={model:{root:{id:'root'}},onNativeRecordFieldReady:callback?()=>ready++:undefined};
         field.props={fieldInfo:{field:{}},record:{id,isInEdition:false,resId:20}};
-        field.visualFeedback={invalid:false,readonly:false};field.setup();assert.equal(effects.length,1);
-        assert.deepEqual(effects[0].deps(),[false,false,false,20]);effects[0].fn();assert.equal(ready,expected);
+        field.visualFeedback={invalid:false,readonly:false};field.validationMessage=null;field.setup();assert.equal(effects.length,1);
+        assert.deepEqual(effects[0].deps(),[false,false,false,20,null]);effects[0].fn();assert.equal(ready,expected);
         assert.deepEqual(attributes.at(-1),['aria-invalid','false']);
         field.props.record.isInEdition=true;field.visualFeedback.invalid=true;
-        assert.deepEqual(effects[0].deps(),[true,true,false,20]);effects[0].fn();assert.equal(ready,expected*2);
+        assert.deepEqual(effects[0].deps(),[true,true,false,20,null]);effects[0].fn();assert.equal(ready,expected*2);
         assert.deepEqual(attributes.at(-1),['aria-invalid','true']);
         field.visualFeedback.readonly=true;effects[0].fn();assert.deepEqual(attributes.at(-1),['aria-invalid','false']);
     }
+});
+
+test('native inline validation describes only its editable field and preserves unrelated descriptions on cleanup',async()=>{
+    const source=await readFile(new URL('framework_addons/web/static/src/views/fields/field.js',root),'utf8');
+    const setup=source.match(/^    setup\([^]*?^    }/m)[0];
+    const message=source.match(/^    get validationMessage\([^]*?^    }/m)[0];
+    const el={}, effects=[];
+    const ownAttributes=new Map([['aria-describedby','help-text']]);
+    const own={closest:()=>el,matches:()=>false,getAttribute:name=>ownAttributes.get(name),
+        setAttribute:(name,value)=>ownAttributes.set(name,value),removeAttribute:name=>ownAttributes.delete(name)};
+    const hidden={...own,matches:()=>true,getAttribute:()=>assert.fail('Hidden controls are not described'),setAttribute:()=>{}};
+    const nested={closest:()=>({}),setAttribute:()=>assert.fail('Nested fields describe themselves')};
+    el.querySelectorAll=()=>[own,hidden,nested];
+    const Field=new Function('useEffect','useRef','uniqueId','_t','return class {'+setup+message+'}')(
+        (fn,deps)=>effects.push({fn,deps}),()=>({el}),prefix=>prefix+'test',(text,value)=>text.replace('%s',value));
+    let invalid=true,missing=true;
+    const field=new Field();field.env={};
+    field.props={name:'name',fieldInfo:{field:{},viewType:'form',string:'Partner name'},
+        record:{isInEdition:true,resId:1,fields:{name:{string:'Name'}},isFieldMissingRequired:()=>missing,isFieldInvalid:()=>invalid}};
+    field.visualFeedback={readonly:false,invalid:true};
+    field.setup();
+    assert.equal(field.validationMessage,'Complete Partner name before saving.');
+    const cleanup=effects[0].fn();
+    assert.equal(ownAttributes.get('aria-describedby'),'help-text mp-field-error-test');
+    assert.equal(ownAttributes.get('aria-invalid'),'true');
+    ownAttributes.set('aria-describedby','help-text mp-field-error-test new-hint');
+    cleanup();
+    assert.equal(ownAttributes.get('aria-describedby'),'help-text new-hint');
+    missing=false;
+    assert.equal(field.validationMessage,'Check Partner name before saving.');
+    field.props.fieldInfo.viewType='list';
+    assert.equal(field.validationMessage,null);
+    field.props.fieldInfo.viewType='form';
+    field.props.readonly=true;
+    assert.equal(field.validationMessage,null);
+    field.props.readonly=false;
+    invalid=false;
+    assert.equal(field.validationMessage,null);
 });
 
 test('invalid native save requests focus after readiness, retains draft, and ignores hidden controls',async()=>{
