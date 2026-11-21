@@ -1,3 +1,7 @@
+## 21 November 2026 - installed customer return context
+
+Customer Work 0.1.12 opens Workboard’s task reader over Partners. The installed keyboard check kept an unsaved comment until explicit discard, restored focus to the task link, and preserved the customer’s Work tab and original search. Browser Back led directly to the filtered directory. Scoped file denial and restoration passed in the new sheet. Eleven business and authority tables remained exact across the upgrade and browser checks. The [connected customer plan](meridian-connected-customer-plan.md#return-verified-on-customer-work-0112) records the matched Meridian comparison and the remaining visual findings.
+
 ## 21 November 2026 - connected customer and document access
 
 The installed Partners contact edit survived reload. Normal app installs added Customer Work, Workboard, Documents and Taskfiles to that site. From the customer’s Work section, an operator opened the related task, read the pinned brief and saved a kickoff comment. Scoped grant revocation hid the filename and link on fresh load. Restoration brought back the same pinned revision. The [connected customer plan](meridian-connected-customer-plan.md#installed-evidence-and-next-check) records the remaining navigation gap.

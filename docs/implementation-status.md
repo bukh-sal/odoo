@@ -6,7 +6,7 @@
 
 ## Next on reactivation
 
-**M-04 | Use a customer record alone and across apps.** The standalone edit, connected task and pinned document, and scoped revocation checks passed on the same disposable site. The next action is to preserve the Work section and directory query when returning from a related task. Use the [connected customer plan](meridian-connected-customer-plan.md#installed-evidence-and-next-check).
+**M-04 | Use a customer record alone and across apps.** The [connected customer journey](meridian-connected-customer-plan.md#return-verified-on-customer-work-0112) now passes with draft protection, keyboard focus, the original directory filter and current file access. Continue with Pages on the restored 0.1.7 site. Export the saved, edited First-week check-in as JSON, import it as a separate page, and verify equivalent editable content after reload with the source and its authority intact. Use the [existing authoring plan](meridian-phase3-authoring-plan.md) for the remaining organization and provider cases.
 
 **M-03 passed as the second-app reuse slice.** Workboard 0.2.20 kept the prior data through normal upgrade. On a populated board its title aligned with Meridian at matched light 1280 × 720. The stage selector stayed usable by keyboard and the move persisted. Confirmed a shared border style reaches native Partners and Workboard. The wider phase 4 adoption remains open. Review focus after a cross-column move during accessibility qualification.
 
@@ -35,7 +35,7 @@ For each large section, write its detailed implementation plan when that section
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
 | 2. Native workflows | In progress. Footer and keyboard reach passed at simulated reduced width. Native zoom confirmation of M2-V200-01 and paired scenes remain open. | [Native observations](meridian-phase2-review.md) |
 | 3. Independent Pages app | In progress. Installed sharing, comments, revision restore, template copy and conflict recovery; imported-content save and reload passed. Generic rail fallback M3-I014 belongs in the shared UI batch. | [Pages review](meridian-phase3-review.md) and [dated evidence](meridian-phase3-progress.md) |
-| 4. Cross-app adoption | Open. Workboard reuse passed. The connected customer journey reached the pinned document with current access. Return context and remaining adoptions are open. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
+| 4. Cross-app adoption | Open. Workboard reuse and the connected customer journey passed their installed checks. Remaining app adoption and paired scenes are open. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
 **Meridian acceptance: 1/5.** Earlier R1 passed 99/99 required checks and earned 100 weighted points. PP01-05 and UI-D03-06 passed their recorded scopes. Those figures describe distinct releases. R2/R3 remain excluded.
