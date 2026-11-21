@@ -1,3 +1,7 @@
+## 21 November 2026 - independent Documents removal
+
+The disposable Pages site completed the Documents-only native uninstall and separate exact source removal. Pages retained its handbook, revision history, receipts and access. The saved reference degraded without a label or link, and the editor stopped offering the absent provider. The installed source-subtracted release kept Pages and the eight core addons. [Provider removal evidence](meridian-phase3-authoring-plan.md#pages-without-the-documents-provider)
+
 ## 21 November 2026 - installed Pages link to a fixed Documents revision
 
 Pages and Documents 0.1.12 passed the installed pinned-reference workflow. The handbook saved the reference once, reopened it after reload and opened the original revision after a newer upload. Suspending Documents in the fixture workspace hid the label and link while keeping the page usable. Re-enable restored the exact pin. A byte-verified standalone Pages image is ready for the independent uninstall and source subtraction check. [Installed evidence](meridian-phase3-authoring-plan.md#installed-document-pin)
