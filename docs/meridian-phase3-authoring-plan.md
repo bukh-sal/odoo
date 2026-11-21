@@ -264,3 +264,23 @@ The standalone build had equal retained files but a different distribution profi
 After both operations the handbook opened at the same revision 9 and retained edit access. The Pages document picker and resolver returned dependency unavailable without a label. In the in-app browser after source removal, the saved block displayed Linked document unavailable without a destination. Insert a block still offered the internal link and omitted the Documents choice. Neither operation changed Pages content or sharing. The browser confirmed the editor was still saved and the Meridian reference tab stayed open.
 
 The next provider case is the customer link. Partners already exposes scoped list and get methods. Confirm the supported route from public record identity to the native record reader and keep any missing routing behavior in Partners. Use the existing optional binding and current-actor authorization. Carry over the link and return interaction from the Documents workflow, then check denial with no cached record label. Continue to the remaining installed visual and recovery scenes after the provider workflows.
+
+### Customer link implementation plan
+
+Use the same Insert block picker and reference presentation that Pages uses
+for documents. Partner search is limited to 20 current authorized rows, with
+a prompt to refine the search when more match. A saved block holds the public
+partner ID and block ID. Partners owns a small current-read location method.
+It maps the public ID in the current workspace to the app's existing native
+reader. It returns only the name and the local reader path, and does not
+include the contact fields. Pages validates the path and supplies the current
+workspace. Opening in a separate tab preserves the handbook position and any
+draft. The native reader establishes its own current scope.
+
+Use the ordinary optional binding and request only Partners read access. Add
+one synthetic customer on the disposable Pages site. Insert the link through
+the picker, reopen it after save, and return to the handbook. Verify that a
+current rename changes the label without rewriting the page. Remove access
+to the customer and verify that the link loses its label and destination
+while the page remains usable. Keep Documents absent on this site and reopen
+its earlier unavailable block alongside the new link.
