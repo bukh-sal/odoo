@@ -1,3 +1,7 @@
+## 21 November 2026 - installed Workspace Home on populated and app-free core
+
+Core 0.2.63 opens a scoped Home with current launch cards and actual recent app destinations. Keyboard app visits, same-tab Back and Forward, 390-pixel reflow and the app-free personal utilities passed. A Sass failure in 0.2.62 exercised normal closed restore and separately reviewed resume before the corrected core upgrade. Checked business and access rows stayed exact. [Installed Workspace Home](meridian-phase4-plan.md#installed-workspace-home-result)
+
 ## 21 November 2026 - installed Customer work and native return
 
 Delivery 0.1.13 leads with the customer and groups real tasks using shared components. The native Work entry, exact task and pin, Back and Forward, current-workspace denial and explicit return to the native customer passed on the owned site. Checked business and authority rows stayed exact through the browser walkthrough. [Installed Customer work result](meridian-phase4-plan.md#installed-customer-work-result)
