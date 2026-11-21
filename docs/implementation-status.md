@@ -1,12 +1,14 @@
 # Implementation status
 
-**Active.** M-03 is selected. The [Meridian plan](meridian-fidelity-plan.md) defines acceptance.
+**Active.** M-04 is selected. The [Meridian plan](meridian-fidelity-plan.md) defines acceptance.
 
 **Outcome.** The [product north star](product-platform-roadmap.md#north-star-and-starting-point) guides this round. Partners should earn its place on its own. A team adding work and document apps should be able to act on related items from the customer record and return in context. Pages demonstrates independent handbook authoring and collaboration. An app author can deliver that quality using documented shared components. Removing the apps leaves the eight-addon core. Meridian supplies the visual reference. Current access, data preservation and normal recovery are part of the product.
 
 ## Next on reactivation
 
-**M-03 | Prove shared UI reuse in Workboard.** Use the [Workboard implementation plan](meridian-workboard-reuse-plan.md). Workboard 0.2.19 is installed beside native Partners on the same core. The installed filtered List, Board, keyboard task open and return, and stage change after reload passed. Both apps respond to a single shared border token. Next, tighten the board hierarchy based on the paired browser comparison. Preserve the accessible stage action and verify the result on a populated board. Meridian stays open in the in-app browser.
+**M-04 | Use a customer record alone and across apps.** Follow the [connected customer plan](meridian-connected-customer-plan.md). Begin on the existing Partners-only disposable site. Verify a useful contact edit after reload and capture its current identity and absent-provider behavior before adding the optional apps.
+
+**M-03 passed as the second-app reuse slice.** Workboard 0.2.20 kept the prior data through normal upgrade. On a populated board its title aligned with Meridian at matched light 1280 × 720. The stage selector stayed usable by keyboard and the move persisted. Confirmed a shared border style reaches native Partners and Workboard. The wider phase 4 adoption remains open. Review focus after a cross-column move during accessibility qualification.
 
 **M-02 partial installed proof.** Core 0.2.60 is installed on an isolated Partners fixture. At a simulated 622 × 394 CSS viewport the whole footer was visible at maximum scroll, the keyboard advanced to page 2, and Tab reached the last Notes field. A blank create produced the required-name error and was discarded. All 18 partner rows remained exact. Browser dev tools reported native zoom 100%. Close native 200% and remaining paired scenes before accepting Phase 2. Workboard can proceed independently.
 
@@ -33,7 +35,7 @@ For each large section, write its detailed implementation plan when that section
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
 | 2. Native workflows | In progress. Sticky search covers the footer at native 200% (M2-V200-01). Deep keyboard reach remains unverified. | [Native observations](meridian-phase2-review.md) |
 | 3. Independent Pages app | In progress. Installed sharing, comments, revision restore, template copy and conflict recovery; imported-content save and reload passed. Generic rail fallback M3-I014 belongs in the shared UI batch. | [Pages review](meridian-phase3-review.md) and [dated evidence](meridian-phase3-progress.md) |
-| 4. Cross-app adoption | Open. Workboard is the selected reuse proof. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
+| 4. Cross-app adoption | Open. The Workboard reuse slice passed. The connected customer journey is selected. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
 **Meridian acceptance: 1/5.** Earlier R1 passed 99/99 required checks and earned 100 weighted points. PP01-05 and UI-D03-06 passed their recorded scopes. Those figures describe distinct releases. R2/R3 remain excluded.

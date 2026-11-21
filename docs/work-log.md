@@ -1,3 +1,7 @@
+## 21 November 2026 - populated Workboard comparison
+
+Workboard 0.2.20 installed on the same test site and preserved business and authority rows. The compact four-task board aligns the title with the Meridian reference, surfaces list identity in the global view and preserves keyboard stage moves across reload. Focus after movement is an open accessibility finding. M-04 begins with the Partners-only customer.
+
 ## 21 November 2026 - second installed UI consumer
 
 Fresh empty core 0.2.60 published and Workboard 0.2.19 installed through a normal reviewed operation. All 3,747 core files match. The browser workflow creates a task, keeps its query and list between List and Board, restores focus on closing the keyboard-opened reader, and preserves the stage change after reload. Read-only database confirms one task at revision 2. A temporary shared border token change reached the Partners footer and Workboard card and was reverted. The matched light comparison exposed board header and card clutter. The [Workboard plan](meridian-workboard-reuse-plan.md) records the next batch and the remaining visual evidence.
