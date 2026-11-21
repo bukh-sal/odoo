@@ -1,3 +1,7 @@
+## 21 November 2026 - installed customer handoff and Pages routing
+
+The owned six-app fixture verified authoring a Juniper handoff in Pages, opening the native customer and related task, reading the original file pin and recording one decision. Keyboard return, persistence after reload and current-workspace denial passed. A Pages-only 0.1.24 upgrade corrected the sidebar links produced on first launch from Home. Fresh-tab opens verified both the library and saved page. [Installed customer walkthrough and route correction](meridian-phase4-plan.md#installed-six-app-result)
+
 ## 21 November 2026 - installed Workspace Home on populated and app-free core
 
 Core 0.2.63 opens a scoped Home with current launch cards and actual recent app destinations. Keyboard app visits, same-tab Back and Forward, 390-pixel reflow and the app-free personal utilities passed. A Sass failure in 0.2.62 exercised normal closed restore and separately reviewed resume before the corrected core upgrade. Checked business and access rows stayed exact. [Installed Workspace Home](meridian-phase4-plan.md#installed-workspace-home-result)

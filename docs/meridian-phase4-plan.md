@@ -106,10 +106,28 @@ Run on the generation 9 integration workspace with the protected demonstrations 
 
 Keep the scoped no-access and optional-provider absence results tied to their exact installed cohorts. On generation 9, recheck the customer denial for the other workspace without modifying grants. Retain a read-only before and after comparison of business rows and app and authority pins. Reconcile the Phase 4 scene inventory with the existing matched evidence before counting the gate.
 
+### Installed six-app result
+
+On core 0.2.63, generation 9, the operator authored the Juniper launch handoff in Pages and followed its native customer link. From the customer's Work section they opened the linked Workboard task, previewed the original version 1 file bytes while version 2 was current, and posted one handoff decision. Closing the preview returned focus to the pinned link. Escape returned to the task button on the same customer, and closing that tab returned focus to the original Pages link. Reload preserved the page and its two references. The Pages picker offers the current saved file revision, so the new page pins version 2 while the existing task keeps version 1.
+
+Opening Juniper from the other workspace showed the generic unavailable state without its name, tasks or native link. That test changed no grants. The separate [Pages without Documents](meridian-phase3-authoring-plan.md#pages-without-the-documents-provider) and [Taskfiles revocation](#installed-taskfiles-result) receipts cover the physical provider absence and specific access revocation respectively. The generation 9 custody check matched the one new page and its revisions and the one task comment. Other compared business and authority rows and all three protected targets matched. The original captures and receipts are in the private `meridian-connected063-01` evidence directory.
+
 ### Cold launch route correction
 
 On the first render after Home opened Pages, the library sidebar inherited the previous Home pathname. Opening the observed All pages link in a new tab loaded Workspace home. Generate library and page links from the known Pages route and current workspace, with only the intended view and page identity. Preserve native history and same-tab actions. Verify both links after a normal Pages-only upgrade and compare the saved handoff content and authority.
 
+Pages 0.1.24 passed on generation 10 after one normal checkpointed upgrade. Launching Pages from Home by keyboard produced canonical `/odoo/pages` links on the first sidebar render. Opening the observed links in fresh tabs showed All pages with the saved handoff row and the original handoff body with both exact references. The upgrade and browser reads preserved content, authority and all three protected targets. The two visits advanced only the existing Pages preference revision and timestamp, with its value unchanged. Focused checks passed 41 JavaScript and 43 Python tests. The private `meridian-pages0124-route-01` directory holds the exact rollout and custody receipts.
+
 ## Remaining consumer slices
 
-Next run the connected customer walkthrough against the same current six-app image, including a permitted page or file and return to the customer. Use that walkthrough to reconcile Phase 4 scene coverage and remaining inherited-template differences before final qualification. Treat the completed Workboard reuse proof and connected journey as starting evidence. For each material gap, name the owning component, activate a bounded implementation plan and verify the installed change through the workflow. Final combination and eight-addon removal belong to phase 5.
+Reconcile the remaining Phase 4 scene coverage on the current installed composition. Start with the inherited views reachable through Partners and the core's personal utilities. Check the native menu, selection, validation, dialog and preferences states against the shared patterns. Record the owning template and the user impact of each exception. Treat the installed workflow results below as existing evidence. Repeat a sequence when an observed gap or a changed component calls for it. Final combination and eight-addon removal belong to phase 5.
+
+| Consumer | Evidence already available | Scope of review still open |
+| --- | --- | --- |
+| Native Partners and Customer work | [Native and related work return](#installed-customer-work-result) and the installed six-app walkthrough above | Matched menu, selection and error states and the native 200% sequence remain open in the [Phase 2 review](meridian-phase2-review.md). |
+| Workboard and Taskfiles | [List, board and task sheet](#installed-workboard-result), [populated keyboard movement](#installed-populated-board-result), and [exact pin and revoked grant](#installed-taskfiles-result) | Confirm the installed exceptions against the documented author patterns. Meridian has no exact version-pin equivalent. |
+| Documents | [File browse, version inspector and return](#installed-documents-result) | The deployed search and inspector cover the supported file behavior. Folders, owner filters, activity and sharing have no qualified service here. |
+| Pages | [Installed onboarding and collaboration review](meridian-phase3-review.md) and the installed six-app walkthrough above | Finish the Phase 3 accessibility review. The current-revision picker is a Pages capability limit distinct from an existing exact pinned link. |
+| Workspace Home and personal utilities | [Populated and app-free Home](#installed-workspace-home-result) | Inspect preferences and job-history presentation through the inherited-template review. Account-level and operator administration use different authority boundaries. |
+
+Use the [app author patterns](ui-author-patterns.md) to document where consumers use shared components and where a specific interaction belongs to the app. Keep the walkthrough, matched scenes and lifecycle cohorts distinct in the exit review.
