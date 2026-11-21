@@ -1,3 +1,7 @@
+## 21 November 2026 - connected customer and document access
+
+The installed Partners contact edit survived reload. Normal app installs added Customer Work, Workboard, Documents and Taskfiles to that site. From the customer’s Work section, an operator opened the related task, read the pinned brief and saved a kickoff comment. Scoped grant revocation hid the filename and link on fresh load. Restoration brought back the same pinned revision. The [connected customer plan](meridian-connected-customer-plan.md#installed-evidence-and-next-check) records the remaining navigation gap.
+
 ## 21 November 2026 - populated Workboard comparison
 
 Workboard 0.2.20 installed on the same test site and preserved business and authority rows. The compact four-task board aligns the title with the Meridian reference, surfaces list identity in the global view and preserves keyboard stage moves across reload. Focus after movement is an open accessibility finding. M-04 begins with the Partners-only customer.

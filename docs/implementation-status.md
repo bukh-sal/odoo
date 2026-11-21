@@ -6,11 +6,11 @@
 
 ## Next on reactivation
 
-**M-04 | Use a customer record alone and across apps.** Follow the [connected customer plan](meridian-connected-customer-plan.md). Begin on the existing Partners-only disposable site. Verify a useful contact edit after reload and capture its current identity and absent-provider behavior before adding the optional apps.
+**M-04 | Use a customer record alone and across apps.** The standalone edit, connected task and pinned document, and scoped revocation checks passed on the same disposable site. The next action is to preserve the Work section and directory query when returning from a related task. Use the [connected customer plan](meridian-connected-customer-plan.md#installed-evidence-and-next-check).
 
 **M-03 passed as the second-app reuse slice.** Workboard 0.2.20 kept the prior data through normal upgrade. On a populated board its title aligned with Meridian at matched light 1280 × 720. The stage selector stayed usable by keyboard and the move persisted. Confirmed a shared border style reaches native Partners and Workboard. The wider phase 4 adoption remains open. Review focus after a cross-column move during accessibility qualification.
 
-**M-02 partial installed proof.** Core 0.2.60 is installed on an isolated Partners fixture. At a simulated 622 × 394 CSS viewport the whole footer was visible at maximum scroll, the keyboard advanced to page 2, and Tab reached the last Notes field. A blank create produced the required-name error and was discarded. All 18 partner rows remained exact. Browser dev tools reported native zoom 100%. Close native 200% and remaining paired scenes before accepting Phase 2. Workboard can proceed independently.
+**M-02 partial installed proof.** At a simulated 622 x 394 CSS viewport the whole footer was visible at maximum scroll, the keyboard advanced to page 2, and Tab reached the last Notes field. A blank create produced the required-name error and was discarded. All 18 partner rows remained exact. A subsequent DevTools override halved the viewport from 1400 x 893 to 700 x 447 CSS pixels and doubled device pixel ratio to 2. The directory and customer detail reflowed with no page-level horizontal overflow. The override was cleared. Native browser zoom and the remaining paired scenes are open.
 
 **M-01 passed.** The original Docker assets disappeared during the pause. A fresh disposable site restored the last Pages checkpoint, verified the saved rows and filestore, and upgraded through a new ordinary operation with the exact Pages 0.1.7 image. In the in-app browser, one checklist edit autosaved and survived reload. The page gained exactly one revision and receipt. Its link, table, prior history, comments and access were preserved. Receipts and the active target are in the local capsule.
 
@@ -33,9 +33,9 @@ For each large section, write its detailed implementation plan when that section
 | Meridian phase | Standing | Evidence |
 | --- | --- | --- |
 | 1. Shared shell and first native comparison | Passed within its stated scope. | [Installed review](meridian-phase1-review.md) |
-| 2. Native workflows | In progress. Sticky search covers the footer at native 200% (M2-V200-01). Deep keyboard reach remains unverified. | [Native observations](meridian-phase2-review.md) |
+| 2. Native workflows | In progress. Footer and keyboard reach passed at simulated reduced width. Native zoom confirmation of M2-V200-01 and paired scenes remain open. | [Native observations](meridian-phase2-review.md) |
 | 3. Independent Pages app | In progress. Installed sharing, comments, revision restore, template copy and conflict recovery; imported-content save and reload passed. Generic rail fallback M3-I014 belongs in the shared UI batch. | [Pages review](meridian-phase3-review.md) and [dated evidence](meridian-phase3-progress.md) |
-| 4. Cross-app adoption | Open. The Workboard reuse slice passed. The connected customer journey is selected. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
+| 4. Cross-app adoption | Open. Workboard reuse passed. The connected customer journey reached the pinned document with current access. Return context and remaining adoptions are open. | [Phase 4 exit](meridian-fidelity-plan.md#implementation-sequence-and-exit-gates) |
 | 5. Final installed combination | Open. Earlier lifecycle results have exact version and scope limits. | [Qualification criteria](meridian-fidelity-plan.md#how-fidelity-will-be-judged) |
 
 **Meridian acceptance: 1/5.** Earlier R1 passed 99/99 required checks and earned 100 weighted points. PP01-05 and UI-D03-06 passed their recorded scopes. Those figures describe distinct releases. R2/R3 remain excluded.
