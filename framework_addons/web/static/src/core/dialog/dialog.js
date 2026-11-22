@@ -155,13 +155,14 @@ export class Dialog extends Component {
             const backdrop = event.currentTarget;
             const closed = await this.dismiss();
             if (closed === false && origin) {
-                requestAnimationFrame(() => {
+                // The draft guard re-enables fields after the confirmation unmounts.
+                requestAnimationFrame(() => requestAnimationFrame(() => {
                     const document = backdrop.ownerDocument;
-                    if (this.data.isActive && origin.isConnected &&
+                    if (this.data.isActive && origin.isConnected && !origin.matches(":disabled") &&
                         [document.body, backdrop].includes(document.activeElement)) {
                         origin.focus({ preventScroll: true });
                     }
-                });
+                }));
             }
             return closed;
         }

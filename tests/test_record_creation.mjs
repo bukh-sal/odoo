@@ -107,7 +107,7 @@ test('a backdrop dismissal veto can return focus to the edited field', async () 
     const dialog = new Dialog();
     const body = {};
     let restored = false;
-    const field = {isConnected: true, focus: () => { restored = true; }};
+    const field = {isConnected: true, matches: () => false, focus: () => { restored = true; }};
     const document = {activeElement: field, body};
     const backdrop = {ownerDocument: document, contains: el => el === field};
     const event = {target: backdrop, currentTarget: backdrop, button: 0};
@@ -118,6 +118,8 @@ test('a backdrop dismissal veto can return focus to the edited field', async () 
     dialog.onBackdropPointerDown(event);
     document.activeElement = backdrop;
     assert.equal(await dialog.onBackdropClick(event), false);
+    frames.shift()();
+    assert.equal(restored, false);
     frames.shift()();
     assert.equal(restored, true);
 });
