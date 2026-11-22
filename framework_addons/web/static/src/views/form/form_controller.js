@@ -797,11 +797,30 @@ export class FormController extends Component {
             this.requestedRecordFocus = null;
             return;
         }
-        const target = requested.kind === "command" ? this.editButton.el : root?.querySelector(
+        const editable =
             '.o_content .o_field_widget input:not([disabled]):not([readonly]):not([type="hidden"]), ' +
             '.o_content .o_field_widget textarea:not([disabled]):not([readonly]), ' +
-            '.o_content .o_field_widget select:not([disabled]):not([readonly])'
-        );
+            '.o_content .o_field_widget select:not([disabled]):not([readonly])';
+        let target = this.editButton.el;
+        if (requested.kind === "field") {
+            const preferredIds = this.archInfo.autofocusFieldIds || [];
+            target = preferredIds.map((id) => root?.querySelector(`#${this.fieldId(id)}`))
+                .find((field) => field?.matches(editable));
+            if (!target && preferredIds.length && !requested.allowFallback) {
+                // The designated field can render its editable control after other fields.
+                if (!requested.waitingForPreferred) {
+                    requested.waitingForPreferred = true;
+                    requestAnimationFrame(() => requestAnimationFrame(() => {
+                        if (this.requestedRecordFocus === requested) {
+                            requested.allowFallback = true;
+                            this.focusRequestedRecordMode();
+                        }
+                    }));
+                }
+                return;
+            }
+            target ||= root?.querySelector(editable);
+        }
         // Separately reactive native Fields may patch after their controller.
         // Their scoped readiness effect completes this one-shot request.
         if (target) {

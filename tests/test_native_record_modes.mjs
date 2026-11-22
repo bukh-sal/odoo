@@ -10,9 +10,9 @@ const methods=names.map(name=>{
 }).join('\n');
 class FetchRecordError extends Error {constructor(ids){super('Missing target');this.resIds=ids;}}
 function fixture({resId=20,editing=false,dirty=false,saveResult=true}={}) {
-    const calls=[],body={},doc={body,activeElement:body},touch={value:false};
-    const Controller=new Function('executeButtonCallback','status','hasTouch','document','FetchRecordError','return class {'+methods+'}')(
-        async(element,fn)=>fn(),c=>c.destroyed?'destroyed':'mounted',()=>touch.value,doc,FetchRecordError);
+    const calls=[],body={},doc={body,activeElement:body},touch={value:false},frames=[];
+    const Controller=new Function('executeButtonCallback','status','hasTouch','document','FetchRecordError','requestAnimationFrame','return class {'+methods+'}')(
+        async(element,fn)=>fn(),c=>c.destroyed?'destroyed':'mounted',()=>touch.value,doc,FetchRecordError,fn=>frames.push(fn));
     const c=new Controller();c.props={resModel:'owned.record',resId,context:{workspace:'kept'},fields:{revision:{type:'integer'}},state:{modelState:{draft:'keep'}}};
     c.display={controlPanel:{record:true}};c.env={inDialog:false,config:{historyBack:()=>calls.push(['back'])},dialogData:{close:async()=>calls.push(['close'])}};
     c.canEdit=true;c.archInfo={disableAutofocus:false};c.ui={activeElement:{}};
@@ -35,7 +35,7 @@ function fixture({resId=20,editing=false,dirty=false,saveResult=true}={}) {
     const inside=new Set([field,command]);
     c.rootRef={el:{contains:el=>inside.has(el),querySelector:selector=>{calls.push(['selector',selector]);return field;}}};
     c.editButton={el:command};c.requestedRecordFocus=null;
-    return {c,calls,doc,touch,field,command};
+    return {c,calls,doc,touch,field,command,frames};
 }
 
 test('actual initial-mode producer reads existing records; new and explicit readonly retain proper mode/state',()=>{
@@ -59,6 +59,27 @@ test('Edit uses existing switchMode and requests field focus without changing da
     await c.editRecord();assert.equal(c.model.root.isInEdition,true);assert.deepEqual(calls,[['mode','edit']]);
     c.focusRequestedRecordMode();assert.equal(doc.activeElement,field);
     assert.deepEqual(c.model.root.data,data);assert.deepEqual(c.props.context,context);assert.equal(c.requestedRecordFocus,null);
+});
+
+test('Edit waits for an explicitly designated field before falling back to another input',async()=>{
+    for (const renderPreferred of [true,false]) {
+        const {c,doc,field,frames}=fixture();
+        c.archInfo.autofocusFieldIds=['name'];
+        c.fieldId=id=>id;
+        let preferred;
+        c.rootRef.el.querySelector=selector=>selector==='#name' ? preferred : field;
+        await c.editRecord();
+        c.focusRequestedRecordMode();
+        assert.equal(doc.activeElement,doc.body);
+        if (renderPreferred) {
+            preferred={matches:()=>true,focus:()=>{doc.activeElement=preferred;}};
+            c.focusRequestedRecordMode();
+            assert.equal(doc.activeElement,preferred);
+        }
+        frames.shift()();
+        frames.shift()();
+        assert.equal(doc.activeElement,preferred||field);
+    }
 });
 
 test('Edit refuses readonly, denied, new, already-editing and custom-handler flows before mode mutation',async()=>{
