@@ -11,13 +11,14 @@
     .mp-create-message { margin: 1rem; padding: .75rem; border: 1px solid var(--mp-ui-line); border-radius: var(--mp-ui-radius); }
     .mp-create-fields { min-inline-size: 0; margin: 0; border: 0; padding: 0; }
     .o_form_sheet_bg { min-height: 0; }
-    .mp-form-surface .o_form_sheet_bg { padding: 0; background: transparent; }
+    .o_form_view.mp-form-surface .o_form_sheet_bg { padding: 0; background: transparent; }
     .mp-form-surface .o_form_sheet .o_field_widget .o_input:focus-visible {
         outline-offset: 0;
         box-shadow: none;
     }
     .o_form_sheet { margin-block: 0; border: 0; box-shadow: none; }
 }
+.o_web_client .mp-record-create .mp-create-cancel { color: var(--mp-ui-ink); }
 @media screen and (min-width: 768px) {
     .o_dialog:has(.mp-record-create:not(.mp-create-sheet)) > .modal:not(.o_modal_full) .modal-dialog {
         max-inline-size: 42rem;

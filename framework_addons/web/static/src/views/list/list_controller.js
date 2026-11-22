@@ -405,7 +405,7 @@ export class ListController extends Component {
         const root = this.rootRef.el;
         const trigger = event?.currentTarget;
         const surface = this.props.context.create_surface;
-        const restoreFocus = (surface === "dialog" || surface === "sheet") && trigger && root.contains(trigger);
+        const restoreFocus = surface !== "page" && trigger && root.contains(trigger);
         try {
             return await executeButtonCallback(root, () => this.createRecord());
         } finally {

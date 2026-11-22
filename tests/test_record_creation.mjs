@@ -80,7 +80,7 @@ test('only a complete backdrop gesture asks the active opt-in surface to dismiss
     const Dialog = new Function('Component', '_t',
         'return class Dialog extends Component' + dialogSource)(class {}, text => text);
     const dialog = new Dialog();
-    const backdrop = {}, content = {};
+    const backdrop = {ownerDocument: {activeElement: null}, contains: () => false}, content = {};
     const down = target => dialog.onBackdropPointerDown({target, currentTarget: backdrop, button: 0});
     const click = target => dialog.onBackdropClick({target, currentTarget: backdrop});
     let requests = 0;
@@ -98,6 +98,28 @@ test('only a complete backdrop gesture asks the active opt-in surface to dismiss
     dialog.props.closeOnBackdrop = true; down(backdrop);
     assert.equal(await click(backdrop), false);
     assert.equal(requests, 1);
+});
+
+test('a backdrop dismissal veto can return focus to the edited field', async () => {
+    const frames = [];
+    const Dialog = new Function('Component', '_t', 'requestAnimationFrame',
+        'return class Dialog extends Component' + dialogSource)(class {}, text => text, fn => frames.push(fn));
+    const dialog = new Dialog();
+    const body = {};
+    let restored = false;
+    const field = {isConnected: true, focus: () => { restored = true; }};
+    const document = {activeElement: field, body};
+    const backdrop = {ownerDocument: document, contains: el => el === field};
+    const event = {target: backdrop, currentTarget: backdrop, button: 0};
+    dialog.props = {closeOnBackdrop: true};
+    dialog.data = {isActive: true};
+    dialog.env = {isSmall: false};
+    dialog.dismiss = async () => false;
+    dialog.onBackdropPointerDown(event);
+    document.activeElement = backdrop;
+    assert.equal(await dialog.onBackdropClick(event), false);
+    frames.shift()();
+    assert.equal(restored, true);
 });
 
 test('dialog keyboard submit prefers a marked action when Cancel appears first', () => {
@@ -242,6 +264,12 @@ test('compact native creation returns focus after completion without overriding 
         assert.equal(focusCount,1);
     }
     controller.rootRef.el=root;
+    controller.props.context={};
+    doc.activeElement=doc.body;
+    await controller.onClickCreate({currentTarget:trigger});
+    frames.shift()();
+    frames.shift()();
+    assert.equal(focusCount,2);
     controller.props.context.create_surface='page';
     await controller.onClickCreate({currentTarget:trigger});
     assert.equal(frames.length,0);
