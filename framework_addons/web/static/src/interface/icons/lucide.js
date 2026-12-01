@@ -2095,5 +2095,60 @@ export const ICON_NODES = {
         "d": "M3 15h18"
       }
     }
+  ],
+  "languages": [
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "m5 8 6 6",
+        "key": "1wu5hv"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "m4 14 6-6 2-3",
+        "key": "1k1g8d"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M2 5h12",
+        "key": "or177f"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M7 2h1",
+        "key": "1t2jsx"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "m22 22-5-10-5 10",
+        "key": "don7ne"
+      }
+    },
+    {
+      "tag": "path",
+      "attrs": {
+        "d": "M14 18h6",
+        "key": "1m8k6r"
+      }
+    }
+  ],
+  "circle": [
+    {
+      "tag": "circle",
+      "attrs": {
+        "cx": "12",
+        "cy": "12",
+        "r": "10",
+        "key": "1mglay"
+      }
+    }
   ]
 };

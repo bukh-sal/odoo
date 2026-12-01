@@ -11,6 +11,8 @@ from pathlib import Path
 import re
 import sys
 
+STOCK_RTL_BUNDLES = ('web.assets_web', 'web.assets_web_dark', 'web.assets_web_print')
+
 
 def validate_configuration(path, data):
     config = configparser.ConfigParser()
@@ -27,7 +29,7 @@ def prepare(env, *, stock_webclient=False, stock_rtl=False):
         names.append('web.assets_web')
     rows = [row for name in names for row in prepare_bundle(env, name)]
     if stock_rtl:
-        for name in ('web.assets_web', 'web.assets_web_print'):
+        for name in STOCK_RTL_BUNDLES:
             rows.extend(prepare_bundle(env, name, rtl=True))
     return sorted(rows, key=lambda item: item['url'])
 
@@ -58,7 +60,7 @@ def prepare_bundle(env, name, *, rtl=False):
             if not isinstance(raw, bytes) or not raw or hashlib.sha1(raw).hexdigest() != asset.checksum:
                 raise ValueError('Public host asset bytes/checksum mismatch')
             if rtl and (b'/* ## CSS error message ##*/' in raw or
-                    (name == 'web.assets_web' and not re.search(rb'\.o_web_client\s*\{[^}]*\bdirection\s*:\s*rtl\b', raw))):
+                    (name != 'web.assets_web_print' and not re.search(rb'\.o_web_client\s*\{[^}]*\bdirection\s*:\s*rtl\b', raw))):
                 raise ValueError('Stock RTL CSS did not compile into right-to-left rules')
             rows[asset.url] = {'url': asset.url, 'mimetype': asset.mimetype,
                                'bytes': len(raw), 'sha256': hashlib.sha256(raw).hexdigest()}

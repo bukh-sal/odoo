@@ -59,7 +59,7 @@ test("a domain with a user context dynamic part is valid", async () => {
         expect.step("validation");
         return true;
     });
-    await contains(".o_dialog footer button").click();
+    await contains(".o_dialog footer button[data-dialog-submit]").click();
     expect.verifySteps(["validation", "confirmed"]);
 });
 
@@ -76,7 +76,7 @@ test("can extend eval context", async () => {
         expect.step("validation");
         return true;
     });
-    await contains(".o_dialog footer button").click();
+    await contains(".o_dialog footer button[data-dialog-submit]").click();
     expect.verifySteps(["validation", "confirmed"]);
 });
 
@@ -91,7 +91,7 @@ test("a domain with an unknown expression is not valid", async () => {
         expect.step("validation");
         return true;
     });
-    await contains(".o_dialog footer button").click();
+    await contains(".o_dialog footer button[data-dialog-submit]").click();
     expect.verifySteps([]);
 });
 

@@ -27,3 +27,16 @@
 		transform: translateX(-100%);
 	}
 }
+.o_popover.mp-anchored-menu {
+    --popover-border-radius: var(--mp-ui-menu-radius, 8px);
+    --Dropdown_menu-margin-y: 0;
+    border: 1px solid var(--mp-ui-line, var(--bs-border-color));
+    border-radius: var(--popover-border-radius);
+    background-color: var(--mp-ui-surface, var(--bs-body-bg));
+    box-shadow: var(--mp-ui-menu-shadow, 0 8px 18px rgba(0, 0, 0, .12));
+    transform-origin: center top;
+
+    &[data-mp-placement="top"] { transform-origin: center bottom; }
+    &[data-mp-placement="right"] { transform-origin: left center; }
+    &[data-mp-placement="left"] { transform-origin: right center; }
+}

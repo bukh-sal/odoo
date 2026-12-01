@@ -170,7 +170,7 @@ test("creating domain for binary field", async () => {
     await contains(".o_model_field_selector_popover_item_name:contains('Image')").click();
 
     // Check that the operator options are limited to 'set' and 'not set'
-    expect(getOperatorOptions()).toEqual(["is set", "is not set"]);
+    expect(await getOperatorOptions()).toEqual(["is set", "is not set"]);
 });
 
 test("building a domain with a datetime", async () => {
@@ -214,7 +214,7 @@ test("building a domain with an invalid path", async () => {
         "data-tooltip",
         "Invalid field chain"
     );
-    expect(getOperatorOptions()).toHaveLength(1);
+    expect(await getOperatorOptions()).toHaveLength(1);
     expect(getCurrentOperator()).toBe(label("="));
     expect(getCurrentValue()).toBe("abc");
 
@@ -285,7 +285,7 @@ test("building a domain with an invalid operator", async () => {
     await clearNotSupported();
     expect(getCurrentPath()).toBe("Foo");
     expect(".o_model_field_selector_warning").toHaveCount(0);
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("="),
         label("!="),
         label("ilike"),
@@ -642,7 +642,7 @@ test("debug input in model field selector popover", async () => {
     expect.verifySteps([`[("a", "=", 1)]`]);
     expect(getCurrentPath()).toBe("a");
     expect(".o_model_field_selector_warning").toHaveCount(1);
-    expect(getOperatorOptions()).toHaveLength(1);
+    expect(await getOperatorOptions()).toHaveLength(1);
     expect(getCurrentOperator()).toBe(label("="));
     expect(getCurrentValue()).toBe("1");
     expect(SELECTORS.debugArea).toHaveValue(`[("a", "=", 1)]`);
@@ -1023,7 +1023,7 @@ test("support properties", async () => {
     expectedDomain = `[("properties.xpad_prop_1", "=", False)]`;
     await contains(".o_model_field_selector_popover_item[data-name='xpad_prop_1'] button").click();
     expect(getCurrentPath()).toBe("Properties > M2O");
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("=", "many2one"),
         label("!=", "many2one"),
         label("set"),
@@ -1096,7 +1096,7 @@ test("support properties", async () => {
             (def) => def.name === name
         );
         expect(getCurrentPath()).toBe(`Properties > ${string}`);
-        expect(getOperatorOptions()).toEqual(options);
+        expect(await getOperatorOptions()).toEqual(options);
     }
 });
 
@@ -1565,7 +1565,7 @@ test("many2one field operators (edit)", async () => {
     await makeDomainSelector({
         domain: `[("product_id", "=", false)]`,
     });
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("in", "many2one"),
         label("not in", "many2one"),
         label("ilike"),
@@ -1759,7 +1759,7 @@ test("x2many field operators (edit)", async () => {
     await makeDomainSelector({
         domain: `[("product_ids", "=", false)]`,
     });
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("in", "many2many"),
         label("not in", "many2many"),
         label("ilike"),
@@ -2011,10 +2011,10 @@ test("date/datetime edition: switch is_set to other operators", async () => {
 
 test("render false and true leaves", async () => {
     await makeDomainSelector({ domain: `[(0, "=", 1), (1, "=", 1)]` });
-    expect(getOperatorOptions()).toEqual([label("=")]);
-    expect(getValueOptions()).toEqual(["1"]);
-    expect(getOperatorOptions(-1)).toEqual([label("=")]);
-    expect(getValueOptions(-1)).toEqual(["1"]);
+    expect(await getOperatorOptions()).toEqual([label("=")]);
+    expect(await getValueOptions()).toEqual(["1"]);
+    expect(await getOperatorOptions(-1)).toEqual([label("=")]);
+    expect(await getValueOptions(-1)).toEqual(["1"]);
 });
 
 test("datetime domain in readonly mode (check localization)", async () => {
@@ -2292,7 +2292,7 @@ test("Any operator supported even if not proposed", async () => {
         },
         domain: `[("product_id", "any", [])]`,
     });
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("in", "many2one"),
         label("not in", "many2one"),
         label("ilike"),
@@ -2319,7 +2319,7 @@ test("Hierarchical operators", async () => {
         ".o_model_field_selector_popover .o_model_field_selector_popover_item_name:contains(Product)"
     ).click();
     expect.verifySteps(['[("product_id", "in", [])]']);
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("in", "many2one"),
         label("not in", "many2one"),
         label("ilike"),
@@ -2329,7 +2329,7 @@ test("Hierarchical operators", async () => {
     ]);
     await contains(SELECTORS.debugArea).edit(`[("product_id", "parent_of", [])]`);
     expect.verifySteps(['[("product_id", "parent_of", [])]']);
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("in", "many2one"),
         label("not in", "many2one"),
         label("ilike"),
@@ -2489,7 +2489,7 @@ test(`datetime: "in range" operator`, async () => {
     expect(getCurrentValue()).toBe("Today");
     expect.verifySteps([`["&", ("datetime", ">=", "today"), ("datetime", "<", "today +1d")]`]);
 
-    expect(getValueOptions()).toEqual([
+    expect(await getValueOptions()).toEqual([
         "Today",
         "Last 7 days",
         "Last 30 days",
@@ -2566,7 +2566,7 @@ test(`date: "in range" operator`, async () => {
     expect(getCurrentValue()).toBe("Today");
     expect.verifySteps([`["&", ("date", ">=", "today"), ("date", "<", "today +1d")]`]);
 
-    expect(getValueOptions()).toEqual([
+    expect(await getValueOptions()).toEqual([
         "Today",
         "Last 7 days",
         "Last 30 days",
@@ -2665,7 +2665,7 @@ test(`swith from [(0, "=", 1)] to other condition`, async () => {
     await contains(
         ".o_model_field_selector_popover .o_model_field_selector_popover_item_name:contains(Datetime)"
     ).click();
-    await expect(getOperatorOptions()).toEqual([
+    await expect(await getOperatorOptions()).toEqual([
         label("in range"),
         label("="),
         label("<", "datetime"),

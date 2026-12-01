@@ -39,6 +39,7 @@ class FactoryTests(unittest.TestCase):
         release.stock_webclient_default=lambda:True
         with patch.dict(sys.modules,{'odoo':odoo,'odoo.addons.base.models.assetsbundle':native,'odoo.addons.mp_identity.release':release}):
             self.adapter=runpy.run_path(str(ROOT/'framework_addons/mp_shell/models/assets.py'))
+            self.stock_adapter=runpy.run_path(str(ROOT/'framework_addons/mp_core/assets.py'))
         self.qweb=self.adapter['IrQWeb']()
 
     def test_release_host_keeps_old_attachments_and_preserves_factory_parameters(self):
@@ -64,6 +65,23 @@ class FactoryTests(unittest.TestCase):
             bundle._clean_attachments('min.css', 'keep')
             self.assertTrue(bundle.deleted)
         self.assertIs(type(self.qweb._get_asset_bundle('web.assets_web', css=False, rtl=True)), FakeBundle)
+
+    def test_core_only_stock_client_versions_both_rtl_themes_and_print(self):
+        qweb = self.stock_adapter['IrQWeb']()
+        self.assertTrue(qweb._mp_stock_rtl_assets)
+        options = {'css': True, 'js': False, 'rtl': True}
+        for name in ('web.assets_web', 'web.assets_web_dark', 'web.assets_web_print'):
+            with self.subTest(name=name):
+                bundle = qweb._get_asset_bundle(name, **options)
+                self.assertIs(type(bundle), self.stock_adapter['StockRTLBundle'])
+                before = bundle.get_version('css')
+                with patch.dict(bundle.get_version.__globals__, image_inventory_digest=lambda:'sha256:'+'b'*64):
+                    self.assertNotEqual(before, bundle.get_version('css'))
+                bundle._clean_attachments('min.css', 'keep')
+                self.assertTrue(bundle.deleted)
+        for override in ({'rtl':False}, {'debug_assets':True}, {'css':False,'js':True}):
+            self.assertIs(type(qweb._get_asset_bundle('web.assets_web', **(options | override))), FakeBundle)
+        self.assertIs(type(qweb._get_asset_bundle('unknown.bundle', **options)), FakeBundle)
 
     def test_explicit_asset_parameters_are_not_replaced(self):
         params={'fixed':1};bundle=self.qweb._get_asset_bundle('mp_shell.assets_host',assets_params=params)
@@ -136,8 +154,8 @@ class PreparationTests(unittest.TestCase):
             return bundle
 
         self.env['ir.qweb']._get_asset_bundle = get
-        self.assertEqual(len(prepare(self.env, stock_webclient=True, stock_rtl=True)), 6)
-        self.assertEqual([name for name, options in self.calls if options['rtl']], ['web.assets_web', 'web.assets_web_print'])
+        self.assertEqual(len(prepare(self.env, stock_webclient=True, stock_rtl=True)), 7)
+        self.assertEqual([name for name, options in self.calls if options['rtl']], ['web.assets_web', 'web.assets_web_dark', 'web.assets_web_print'])
 
         def cached_error(name, **options):
             bundle = get(name, **options)

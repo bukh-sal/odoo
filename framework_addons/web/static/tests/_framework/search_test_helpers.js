@@ -200,7 +200,8 @@ export async function toggleGroupByMenu() {
  */
 export async function selectGroup(fieldName) {
     await ensureSearchBarMenu();
-    await contains(`.o_add_custom_group_menu`).select(fieldName);
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="${fieldName}"]`).click();
 }
 
 //-----------------------------------------------------------------------------

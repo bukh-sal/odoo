@@ -21,7 +21,8 @@ class Domain(Controller):
         try:
             # go through the motions of preparing the final SQL for the domain,
             # so that anything invalid will raise an exception.
-            query = Model.sudo()._search(domain)
+            search_model = Model if getattr(Model, "_mp_scoped", False) else Model.sudo()
+            query = search_model._search(domain)
 
             # Execute the search in EXPLAIN mode, to have the query parser
             # verify it. EXPLAIN will make sure the query is never actually executed

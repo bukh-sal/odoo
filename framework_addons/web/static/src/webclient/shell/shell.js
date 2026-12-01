@@ -6,6 +6,9 @@ import { Dropdown } from "@web/core/dropdown/dropdown";
 import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 import { ErrorHandler } from "@web/core/utils/components";
 import { UserMenu } from "@web/webclient/user_menu/user_menu";
+import { appearanceItem } from "@web/webclient/user_menu/user_menu_items";
+import { cookie } from "@web/core/browser/cookie";
+import { clearUncommittedChanges } from "@web/webclient/actions/action_service";
 import { user } from "@web/core/user";
 import { _t } from "@web/core/l10n/translation";
 import { PageHeader } from "@web/interface/page_header";
@@ -42,6 +45,10 @@ export class Shell extends Component {
         this.command = useService("command");
         this.ui = useService("ui");
         this.dialog = useService("dialog");
+        this.orm = useService("orm");
+        this.notification = useService("notification");
+        this.language = useState({ options: null, loading: false, changing: false, failed: false });
+        this.appearance = appearanceItem(this.env);
         this.state = useState({ revision: 0, contextOpen: false, showAllApps: false });
         useSubEnv({ interfaceContextTarget: ".mp-shell-context-controls", customizeAppRail: () => this.openRailSettings() });
         this.railPreference = useRailPreferences(() => this.apps);
@@ -167,6 +174,36 @@ export class Shell extends Component {
             .filter(([, item]) => item.Component !== UserMenu && (!item.isDisplayed || item.isDisplayed(this.env)))
             .map(([key, item]) => ({ key, ...item })).reverse();
     }
+    get darkAppearance() { return cookie.get("color_scheme") === "dark"; }
+    get appearanceLabel() { return this.appearance.description; }
+    get currentLanguage() { return user.context.lang; }
+    async loadLanguages() {
+        if (this.language.options || this.language.loading) return;
+        this.language.loading = true;
+        this.language.failed = false;
+        try {
+            this.language.options = await this.orm.call("res.lang", "get_installed");
+        } catch {
+            this.language.failed = true;
+        } finally {
+            this.language.loading = false;
+        }
+    }
+    async chooseLanguage(code) {
+        if (code === this.currentLanguage || this.language.changing ||
+            !this.language.options?.some(([option]) => option === code)) return;
+        this.language.changing = true;
+        try {
+            if (!(await clearUncommittedChanges(this.env))) return;
+            await this.orm.write("res.users", [user.userId], { lang: code });
+            browser.location.reload();
+        } catch {
+            this.notification.add(_t("The language could not be changed. Check your connection and try again."), { type: "warning" });
+        } finally {
+            this.language.changing = false;
+        }
+    }
+    toggleAppearance() { return this.appearance.callback(); }
     get workspaceUtilities() { return this.utilities.filter(item => item.region === "workspace"); }
     get trailingUtilities() { return this.utilities.filter(item => item.region !== "workspace"); }
     icon(app) {

@@ -10,12 +10,14 @@ import { getResModel } from "@web/core/tree_editor/utils";
 import { areEquivalentTrees } from "@web/core/tree_editor/virtual_operators";
 import { useService } from "@web/core/utils/hooks";
 import { shallowEqual } from "@web/core/utils/objects";
+import { Icon } from "@web/interface/icon";
 
 export class TreeEditor extends Component {
     static template = "web.TreeEditor";
     static components = {
         Dropdown,
         DropdownItem,
+        Icon,
         TreeEditor,
     };
     static props = {

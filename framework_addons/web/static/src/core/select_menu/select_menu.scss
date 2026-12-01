@@ -6,8 +6,8 @@
     .o_select_menu_toggler_clear {
         transform: translateY(-50%);
 
-        &:hover i {
-            color: red;
+        &:hover .mp-icon {
+            color: var(--mp-ui-danger-ink, var(--bs-danger));
         }
     }
 
@@ -19,9 +19,6 @@
         @include o-position-absolute($o-input-padding-y, $o-input-padding-x, $input-border-width);
         visibility: hidden;
 
-        &:after {
-            @include o-caret-down;
-        }
     }
 
     &:hover, &:focus-within {
@@ -54,11 +51,11 @@
             padding-left: 20px;
         }
 
-        &:before {
+        .o_select_menu_search_icon {
             @include o-position-absolute($top: 50%);
             transform: translateY(-50%);
-            content: "\f002";
-            font-family: 'FontAwesome';
+            color: var(--mp-ui-muted, currentColor);
+            pointer-events: none;
         }
     }
 

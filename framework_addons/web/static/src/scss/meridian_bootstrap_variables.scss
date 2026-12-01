@@ -1,0 +1,236 @@
+// Meridian Bootstrap, adapted to the installed web client's Sass entry point.
+// Runtime palette values are shared with native widgets in interface/foundation*.scss.
+$enable-cssgrid: true;
+$enable-important-utilities: true;
+$enable-rfs: false;
+$box-shadow: 0 10px 15px -3px rgba(0, 0, 0, .1), 0 4px 6px -4px rgba(0, 0, 0, .1);
+$box-shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, .1), 0 8px 10px -6px rgba(0, 0, 0, .1);
+
+$grid-breakpoints: (xs: 0, sm: 640px, calendar: 720px, md: 768px, lg: 1024px, xl: 1280px, wide: 1440px, xxl: 1536px);
+$container-max-widths: (sm: 600px, md: 720px, lg: 960px, xl: 1200px, xxl: 1440px);
+$spacer: 1rem;
+$spacers: (
+    0: 0, h: .125rem, 1: .25rem, 1h: .375rem, 2: .5rem, 2h: .625rem,
+    3: .75rem, 3h: .875rem, 4: 1rem, 5: 1.25rem, 6: 1.5rem, 7: 1.75rem,
+    8: 2rem, 9: 2.25rem, 10: 2.5rem, 11: 2.75rem, 12: 3rem, 14: 3.5rem, 16: 4rem,
+);
+
+$font-family-sans-serif: "MP Geist", "MP Noto Sans Arabic", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "MP JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+$headings-font-family: inherit;
+$headings-margin-bottom: 0;
+$paragraph-margin-bottom: 0;
+$dt-font-weight: 400;
+$kbd-padding-y: 0;
+$font-sizes: (
+    17: .5625rem, 16: .625rem, 15: .65625rem, 14: .6875rem, 13: .71875rem,
+    12: .75rem, 11: .78125rem, 10: .8125rem, 9: .84375rem, 8: .875rem,
+    7: .9375rem, 6: 1rem, 5: 1.125rem, 4: 1.25rem, 3: 1.5rem, 2: 1.875rem, 1: 2.25rem,
+);
+$line-height-base: 1.5;
+$line-height-sm: 1.25;
+$line-height-lg: 1.625;
+$link-decoration: none;
+$link-hover-decoration: none;
+
+$body-bg: #f5f5f5;
+$o-webclient-color-scheme: var(--mp-ui-color-scheme);
+$body-color: #0a0a0a;
+$body-secondary-color: #616161;
+$body-secondary-bg: #ededed;
+$body-tertiary-bg: #f5f5f5;
+$border-color: rgba(#ccc, .5);
+$border-radius-sm: 4px;
+$border-radius: 6px;
+$border-radius-lg: 8px;
+$border-radius-xl: 10px;
+$border-radius-xxl: 14px;
+$primary: #171717;
+$secondary: #ededed;
+$success: #116931;
+$warning: #864903;
+$danger: #a71b1b;
+$info: #085f87;
+$light: #fafafa;
+$dark: #191919;
+
+$input-padding-y: .375rem;
+$input-padding-x: .625rem;
+$input-font-size: .8125rem;
+$input-line-height: 1.5;
+$input-height: 34px;
+$input-height-sm: 28px;
+$input-color: var(--mp-ui-ink);
+$input-bg: var(--mp-ui-surface);
+$input-border-color: var(--mp-ui-field-line);
+$input-focus-border-color: $input-border-color;
+$input-focus-box-shadow: 0 0 0 2px var(--mp-ui-focus);
+$input-placeholder-color: var(--mp-ui-muted);
+$input-disabled-bg: var(--mp-ui-hover);
+$input-disabled-color: var(--mp-ui-muted);
+$form-select-indicator: var(--mp-ui-select-image);
+$form-select-bg-size: 14px 14px;
+$form-select-bg-position: right .5rem center;
+$form-select-focus-box-shadow: $input-focus-box-shadow;
+$form-check-input-checked-bg-color: var(--mp-ui-action);
+$form-check-input-checked-border-color: $form-check-input-checked-bg-color;
+$form-check-input-checked-bg-image: var(--mp-ui-check-image);
+$form-check-radio-checked-bg-image: var(--mp-ui-radio-image);
+$form-check-input-border: 1px solid var(--mp-ui-control-line);
+$form-check-input-indeterminate-bg-color: $form-check-input-checked-bg-color;
+$form-check-input-indeterminate-border-color: $form-check-input-checked-bg-color;
+$form-check-input-indeterminate-bg-image: var(--mp-ui-mixed-image);
+$form-check-input-focus-border: var(--mp-ui-focus);
+$form-check-input-focus-box-shadow: $input-focus-box-shadow;
+$form-range-thumb-bg: var(--mp-ui-action);
+$form-range-thumb-active-bg: var(--mp-ui-ink);
+$form-file-button-color: var(--mp-ui-ink);
+$form-file-button-bg: var(--mp-ui-secondary);
+$form-file-button-hover-bg: var(--mp-ui-hover);
+
+$input-btn-focus-width: 2px;
+$btn-focus-box-shadow: $input-focus-box-shadow;
+$btn-font-weight: 500;
+$btn-font-size: .8125rem;
+$btn-font-size-sm: .78125rem;
+$btn-font-size-lg: .84375rem;
+$btn-border-radius-sm: .375rem;
+$btn-border-radius-lg: $border-radius-lg;
+$btn-padding-y: .328125rem;
+$btn-padding-x: .75rem;
+$btn-padding-y-sm: .2265625rem;
+$btn-padding-x-sm: .625rem;
+$btn-padding-y-lg: .4296875rem;
+$btn-padding-x-lg: 1rem;
+$btn-box-shadow: none;
+$btn-disabled-opacity: .5;
+$btn-link-color: var(--mp-ui-link);
+$btn-link-hover-color: var(--mp-ui-link);
+$btn-link-disabled-color: var(--mp-ui-muted);
+
+$nav-link-padding-x: 0;
+$nav-link-padding-y: 0;
+$nav-tabs-border-color: var(--mp-ui-line);
+$nav-tabs-link-hover-border-color: var(--mp-ui-hover) var(--mp-ui-hover) var(--mp-ui-line);
+$nav-tabs-link-active-color: var(--mp-ui-ink);
+$nav-tabs-link-active-bg: var(--mp-ui-surface);
+$nav-tabs-link-active-border-color: var(--mp-ui-line) var(--mp-ui-line) var(--mp-ui-surface);
+$nav-pills-link-active-bg: var(--mp-ui-action);
+$nav-pills-link-active-color: var(--mp-ui-on-action);
+
+$dropdown-bg: var(--mp-ui-surface);
+$dropdown-color: var(--mp-ui-popover-ink);
+$dropdown-border-color: var(--mp-ui-line);
+$dropdown-border-radius: var(--mp-ui-menu-radius);
+$dropdown-box-shadow: var(--mp-ui-menu-shadow);
+$dropdown-padding-x: .375rem;
+$dropdown-padding-y: .375rem;
+$dropdown-font-size: .8125rem;
+$dropdown-item-border-radius: 5px;
+$dropdown-divider-margin-y: .25rem;
+$dropdown-divider-bg: var(--mp-ui-line);
+$dropdown-link-hover-bg: var(--mp-ui-accent);
+$dropdown-link-color: var(--mp-ui-popover-ink);
+$dropdown-link-hover-color: $dropdown-link-color;
+$dropdown-link-active-bg: var(--mp-ui-secondary);
+$dropdown-link-active-color: var(--mp-ui-ink);
+$dropdown-link-disabled-color: var(--mp-ui-muted);
+$dropdown-item-padding-x: .625rem;
+$dropdown-item-padding-y: .375rem;
+$offcanvas-bg-color: var(--mp-ui-surface);
+$offcanvas-color: var(--mp-ui-ink);
+$offcanvas-border-color: var(--mp-ui-line);
+$offcanvas-padding-y: 0;
+$offcanvas-padding-x: 1rem;
+
+$badge-font-size: .6875rem;
+$badge-font-weight: 500;
+$badge-padding-y: 0;
+$badge-padding-x: .5rem;
+$card-bg: var(--mp-ui-card);
+$card-color: var(--mp-ui-card-ink);
+$card-border-color: var(--mp-ui-line);
+$pagination-color: var(--mp-ui-ink);
+$pagination-bg: var(--mp-ui-surface);
+$pagination-border-color: var(--mp-ui-line);
+$pagination-hover-color: var(--mp-ui-ink);
+$pagination-hover-bg: var(--mp-ui-hover);
+$pagination-hover-border-color: var(--mp-ui-line);
+$pagination-active-color: var(--mp-ui-on-action);
+$pagination-active-bg: var(--mp-ui-action);
+$pagination-active-border-color: var(--mp-ui-action);
+$pagination-disabled-color: var(--mp-ui-muted);
+$pagination-disabled-bg: var(--mp-ui-canvas);
+$pagination-disabled-border-color: var(--mp-ui-line);
+
+$modal-dialog-margin: .75rem;
+$modal-dialog-margin-y-sm-up: 10vh;
+$modal-footer-margin-between: 0;
+$modal-inner-padding: 1.25rem;
+$modal-content-bg: var(--mp-ui-surface);
+$modal-content-color: var(--mp-ui-ink);
+$modal-content-border-color: var(--mp-ui-line);
+$modal-header-border-color: var(--mp-ui-line);
+$modal-footer-border-color: var(--mp-ui-line);
+$modal-content-border-radius: 10px;
+$modal-sm: 380px;
+$modal-md: 520px;
+$modal-lg: 680px;
+$modal-xl: 860px;
+
+$table-cell-vertical-align: middle;
+$table-bg: transparent;
+$table-color: inherit;
+$table-border-color: var(--mp-ui-line);
+$table-hover-bg: var(--mp-ui-hover);
+$table-active-bg: var(--mp-ui-selection);
+$table-cell-padding-y-sm: 0;
+$table-cell-padding-x-sm: .75rem;
+
+// Exclude these palette roles from the legacy backend color utility emitter.
+$mp-bootstrap-colors: (
+    "primary": var(--mp-ui-action), "secondary": var(--mp-ui-secondary),
+    "contrast": var(--mp-ui-on-action), "popover": var(--mp-ui-surface),
+    "card": var(--mp-ui-card), "accent": var(--mp-ui-accent),
+    "muted": var(--mp-ui-muted), "ring": var(--mp-ui-focus), "line": var(--mp-ui-line),
+    "success": var(--mp-ui-success), "warning": var(--mp-ui-warning),
+    "danger": var(--mp-ui-danger), "info": var(--mp-ui-info),
+    "chat": var(--mp-ui-chat), "partners": var(--mp-ui-partners),
+    "accounting": var(--mp-ui-accounting), "tasks": var(--mp-ui-tasks),
+    "docs": var(--mp-ui-docs), "storage": var(--mp-ui-storage),
+);
+
+$mp-bootstrap-color-helpers: (
+    "primary": (var(--mp-ui-on-action), var(--mp-ui-action)),
+    "secondary": (var(--mp-ui-ink), var(--mp-ui-secondary)),
+    "success": (var(--mp-ui-on-semantic), var(--mp-ui-success)),
+    "warning": (var(--mp-ui-on-semantic), var(--mp-ui-warning)),
+    "danger": (white, var(--mp-ui-danger-solid)),
+    "info": (var(--mp-ui-on-semantic), var(--mp-ui-info)),
+);
+$mp-bootstrap-context-colors: (
+    "primary": var(--mp-ui-action), "secondary": var(--mp-ui-ink),
+    "success": var(--mp-ui-success), "warning": var(--mp-ui-warning),
+    "danger": var(--mp-ui-danger), "info": var(--mp-ui-info),
+);
+$mp-bootstrap-switch-bg: var(--mp-ui-action);
+$form-switch-checked-bg-image: var(--mp-ui-switch-image);
+
+// Bootstrap's Sass contrast and shade arithmetic cannot take a runtime CSS color.
+// Register the theme-aware states here and emit the regular Bootstrap variables.
+$mp-bootstrap-button-variants: (
+    "primary": (var(--mp-ui-on-action), var(--mp-ui-action), transparent, var(--mp-ui-on-action), var(--mp-ui-action-hover), var(--mp-ui-action-active)),
+    "secondary": (var(--mp-ui-ink), var(--mp-ui-secondary), transparent, var(--mp-ui-ink), var(--mp-ui-accent)),
+    "outline-primary": (var(--mp-ui-ink), transparent, var(--mp-ui-action), var(--mp-ui-on-action), var(--mp-ui-action)),
+    "outline-secondary": (var(--mp-ui-ink), transparent, var(--mp-ui-control-line), var(--mp-ui-ink), var(--mp-ui-accent)),
+    "danger": (white, var(--mp-ui-danger-solid), var(--mp-ui-danger-solid), white, var(--mp-ui-danger-solid-hover)),
+    "outline-danger": (var(--mp-ui-danger-ink), transparent, var(--mp-ui-danger-ink), var(--mp-ui-danger-ink), var(--mp-ui-danger-surface)),
+);
+@each $role in ("success", "warning", "info") {
+    $color: map-get($mp-bootstrap-context-colors, $role);
+    $hover: unquote("color-mix(in srgb, #{$color} 90%, var(--mp-ui-canvas))");
+    $mp-bootstrap-button-variants: map-merge($mp-bootstrap-button-variants, (
+        $role: (var(--mp-ui-on-semantic), $color, transparent, var(--mp-ui-on-semantic), $hover),
+        "outline-#{$role}": ($color, transparent, $color, $color, var(--#{$role}-bg-subtle)),
+    ));
+}

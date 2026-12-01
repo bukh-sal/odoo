@@ -1,22 +1,44 @@
 .o_tree_editor {
-    .o_tree_editor_node {
-        .o_tree_editor_node_control_panel > button {
-            opacity: .2;
-        }
-
-        &.o_hovered_button {
-            .o_tree_editor_node_control_panel > button {
-                opacity: .5;
-
-                &:hover {
-                    opacity: 1;
-                }
+    .o_tree_editor_node_control_panel { gap: 2px; margin-inline-start: 4px; }
+    .o_tree_editor_rule_button, .o_tree_editor_connector_toggle, .o_tree_editor_add_rule {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        min-height: var(--mp-ui-control, 34px);
+        padding-inline: 7px;
+        border: 0;
+        border-radius: var(--mp-ui-radius, 6px);
+        color: var(--mp-ui-muted, var(--bs-body-color));
+        &:hover { background: var(--mp-ui-hover, var(--bs-tertiary-bg)); color: var(--mp-ui-ink, var(--bs-body-color)); }
+        &:focus-visible { outline: 2px solid var(--mp-ui-focus, currentColor); outline-offset: 1px; }
+    }
+    .o_tree_editor_rule_delete:hover { color: var(--mp-ui-danger-ink, var(--bs-danger)); }
+    .o_tree_editor_connector_toggle { background: var(--mp-ui-hover, var(--bs-tertiary-bg)); color: var(--mp-ui-ink, var(--bs-body-color)); }
+    .o_tree_editor_add_rule { margin-block-start: 4px; text-decoration: none; }
+    &.o_edit_mode {
+        .o_tree_editor_editor { min-width: 0; }
+        .o_tree_editor_editor > .o_input {
+            min-height: var(--mp-ui-control, 34px);
+            padding: 4px 9px;
+            border: 1px solid var(--mp-ui-control-line, var(--bs-border-color));
+            border-radius: var(--mp-ui-field-radius, 6px);
+            background-color: var(--mp-ui-surface, var(--bs-body-bg));
+            font-size: var(--mp-ui-field-size, 13px);
+            &:focus-visible {
+                outline: 1px solid var(--mp-ui-focus, currentColor);
+                outline-offset: -1px;
+                box-shadow: 0 0 0 2px var(--mp-ui-focus-ring, transparent);
             }
         }
     }
+    .o_tree_editor_select { width: 100%; }
     .o_record_selector .o-autocomplete,
     .o_multi_record_selector .o_record_autocomplete_with_caret {
         min-width: unset;
         flex: 1 0 50px;
     }
 }
+
+.o_tree_editor_choices { min-inline-size: 10rem; }
+
+.o_domain_selector_dialog .modal-footer { justify-content: flex-end !important; }

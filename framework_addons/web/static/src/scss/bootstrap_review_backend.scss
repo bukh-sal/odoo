@@ -8,6 +8,19 @@
 // Generating bootstrap color buttons was disabled (see import_bootstrap.scss).
 // We do it ourself here generating each btn design type individually.
 
+$mp-bootstrap-button-variants: () !default;
+$mp-bootstrap-colors: () !default;
+$mp-bootstrap-context-colors: () !default;
+$mp-bootstrap-switch-bg: $o-success !default;
+
+:root {
+    @each $name, $color in $mp-bootstrap-context-colors {
+        --#{$prefix}#{$name}-text-emphasis: #{$color};
+        --#{$prefix}#{$name}-bg-subtle: color-mix(in srgb, #{$color} 10%, var(--mp-ui-canvas));
+        --#{$prefix}#{$name}-border-subtle: color-mix(in srgb, #{$color} 30%, var(--mp-ui-canvas));
+    }
+}
+
 .btn {
     --#{$variable-prefix}btn-disabled-border-color: transparent;
 }
@@ -15,65 +28,102 @@
 // 1. Render buttons defined in '$o-btns-bs-override' and '$o-btns-bs-outline-override'
 //    maps.
 @each $-name, $-value in $o-btns-bs-override {
-    .btn-#{$-name} {
-        @include button-variant(
-            o-safe-get($-value, background),
-            o-safe-get($-value, border),
-            o-safe-get($-value, color),
-            o-safe-get($-value, hover-background),
-            o-safe-get($-value, hover-border),
-            o-safe-get($-value, hover-color),
-            o-safe-get($-value, active-background),
-            o-safe-get($-value, active-border),
-            o-safe-get($-value, active-color),
-        );
+    @if not map-has-key($mp-bootstrap-button-variants, $-name) {
+        .btn-#{$-name} {
+            @include button-variant(
+                o-safe-get($-value, background),
+                o-safe-get($-value, border),
+                o-safe-get($-value, color),
+                o-safe-get($-value, hover-background),
+                o-safe-get($-value, hover-border),
+                o-safe-get($-value, hover-color),
+                o-safe-get($-value, active-background),
+                o-safe-get($-value, active-border),
+                o-safe-get($-value, active-color),
+            );
+        }
     }
 }
 
 @each $-name, $-value in $o-btns-bs-outline-override {
-    .btn-outline-#{$-name} {
-        @include button-variant(
-            o-safe-get($-value, background),
-            o-safe-get($-value, border),
-            o-safe-get($-value, color),
-            o-safe-get($-value, hover-background),
-            o-safe-get($-value, hover-border),
-            o-safe-get($-value, hover-color),
-            o-safe-get($-value, active-background),
-            o-safe-get($-value, active-border),
-            o-safe-get($-value, active-color),
-        );
+    @if not map-has-key($mp-bootstrap-button-variants, "outline-#{$-name}") {
+        .btn-outline-#{$-name} {
+            @include button-variant(
+                o-safe-get($-value, background),
+                o-safe-get($-value, border),
+                o-safe-get($-value, color),
+                o-safe-get($-value, hover-background),
+                o-safe-get($-value, hover-border),
+                o-safe-get($-value, hover-color),
+                o-safe-get($-value, active-background),
+                o-safe-get($-value, active-border),
+                o-safe-get($-value, active-color),
+            );
+        }
     }
 }
 
 @each $-name, $-value in $o-btns-bs-override {
-    .btn-fill-#{$-name} {
-        @include button-variant(
-            o-safe-get($-value, background),
-            o-safe-get($-value, border),
-            o-safe-get($-value, color),
-            o-safe-get($-value, hover-background),
-            o-safe-get($-value, hover-border),
-            o-safe-get($-value, hover-color),
-            o-safe-get($-value, active-background),
-            o-safe-get($-value, active-border),
-            o-safe-get($-value, active-color),
-        );
+    @if not map-has-key($mp-bootstrap-button-variants, $-name) {
+        .btn-fill-#{$-name} {
+            @include button-variant(
+                o-safe-get($-value, background),
+                o-safe-get($-value, border),
+                o-safe-get($-value, color),
+                o-safe-get($-value, hover-background),
+                o-safe-get($-value, hover-border),
+                o-safe-get($-value, hover-color),
+                o-safe-get($-value, active-background),
+                o-safe-get($-value, active-border),
+                o-safe-get($-value, active-color),
+            );
+        }
     }
 }
 
 // 2. Render '$theme-colors' buttons excluding the ones already generated
 //    using the custom maps.
 @each $-name, $-color in $theme-colors {
-    @if (not map-get($o-btns-bs-override, $-name)) {
+    @if not map-has-key($o-btns-bs-override, $-name) and not map-has-key($mp-bootstrap-button-variants, $-name) {
         .btn-#{$-name} {
             @include button-variant($-color, $-color);
         }
     }
-    @if (not map-get($o-btns-bs-outline-override, $-name)) {
+    @if not map-has-key($o-btns-bs-outline-override, $-name) and not map-has-key($mp-bootstrap-button-variants, "outline-#{$-name}") {
         .btn-outline-#{$-name} {
             @include button-outline-variant($-color);
         }
+    }
+}
+
+@each $name, $states in $mp-bootstrap-button-variants {
+    $color: nth($states, 1);
+    $background: nth($states, 2);
+    $border: nth($states, 3);
+    $hover-color: nth($states, 4);
+    $hover-background: nth($states, 5);
+    $hover-border: if($name == "danger", $hover-background, $border);
+    $active-background: $hover-background;
+    @if length($states) == 6 {
+        $active-background: nth($states, 6);
+    }
+    $selector: ".btn-#{$name}";
+    @if map-has-key($o-btns-bs-override, $name) {
+        $selector: "#{$selector}, .btn-fill-#{$name}";
+    }
+    #{$selector} {
+        --#{$prefix}btn-color: #{$color};
+        --#{$prefix}btn-bg: #{$background};
+        --#{$prefix}btn-border-color: #{$border};
+        --#{$prefix}btn-hover-color: #{$hover-color};
+        --#{$prefix}btn-hover-bg: #{$hover-background};
+        --#{$prefix}btn-hover-border-color: #{$hover-border};
+        --#{$prefix}btn-active-color: #{$hover-color};
+        --#{$prefix}btn-active-bg: #{$active-background};
+        --#{$prefix}btn-active-border-color: #{$hover-border};
+        --#{$prefix}btn-disabled-color: #{$color};
+        --#{$prefix}btn-disabled-bg: #{$background};
+        --#{$prefix}btn-disabled-border-color: #{$border};
     }
 }
 
@@ -111,7 +161,9 @@ $-o-theme-text-colors: map-merge($theme-colors, $o-theme-text-colors);
 //    'text-x' classes to keep consistency with previous versions of Bootstrap.
 //    To do so we pass the values through the 'text-emphasis-variant' mixin.
 @each $-name, $-value in $-o-theme-text-colors {
-    @include text-emphasis-variant(".text-#{$-name}", $-value);
+    @if not map-has-key($mp-bootstrap-colors, $-name) {
+        @include text-emphasis-variant(".text-#{$-name}", $-value);
+    }
 }
 
 // 3. Adapt the behaviour of .btn-link buttons when in conjuction with contextual
@@ -140,8 +192,10 @@ $-o-theme-text-colors: null;
 //    classes later in conjunction with legacy 'bg-white-x' and 'bg-black-x'
 //    ones.
 @each $-name, $-color in $theme-colors {
-    .bg-#{$-name} {
-        @include o-print-color($-color, background-color, bg-opacity);
+    @if not map-has-key($mp-bootstrap-colors, $-name) {
+        .bg-#{$-name} {
+            @include o-print-color($-color, background-color, bg-opacity);
+        }
     }
 }
 
@@ -281,16 +335,16 @@ $-o-bg-colors-custom: null;
 // ============================================================================
 .form-switch {
     .form-check-input:checked {
-        background-color: $o-success;
-        border-color: $o-success;
+        background-color: $mp-bootstrap-switch-bg;
+        border-color: $mp-bootstrap-switch-bg;
     }
 
     .form-check-input:focus {
-        border-color: $o-success;
+        border-color: $mp-bootstrap-switch-bg;
     }
 
     &:hover .form-check-input:not(:disabled) {
-        border-color: $o-success;
+        border-color: $mp-bootstrap-switch-bg;
     }
 
     // Creating a different styling for toggle switches with a purpose of switching

@@ -9,6 +9,7 @@ import { scrollTo } from "@web/core/utils/scrolling";
 import { fuzzyLookup } from "@web/core/utils/search";
 import { useDebounced } from "@web/core/utils/timing";
 import { hasTouch } from "@web/core/browser/feature_detection";
+import { Icon } from "@web/interface/icon";
 
 let selectMenuId = 0;
 
@@ -18,7 +19,7 @@ export class SelectMenu extends Component {
     static template = "web.SelectMenu";
     static choiceItemTemplate = "web.SelectMenu.ChoiceItem";
 
-    static components = { Dropdown, DropdownItem, TagsList };
+    static components = { Dropdown, DropdownItem, TagsList, Icon };
 
     static defaultProps = {
         value: undefined,

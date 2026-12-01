@@ -4,7 +4,7 @@
 {
     'name': 'Web',
     'category': 'Hidden',
-    'version': '19.0.2.79.0',
+    'version': '19.0.2.99.0',
     'description': """
 Odoo Web core module.
 ========================
@@ -49,11 +49,13 @@ This module provides the core of the Odoo Web Client.
         'web.assets_backend': [
             ('include', 'web._assets_helpers'),
             ('include', 'web._assets_backend_helpers'),
+            'web/static/src/scss/meridian_bootstrap_variables.scss',
             'web/static/src/scss/pre_variables.scss',
             'web/static/lib/bootstrap/scss/_variables.scss',
             'web/static/lib/bootstrap/scss/_variables-dark.scss',
             'web/static/lib/bootstrap/scss/_maps.scss',
             ('include', 'web._assets_bootstrap_backend'),
+            ('after', 'web/static/src/scss/utilities_custom_backend.scss', 'web/static/src/scss/meridian_bootstrap_utilities.scss'),
 
             ('include', 'web._assets_core'),
 
@@ -162,10 +164,12 @@ This module provides the core of the Odoo Web Client.
             'web/static/src/interface/rail_customization.xml',
             'web/static/src/interface/workspace_help.js',
             'web/static/src/interface/workspace_help.xml',
+            'web/static/src/interface/searchable_picker.js',
         ],
         'web.assets_backend_lazy': [
             ('include', 'web._assets_helpers'),
             ('include', 'web._assets_backend_helpers'),
+            'web/static/src/scss/meridian_bootstrap_variables.scss',
             'web/static/src/scss/pre_variables.scss',
             'web/static/lib/bootstrap/scss/_variables.scss',
             'web/static/lib/bootstrap/scss/_variables-dark.scss',

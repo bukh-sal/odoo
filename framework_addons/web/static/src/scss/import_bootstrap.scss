@@ -58,7 +58,18 @@ $theme-colors: $-tmp;
 @import "placeholders";
 
 // Helpers
+$mp-bootstrap-color-helpers: () !default;
+$-bootstrap-theme-colors: $theme-colors;
+$theme-colors: map-remove($theme-colors, map-keys($mp-bootstrap-color-helpers)...);
 @import "helpers";
+$theme-colors: $-bootstrap-theme-colors;
+
+@each $name, $colors in $mp-bootstrap-color-helpers {
+    .text-bg-#{$name} {
+        color: nth($colors, 1) !important;
+        background-color: unquote("color-mix(in oklab, #{nth($colors, 2)} calc(var(--#{$prefix}bg-opacity, 1) * 100%), transparent)") !important;
+    }
+}
 
 // Utilities
 // Moved into bundle after bs_utilities_custom.scss file to allow to extend

@@ -6,13 +6,41 @@
         <div class="mp-shell-workspace" role="group" aria-label="Workspace">
           <button class="mp-shell-home" t-on-click="openHome" t-att-aria-label="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
                   t-att-title="homeKey ? 'Workspace home' : 'Open workspace in a new tab'"
-                  t-att-aria-current="homeActive ? 'page' : undefined"><img src="/web/static/img/workspace-brand.webp" width="20" height="20" alt=""/></button>
+                  t-att-aria-current="homeActive ? 'page' : undefined">
+            <picture>
+              <source media="(max-width: 767px)" srcset="/web/static/img/workspace-brand.webp"/>
+              <img t-att-src="darkAppearance ? '/web/static/img/workspace-wordmark-dark.png' : '/web/static/img/workspace-wordmark-light.webp'" alt="" width="110" height="28"/>
+            </picture>
+          </button>
           <t t-foreach="workspaceUtilities" t-as="item" t-key="item.key">
             <ErrorHandler onError="error => this.handleItemError(error)"><t t-component="item.Component"/></ErrorHandler>
           </t>
+          <div class="mp-shell-context-controls">
+            <button t-if="nativeContext" type="button" class="mp-context-toggle btn btn-sm d-inline-flex align-items-center justify-content-center" t-ref="contextTrigger"
+                aria-controls="mp-native-context" t-att-aria-expanded="contextExpanded ? 'true' : 'false'"
+                t-att-aria-label="contextToggleLabel" t-att-title="contextToggleLabel" t-on-click="toggleContext">
+              <Icon name="contextExpanded ? 'panel-left-close' : 'panel-left-open'" directional="true"/>
+            </button>
+          </div>
         </div>
         <button class="mp-command-trigger" aria-label="Search apps and commands" t-on-click="openCommands"><Icon name="'search'"/> <span>Search apps and commands</span></button>
         <div class="mp-shell-utilities" role="group" aria-label="Workspace and account">
+          <Dropdown position="'bottom-end'" beforeOpen.bind="loadLanguages" menuClass="'mp-shell-language-menu'">
+            <button type="button" class="btn btn-sm mp-shell-preference" title="Language" aria-label="Language"><Icon name="'languages'" size="17"/></button>
+            <t t-set-slot="content">
+              <span t-if="language.loading" role="status" class="dropdown-item-text">Loading languages</span>
+              <DropdownItem t-if="language.failed" closingMode="'none'" onSelected.bind="loadLanguages">Retry loading languages</DropdownItem>
+              <DropdownItem t-foreach="language.options || []" t-as="option" t-key="option[0]"
+                attrs="{role: 'menuitemradio', 'aria-checked': option[0] === currentLanguage ? 'true' : 'false'}"
+                onSelected="() => this.chooseLanguage(option[0])">
+                <bdi class="flex-grow-1" t-esc="option[1]"/>
+                <Icon t-if="option[0] === currentLanguage" name="'check'" size="15"/>
+              </DropdownItem>
+            </t>
+          </Dropdown>
+          <button type="button" class="btn btn-sm mp-shell-preference" t-att-title="appearanceLabel" t-att-aria-label="appearanceLabel" t-on-click="toggleAppearance">
+            <Icon name="darkAppearance ? 'sun' : 'moon'" size="17"/>
+          </button>
           <button type="button" class="mp-shell-help" aria-label="Help and shortcuts" title="Help and shortcuts" t-on-click="openHelp"><Icon name="'circle-help'" size="18"/></button>
           <t t-foreach="trailingUtilities" t-as="item" t-key="item.key">
             <ErrorHandler onError="error => this.handleItemError(error)"><t t-component="item.Component"/></ErrorHandler>
@@ -52,22 +80,11 @@
           <div class="mp-rail-account"><UserMenu/></div>
         </div>
       </nav>
-      <div class="mp-shell-context-controls">
-          <button t-if="nativeContext and (contextCollapsed or ui.isSmall)" class="mp-context-toggle btn" t-ref="contextTrigger"
-              aria-controls="mp-native-context" t-att-aria-expanded="contextExpanded ? 'true' : 'false'"
-              t-att-aria-label="contextToggleLabel" t-att-title="contextToggleLabel"
-              t-on-click="toggleContext"><Icon name="contextExpanded ? 'panel-left-close' : 'panel-left-open'" directional="true"/><span t-esc="current.name"/></button>
-      </div>
       <div class="mp-shell-body">
         <aside t-if="nativeContext" id="mp-native-context" class="mp-native-context" t-ref="context" tabindex="-1" aria-labelledby="mp-native-context-heading" t-att-class="{'is-open': state.contextOpen, 'is-collapsed': contextCollapsed}" t-att-inert="contextCollapsed ? '' : undefined" t-att-data-tone="contextProvider.tone">
           <header class="mp-context-header">
             <Icon name="icon(current)" size="16"/>
             <h2 id="mp-native-context-heading" t-esc="current.name"/>
-            <button t-if="!ui.isSmall and !contextCollapsed" class="mp-context-toggle btn" t-ref="contextTrigger"
-                aria-controls="mp-native-context" aria-expanded="true"
-                t-att-aria-label="contextToggleLabel" t-att-title="contextToggleLabel" t-on-click="toggleContext">
-              <Icon name="'panel-left-close'" directional="true"/>
-            </button>
           </header>
           <ContextContributionBoundary t-if="contextProvider.Component" Component="contextProvider.Component" componentProps="contextProviderProps" t-key="current.pluginID || current.id"/>
           <ContextNav t-else="" groups="contextGroups" label="current.name" onNavigate.bind="selectContext" t-key="current.pluginID || current.id"/>

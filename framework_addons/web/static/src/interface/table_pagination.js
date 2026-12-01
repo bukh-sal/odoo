@@ -1,6 +1,8 @@
 import { Icon } from "@web/interface/icon";
-import { Component, useRef, useState } from "@odoo/owl";
+import { Component, onPatched, useRef, useState } from "@odoo/owl";
 import { _t } from "@web/core/l10n/translation";
+import { Dropdown } from "@web/core/dropdown/dropdown";
+import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 
 /** A bounded page window. Gaps are inert markers, never destinations. */
 export function pageWindow(current, total) {
@@ -20,7 +22,7 @@ export function pageWindow(current, total) {
 }
 
 export class TablePagination extends Component {
-    static components = { Icon };
+    static components = { Icon, Dropdown, DropdownItem };
     static template = "web.interface.TablePagination";
     static props = {
         offset: Number, limit: Number, total: Number, onUpdate: Function,
@@ -35,6 +37,16 @@ export class TablePagination extends Component {
     setup() {
         this.root = useRef("pagination");
         this.state = useState({ busy: false, error: "" });
+        onPatched(() => {
+            if (this.state.busy || !this.pendingFocus) return;
+            const { origin, selector } = this.pendingFocus;
+            this.pendingFocus = null;
+            if (document.activeElement === origin || document.activeElement === document.body) {
+                const target = this.root.el?.querySelector(selector || '[aria-current="page"]')
+                    ?? this.root.el?.querySelector('.mp-pagination-range');
+                target?.focus({ preventScroll: true });
+            }
+        });
     }
     get valid() {
         return [this.props.offset, this.props.limit, this.props.total].every(Number.isSafeInteger)
@@ -50,13 +62,9 @@ export class TablePagination extends Component {
             && this.valid && this.props.total > 0;
     }
     get pageSizes() { return [...new Set([10, 25, 50, 100, this.props.limit])].sort((a, b) => a - b); }
-    async changePageSize(event) {
-        const limit = Number(event.target.value);
-        // Keep the select controlled by the native owner, including veto/failure.
-        event.target.value = String(this.props.limit);
+    async changePageSize(limit) {
         if (!this.showPageSize || !this.pageSizes.includes(limit) || limit === this.props.limit) return;
-        await this.perform(() => this.props.onUpdate({ offset: 0, limit }, true), ".mp-pagination-size select");
-        event.target.value = String(this.props.limit);
+        await this.perform(() => this.props.onUpdate({ offset: 0, limit }, true), ".mp-pagination-size button");
     }
     get label() { return this.props.label || _t("Table pages"); }
     get canPrevious() { return this.valid && this.props.offset > 0; }
@@ -78,15 +86,14 @@ export class TablePagination extends Component {
     pageLabel(page) { return _t("Page %s", page); }
     async perform(callback, focusSelector) {
         if (this.state.busy || !this.valid) return;
-        const focused = this.root.el?.contains(document.activeElement);
+        const origin = document.activeElement;
+        const focused = this.root.el?.contains(origin);
         this.state.busy = true; this.state.error = "";
         try { await callback(); }
         catch (error) { this.state.error = error.message || _t("Could not load this page. Your current results are kept."); }
         finally {
+            if (focused) this.pendingFocus = { origin, selector: focusSelector };
             this.state.busy = false;
-            if (focused && (document.activeElement === document.body || this.root.el?.contains(document.activeElement))) {
-                this.root.el?.querySelector(focusSelector || '[aria-current="page"], .mp-pagination-range')?.focus({ preventScroll: true });
-            }
         }
     }
     async go(page) {

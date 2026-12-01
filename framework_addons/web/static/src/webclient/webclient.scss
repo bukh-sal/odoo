@@ -57,17 +57,14 @@ kbd {
   min-width: $o-badge-min-width;
   line-height: 1.1;
   border: 0;
-  font-size: 0.85em;
   user-select: none;
-  font-weight: 500;
   @include o-text-overflow;
   transition: none; // remove transition to prevent badges from flickering at reload
-  color: $o-black;
 }
 
 // == Boostrap Dropdown
 // ----------------------------------------------------------------------------
-:not(.dropstart) > .dropdown-item {
+.o-dropdown--menu:not(.dropstart) > .dropdown-item {
   &.active, &.selected {
     position: relative;
     font-weight: $font-weight-bold;

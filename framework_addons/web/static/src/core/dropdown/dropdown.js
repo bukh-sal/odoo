@@ -148,8 +148,10 @@ export class Dropdown extends Component {
 
         const getPosition = () => this.position;
         const options = {
-            animation: false,
+            animation: !this.hasParent,
             arrow: false,
+            menu: true,
+            margin: this.hasParent ? 0 : undefined,
             closeOnClickAway: (target) => this.popoverCloseOnClickAway(target),
             closeOnEscape: false, // Handled via navigation and prevents closing root of nested dropdown
             env: this.__owl__.childEnv,

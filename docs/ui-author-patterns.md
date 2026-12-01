@@ -1,5 +1,9 @@
 # Shared application interface patterns
 
+## Bootstrap theme defaults
+
+The installed web client compiles the Meridian theme into its Bootstrap styles. Ordinary Bootstrap classes inherit the platform typography, spacing, palette and control sizes across both themes. Use component classes such as `btn btn-primary`, `form-control`, `form-select`, `table table-sm`, `badge rounded-pill text-bg-primary` and standard layout utilities such as `gap-2` and `ps-3`. Keep start and end spacing logical for Arabic. Use shared menu, dialog and form components when you need their focus, keyboard, anchoring and dismissal behavior. [Theme scope and supported exceptions](meridian-bootstrap-theme.md)
+
 ## Phase2 shared surfaces (introduced47; corrected core48 installed)
 
 Import `ContextNav` from `@web/interface/context_nav`, `Badge` from
@@ -135,6 +139,12 @@ and reduced-motion evidence. That does not automatically qualify another app's
 layout, data transitions or browser combination.
 
 ## Header and actions
+
+### Record action hierarchy
+
+Use one filled `btn-primary` for the current workflow action, such as Save, Submit for review or Approve. A read-only scene can have no filled action. Keep routine Edit visible as `btn btn-outline-secondary`. The `PageHeader` actions slot gives these secondary buttons the shared quiet treatment. In custom headers and panels use `btn btn-outline-secondary mp-action-quiet` for the same appearance.
+
+Use `btn btn-secondary mp-action-overflow` for an icon-only action menu. Provide an accessible name and expose the trigger when there are actionable menu items. Native forms reuse the same quiet Edit and overflow styles while keeping their existing menu, focus and keyboard handling. Apply this hierarchy to actions at the current level of the interface. An editor toolbar can keep a descriptive label such as More tools.
 
 Keep native selection and validation in the owning list and form controllers. Keep a visible field label so the control and its notification can be understood together. Test Clear selection with a keyboard and confirm focus returns to the list while the current search stays applied. Check the save failure with a blank required field and confirm it receives focus. [Installed selection](meridian-phase4-plan.md#installed-native-selection-result) and [installed validation](meridian-phase4-plan.md#installed-field-feedback-and-preferences-result)
 
@@ -500,7 +510,7 @@ heading level, action/default slots), and controlled `RecordTabs` for section
 navigation. The owner supplies stable unique tab/panel IDs, current selection and
 an awaited selection callback. Tabs support manual keyboard activation, logical
 arrow navigation and Home/End. Keep panels mounted while hidden when their draft
-must survive selection; await the owner's existing leave veto. The components do
+must survive selection and await the owner's existing leave veto. Pages uses these tabs in its page inspector, with one stable Page info panel for details and version history. The opener names the tool and Escape restores focus to that opener. The components do
 not fetch records, infer permissions, register business contributions or persist
 application state.
 
@@ -791,6 +801,8 @@ On Escape, return focus to the opener if it still exists. For an in-editor invoc
 
 **Compose shared layout around a custom workflow.** In Workboard, `workboard.js` imports `AppLayout`, `PageHeader`, `QueryDisclosure` and `RecordSection` from `@web/interface`. Put navigation in the layout context, query controls in the appropriate disclosure and task discussion in a named record section. The board still owns its stage options, card movement, task revision and route return. Use the shared border and focus tokens across those surfaces. Verify a keyboard stage move takes effect after reload and focus remains usable when a card changes columns. [Installed Workboard example](meridian-workboard-reuse-plan.md#populated-board-and-author-example)
 
+**Declare useful grouping choices for a native list.** Partners sets the existing view descriptor flag `hideCustomGroupBy` and declares Type in the mixed directory's search view. The People and Organizations actions point to a scoped search view. The filter menu and the backend's record scope serve separate jobs. Preserve the action's domain and verify grouping, archived search and return context on the installed view. [Installed example](meridian-desktop-refinement-plan.md#installed-desktop-exit)
+
 **Keep a distinctive editor inside the same workspace.** In Pages, `pages.xml` places the library in `AppLayout` with `ContextNav`, `PageHeader`, `StatusMessage` and `TablePagination`. The open-page branch mounts its writing canvas at `t-ref="canvas"`. `pages.js` creates the editor there and retains the app’s own block commands, save states, revision recovery and sharing controls. Use shared icons, navigational focus and responsive behavior around the canvas. Check the same authorized page after reopening and verify a withdrawn share in a fresh session. [Installed Pages review](meridian-phase3-review.md) and [final recovery evidence](meridian-phase5-plan.md#installed-qualification-evidence-so-far)
 
 Check the computed font of semantic headings inside a custom surface. Stock heading styles can supply their own family even when the parent uses the shared interface font. The Pages stylesheet explicitly inherits the family for its page title, prose headings and inspector headings. The app still chooses the editorial sizes and hierarchy. [Installed comparison and correction](meridian-phase5-plan.md#generation-16-comparison-and-targeted-pages-correction)
@@ -798,3 +810,32 @@ Check the computed font of semantic headings inside a custom surface. Stock head
 **Separate a directory from the edits it helps people make.** Pages Share uses `Dialog` and `TablePagination` for a scoped member lookup. The page policy supplies the complete existing assignments and the expected revision. Keep that draft separate from the current search results, then submit only through the app's reviewed command. The installed Pages 0.1.27 example reaches the sixth page and preserves an existing assignment while the operator searches for a different person. [Installed sharing example](meridian-phase5-plan.md#searchable-pages-sharing-directory)
 
 The [qualified combinations](ui-qualified-combinations.md#meridian-desktop-qualification) identify the exact Meridian releases, the older recovery and removal scopes, and the open browser checks.
+## Form layout across pages and dialogs
+
+Put labels above controls and group related fields in the order people fill them in. Use the shared control, border, radius and focus tokens. Pair fields in columns when their relationship is clear, and keep longer text fields at the full width of their section. Use a quiet Cancel and place the filled Create action at the end of a compact dialog footer. Full-page editors can keep their primary action in the record header or at the end of the workflow.
+
+Choose the surface according to the work. A few fields can fit in a dialog, while line items, calculations and related actions benefit from a page. Native read-first edits and managed creation use the shared form styling through their existing field groups. App-owned editors can apply the same spacing and hierarchy without adopting the native renderer.
+
+Use a normal-sized field for a record's name. Give empty editable text and lookup fields a placeholder as well as a visible label. A short label is a good default when an example or lookup instruction adds little. Use a toggle for an editable on/off preference. Use a checkbox for selection or independent choices in a set. Put lifecycle changes such as Archive and Restore in record actions so users can find them without entering Edit. Display immutable classifications as record context, and let the create entry establish which entity the user is adding.
+
+**Full-page transaction example.** Standalone Quotes uses the shared control and focus tokens, its own repeatable line fields, and one Save draft action beside the total. An invalid price stays next to its input and clears on correction. Save, calculation and discard decisions are app-owned. [Installed example](private-quotes-plan.md#standalone-editor-refinement)
+
+For a short choice within a native form, set `widget="radio"`, `options="{'horizontal': True}"` and `class="mp-form-choices"` on the field. It uses a card-like treatment on the shared form surface and retains native radio selection, focus and keyboard behavior. Keep the label and options specific to the app.
+
+Managed native creation opened through `create_surface` or `openRecordCreation` uses the same guarded dismissal for backdrop clicks, Escape, the header close button and Cancel. Pristine drafts close immediately. Dirty, invalid or uncertain drafts use the existing confirmation, and a pending save prevents dismissal. App-owned overlays can use the shared `Dialog` with `closeOnBackdrop` and their own guarded dismiss behavior. Existing generic dialogs use explicit dismissal by default, so confirmations and other stacked dialogs keep their current behavior.
+
+### Regular fields and anchored menus
+
+Use labelled native fields or `form-control` and `form-select` for ordinary app inputs. They inherit the regular field height, type, radius, placeholder treatment, and focus and invalid states. Distinguish an unset option with visible text. Use a concrete placeholder where a textual value benefits from an example. Labels remain visible. Keep an appropriate row count for multiline entry and use the existing compact classes for dense toolbar or row controls.
+
+Regular fields use the `--mp-ui-field-line` boundary and one keyboard focus outline. Use `mp-choice-trigger` for a form choice, and `mp-choice-identity` for compact initials beside a person's visible name. Keep initials decorative when the full name is already announced. Use a person glyph for an unassigned choice. Provide a checked state in the accessibility tree as well as a visible check. A long list should scroll within its menu.
+
+Use Dropdown for menu choices. A searchable or custom-body picker can use `usePopover` with `menu: true`, `arrow: false` and the appropriate start or end anchor. The menu variant provides the surface, offset and reduced-motion behavior. The consumer still owns choice semantics and state. Keep the browser's native controls for conventional selects, date and file entry where their interaction fits. [Installed examples](meridian-desktop-refinement-plan.md#shared-fields-and-anchored-menus)
+
+### Worked example for dependent task choices
+
+Workboard’s task form uses `Dropdown` and `DropdownItem` inside the shared creation dialog. Each button uses `mp-choice-trigger`, a visible field label and value linked with `aria-labelledby`. The checked option uses `role="menuitemradio"`, `aria-checked`, and the shared check icon. Use `bottom-fit` to align the menu with the field and `focusToggleOnClosed` to keep the keyboard sequence anchored to the trigger. Leave overlay positioning, focus and keyboard navigation to the shared component.
+
+The task editor supplies the options from the currently available lists and stages. Choosing a different list updates the stage options and starts at that list’s first active stage. Clearing the list exposes standalone Status. Keep the existing save validation and revision handling in the app, and use the native `datetime-local` input for the due date. In your app, verify the chosen value, a dependency change, Escape, and save/reopen. Repeat the layout check in both themes, RTL and at native browser zoom. [Installed adoption](meridian-bootstrap-adoption.md)
+
+For a local single-value list, open `SearchableChoicePanel` through that Popover. Pass stable string IDs, visible labels, the current value, and a selection callback. The component keeps focus in search, distinguishes the highlighted result from the committed selection, and uses Escape to dismiss. An empty string can represent an explicit unset choice such as Unassigned. The app owns which records are available and when to save the draft. Declare core 0.2.86 or newer for this shared asset. A nested picker can reuse the key and scroll helpers while keeping dedicated actions for traversal. [Searchable picker walkthrough](meridian-field-control-audit.md#installed-searchable-pickers)

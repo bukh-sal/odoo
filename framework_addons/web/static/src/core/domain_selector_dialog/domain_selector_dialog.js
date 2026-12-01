@@ -6,6 +6,8 @@ import { DomainSelector } from "@web/core/domain_selector/domain_selector";
 import { rpc } from "@web/core/network/rpc";
 import { useService } from "@web/core/utils/hooks";
 import { user } from "@web/core/user";
+import { session } from "@web/session";
+import { router } from "@web/core/browser/router";
 
 export class DomainSelectorDialog extends Component {
     static template = "web.DomainSelectorDialog";
@@ -86,9 +88,16 @@ export class DomainSelectorDialog extends Component {
             isValid = false;
         }
         if (isValid === undefined) {
+            const workspace = router.current.workspace;
+            const token = session.mp_client_release_token;
             isValid = await rpc("/web/domain/validate", {
                 model: this.props.resModel,
                 domain,
+            }, {
+                headers: {
+                    ...(token ? { "X-MP-Client-Release": token } : {}),
+                    ...(workspace ? { "X-MP-Workspace": workspace } : {}),
+                },
             });
         }
         if (!isValid) {

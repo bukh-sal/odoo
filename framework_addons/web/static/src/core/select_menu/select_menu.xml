@@ -42,7 +42,7 @@
                         </t>
                         <div class="position-relative d-flex">
                             <t t-call="web.SelectMenu.search" />
-                            <span class="o_select_menu_caret align-self-center" />
+                            <Icon name="'chevron-down'" size="14" className="'o_select_menu_caret align-self-center'"/>
                         </div>
                     </div>
                 </t>
@@ -53,15 +53,16 @@
                             <t t-slot="default" />
                         </span>
                         <span t-if="canDeselect" t-on-click.stop="onInputClear" class="o_select_menu_toggler_clear position-absolute top-50 end-0 me-3">
-                            <i class="fa fa-times"></i>
+                            <Icon name="'x'" size="14"/>
                         </span>
-                        <span class="o_select_menu_caret align-self-center" />
+                        <Icon name="'chevron-down'" size="14" className="'o_select_menu_caret align-self-center'"/>
                     </button>
                 </t>
                 <t t-set-slot="content">
                     <button t-if="isBottomSheet and canDeselect" class="btn o_clear_button px-4 d-block ms-auto" t-on-click="onInputClear">Clear</button>
                     <div class="o_select_menu_searchbox position-sticky start-0 d-empty-none" t-att-data-id="selectMenuId">
                         <t t-if="displayInputInDropdown">
+                            <Icon name="'search'" size="14" className="'o_select_menu_search_icon'"/>
                             <t t-set="inputClass" t-value="'o_select_menu_input dropdown-item'"/>
                             <t t-call="web.SelectMenu.search" />
                         </t>
@@ -93,12 +94,13 @@
             t-if="!choice.isGroup"
             onSelected="() => this.onItemSelected(choice.value)"
             class="getItemClass(choice) + ' text-wrap'"
-            attrs="{ 'data-choice-index': choice_index }"
+            attrs="{ 'data-choice-index': choice_index, role: props.multiSelect ? 'menuitemcheckbox' : 'menuitemradio', 'aria-checked': isOptionSelected(choice) ? 'true' : 'false' }"
         >
-            <t t-if="props.slots and props.slots.choice" t-slot="choice" data="choice"/>
-            <t t-else="">
-                <div t-esc="choice.label || choice.value" />
-            </t>
+            <div class="mp-choice-row">
+                <t t-if="props.slots and props.slots.choice" t-slot="choice" data="choice"/>
+                <div t-else="" t-esc="choice.label || choice.value" />
+                <Icon t-if="isOptionSelected(choice)" name="'check'" size="14"/>
+            </div>
         </DropdownItem>
     </t>
 

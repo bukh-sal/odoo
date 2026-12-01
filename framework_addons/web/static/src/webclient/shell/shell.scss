@@ -1,5 +1,5 @@
 .mp-shell-frame {
-    --mp-shell-rail: 56px;
+    --mp-shell-rail: 48px;
     position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column;
     color: var(--mp-ui-ink); background: var(--mp-ui-canvas);
 }
@@ -42,11 +42,12 @@
 }
 .mp-shell-workspace { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .mp-shell-home {
-    display: grid; place-items: center; flex: 0 0 28px; width: 28px; height: 28px;
-    padding: 0; border: 1px solid var(--mp-ui-divider); border-radius: var(--mp-ui-radius);
-    background: #fafafa;
-    img { display: block; object-fit: contain; }
-    &:hover { border-color: var(--mp-ui-control-line); }
+    display: grid; place-items: center; flex: 0 0 110px; inline-size: 110px; block-size: 36px;
+    padding: 0; border: 0; border-radius: var(--mp-ui-radius); background: transparent;
+    // The wordmark files include transparent vertical margins.
+    picture { display: flex; align-items: center; overflow: hidden; inline-size: 100%; block-size: 28px; }
+    img { display: block; inline-size: 100%; block-size: auto; }
+    &:hover { background: var(--mp-ui-hover); }
     &:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: 2px; }
 }
 .mp-shell-workspace .mp_stock_workspace {
@@ -67,6 +68,11 @@
     margin-inline-start: auto; display: flex; align-items: center; gap: 10px; min-width: 0;
     button { color: var(--mp-ui-ink); border: 0; background: transparent; min-height: 34px; }
 }
+.mp-shell-utilities .mp-shell-preference {
+    display: inline-grid; place-items: center; inline-size: 32px; padding: 0; flex: none;
+    &:hover { background: var(--mp-ui-hover); }
+}
+.mp-shell-language-menu .dropdown-item { display: flex; gap: .5rem; align-items: center; }
 .mp-shell-body { display: flex; flex: 1; min-height: 0; margin-inline-start: var(--mp-shell-rail); }
 .mp-native-context {
     width: var(--mp-ui-sidebar); flex: 0 0 var(--mp-ui-sidebar); min-height: 0;
@@ -152,8 +158,8 @@
     .mp-icon { flex: none; color: var(--mp-context-accent, var(--mp-ui-muted)); }
     .dropdown-divider { margin: 4px 0; border-color: var(--mp-ui-divider); }
 }
-.mp-shell-context-controls { display: flex; flex: 0 0 auto; align-items: center; margin-inline-start: var(--mp-shell-rail); padding-inline: 12px; border-block-end: 1px solid var(--mp-ui-divider); }
-.mp-shell-context-controls:empty { display: none; }
+.mp-shell-context-controls { flex: 0 0 auto; }
+.mp-shell-context-controls:not(:has(> .mp-context-toggle)) { display: none; }
 .mp-context-toggle {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     min-width: 36px; min-height: 36px; padding: 6px 8px;
@@ -172,10 +178,11 @@
     .mp-rail-button { width: 32px; min-height: 36px; }
     .mp-shell-topbar { grid-template-columns: minmax(0, 1fr) 36px auto; padding-inline: 8px; gap: 8px; min-height: var(--mp-ui-bar); }
     .mp-shell-workspace { gap: 4px; }
-    .mp-shell-home { flex-basis: 28px; width: 28px; }
+    .mp-shell-home { flex-basis: 28px; inline-size: 28px; picture { inline-size: 20px; } }
     .mp-command-trigger { width: 36px; justify-content: center; padding: 0; span { display: none; } }
     .mp-shell-utilities { gap: 4px; font-size: 12px; }
     .mp-context-toggle { display: flex; gap: 8px; align-items: center; max-width: 160px; min-height: 44px; overflow-wrap: anywhere; > span { display: inline; } }
+    .mp-shell-context-controls .mp-context-toggle { min-width: 44px; > span { display: none; } }
     .mp-native-context { display: none; &.is-open { display: flex; width: 100%; flex-basis: auto; } }
     .mp-shell-body:has(.mp-native-context.is-open) .mp-shell-canvas { display: none; }
 }
@@ -183,5 +190,4 @@
     .mp-app-rail, .mp-shell-topbar, .mp-native-context { display: none; }
     .mp-shell-frame { padding: 0; }
     .mp-shell-body { margin: 0; }
-    .mp-shell-context-controls { display: none; }
 }

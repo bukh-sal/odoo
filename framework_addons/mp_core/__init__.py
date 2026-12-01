@@ -7,6 +7,7 @@ from . import event_models
 from . import controllers
 from . import workspace_landing
 from . import attachments
+from . import assets
 from . import binary
 from . import operations
 from . import events

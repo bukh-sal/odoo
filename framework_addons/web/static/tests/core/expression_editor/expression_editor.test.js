@@ -375,10 +375,10 @@ test("allow selection of boolean field", async () => {
 
 test("render false and true leaves", async () => {
     await makeExpressionEditor({ expression: `False and True` });
-    expect(getOperatorOptions()).toEqual([label("=")]);
-    expect(getValueOptions()).toEqual(["1"]);
-    expect(getOperatorOptions(-1)).toEqual([label("=")]);
-    expect(getValueOptions(-1)).toEqual(["1"]);
+    expect(await getOperatorOptions()).toEqual([label("=")]);
+    expect(await getValueOptions()).toEqual(["1"]);
+    expect(await getOperatorOptions(-1)).toEqual([label("=")]);
+    expect(await getValueOptions(-1)).toEqual(["1"]);
 });
 
 test("no field of type properties in model field selector", async () => {
@@ -433,7 +433,7 @@ test("between operator", async () => {
             expect.step(expression);
         },
     });
-    expect(getOperatorOptions()).toEqual([
+    expect(await getOperatorOptions()).toEqual([
         label("="),
         label("!="),
         label("<"),
@@ -491,7 +491,7 @@ test(`date: "in range" operator`, async () => {
         ),
     ]);
 
-    expect(getValueOptions()).toEqual([
+    expect(await getValueOptions()).toEqual([
         "Today",
         "Last 7 days",
         "Last 30 days",
@@ -594,7 +594,7 @@ test(`datetime: "in range" operator`, async () => {
         ),
     ]);
 
-    expect(getValueOptions()).toEqual([
+    expect(await getValueOptions()).toEqual([
         "Today",
         "Last 7 days",
         "Last 30 days",

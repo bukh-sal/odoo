@@ -167,9 +167,9 @@ export const SELECTORS = {
     tree: ".o_tree_editor > .o_tree_editor_node",
     connector: ".o_tree_editor_connector",
     connectorValue: ".o_tree_editor_connector .o_tree_editor_connector_value",
-    connectorToggler: ".o_tree_editor_connector .o_tree_editor_connector_value button.o-dropdown",
+    connectorToggler: ".o_tree_editor_connector .o_tree_editor_connector_value button.o_tree_editor_connector_toggle",
     condition: ".o_tree_editor_condition",
-    addNewRule: ".o_tree_editor_row > a",
+    addNewRule: ".o_tree_editor_add_rule",
     buttonAddNewRule: ".o_tree_editor_node_control_panel > button[data-tooltip='Add rule']",
     buttonAddBranch: ".o_tree_editor_node_control_panel > button[data-tooltip='Add nested rule']",
     buttonDeleteNode: ".o_tree_editor_node_control_panel > button[data-tooltip='Delete rule']",
@@ -177,7 +177,7 @@ export const SELECTORS = {
     operatorEditor: ".o_tree_editor_condition > .o_tree_editor_editor:nth-child(2)",
     valueEditor: ".o_tree_editor_condition > .o_tree_editor_editor:nth-child(3)",
     editor: ".o_tree_editor_editor",
-    clearNotSupported: ".o_input .fa-times",
+    clearNotSupported: ".o_input button[aria-label='Clear']",
     tag: ".o_input .o_tag",
     toggleArchive: ".form-switch",
     complexCondition: ".o_tree_editor_complex_condition",
@@ -257,10 +257,13 @@ export function getCurrentValue(index, target) {
  * @param {number} [index=0]
  * @param {Target} [target]
  */
-export function getOperatorOptions(index, target) {
-    const el = queryAt(SELECTORS.operatorEditor, index, target);
-    if (el) {
-        return queryAll(`select:only option`, { root: el }).map((o) => o.label);
+export async function getOperatorOptions(index, target) {
+    const trigger = queryAt(SELECTORS.operatorEditor, index, target)?.querySelector(".o_tree_editor_select");
+    if (trigger) {
+        await contains(trigger).click();
+        const options = queryAllTexts(".o_tree_editor_choices [data-choice-value]");
+        await contains(trigger).click();
+        return options;
     }
 }
 
@@ -268,10 +271,13 @@ export function getOperatorOptions(index, target) {
  * @param {number} [index=0]
  * @param {Target} [target]
  */
-export function getValueOptions(index, target) {
-    const el = queryAt(SELECTORS.valueEditor, index, target);
-    if (el) {
-        return queryAll(`select:only option`, { root: el }).map((o) => o.label);
+export async function getValueOptions(index, target) {
+    const trigger = queryAt(SELECTORS.valueEditor, index, target)?.querySelector(".o_tree_editor_select");
+    if (trigger) {
+        await contains(trigger).click();
+        const options = queryAllTexts(".o_tree_editor_choices [data-choice-value]");
+        await contains(trigger).click();
+        return options;
     }
 }
 
@@ -363,9 +369,10 @@ export async function toggleConnector(index, target) {
  * @param {Target} [target]
  */
 export async function selectOperator(operator, index, target) {
-    await contains(`${SELECTORS.operatorEditor}:eq(${index || 0}) select`, { root: target }).select(
-        JSON.stringify(operator)
-    );
+    await contains(queryAt(SELECTORS.operatorEditor, index, target).querySelector(".o_tree_editor_select")).click();
+    const choice = JSON.stringify(operator);
+    const row = queryAll(".o_tree_editor_choices [data-choice-value]").find((item) => item.dataset.choiceValue === choice);
+    await contains(row).click();
 }
 
 /**
@@ -374,9 +381,10 @@ export async function selectOperator(operator, index, target) {
  * @param {Target} [target]
  */
 export async function selectValue(value, index, target) {
-    await contains(`${SELECTORS.valueEditor}:eq(${index || 0}) select`, { root: target }).select(
-        JSON.stringify(value)
-    );
+    await contains(queryAt(SELECTORS.valueEditor, index, target).querySelector(".o_tree_editor_select")).click();
+    const choice = JSON.stringify(value);
+    const row = queryAll(".o_tree_editor_choices [data-choice-value]").find((item) => item.dataset.choiceValue === choice);
+    await contains(row).click();
 }
 
 /**

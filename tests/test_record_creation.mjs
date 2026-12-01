@@ -11,7 +11,7 @@ const helper=clean(await read('views/view_dialogs/record_creation.js'));
 const turn=()=>new Promise(resolve=>setImmediate(resolve));
 
 function fixture({dirty=false,save=async()=>true,refresh=async()=>{}}={}) {
-    const calls=[],prompts=[],listeners=[],childEnvs=[];
+    const calls=[],prompts=[],listeners=[],childEnvs=[],frames=[];
     class Component {setup() {}}
     class Dialog {static props={size:{type:String,optional:true}};get contentStyle(){return 'original';}}
     class ConnectionLostError extends Error {}
@@ -23,7 +23,8 @@ function fixture({dirty=false,save=async()=>true,refresh=async()=>{}}={}) {
     const args={Component,Dialog,View:class{},Icon:class{},ConfirmationDialog,ConnectionLostError,ConnectionAbortedError,
         useService:n=>services[n],useChildRef:()=>({el:{}}),CallbackRecorder:class{},useState:v=>v,
         useChildSubEnv:env=>childEnvs.push(env),useBus:(bus,event,fn)=>listeners.push({event,fn}),
-        useExternalListener:(target,event,fn)=>listeners.push({event,fn}),window:{},_t:s=>s};
+        useExternalListener:(target,event,fn)=>listeners.push({event,fn}),window:{},_t:s=>s,
+        requestAnimationFrame:callback=>frames.push(callback)};
     const classes=new Function(...Object.keys(args),parent+'\n'+source+'\nreturn {RecordCreateDialog,CreationSurfaceDialog};')(...Object.values(args));
     let closed=0;
     const props={...classes.RecordCreateDialog.defaultProps,close:()=>{closed++;},resModel:'owned.example',
@@ -31,7 +32,7 @@ function fixture({dirty=false,save=async()=>true,refresh=async()=>{}}={}) {
     const c=new classes.RecordCreateDialog();c.props=props;c.env={bus:{},dialogData:{}};c.setup();
     const record={dirty,resId:false,isDirty:async()=>{calls.push('flush-draft');return record.dirty;},save:async opts=>{calls.push(['save',opts]);return save();}};
     c.viewProps.onRecordReady(record);
-    return {c,calls,prompts,listeners,record,classes,childEnvs,ConnectionLostError,ConnectionAbortedError,closed:()=>closed};
+    return {c,calls,prompts,listeners,record,classes,childEnvs,frames,ConnectionLostError,ConnectionAbortedError,closed:()=>closed};
 }
 
 test('creation reuses the actual native dialog view props and selected form/model context',()=>{
@@ -74,6 +75,33 @@ test('header and Escape use the guarded dismiss owner, including a veto',async()
     dialog.props={requestClose:async()=>{asked++;return false;},sheet:true};dialog.ui={isSmall:false};
     assert.equal(await dialog.dismiss(),false);assert.equal(asked,1);assert.equal(f.closed(),0);
     assert.equal(dialog.contentStyle,'');dialog.props.sheet=false;assert.equal(dialog.contentStyle,'original');
+});
+
+test('keeping a creation draft restores its keyboard focus after the guard settles',async()=>{
+    const f=fixture({dirty:true});
+    const restores=[];
+    const field={isConnected:true,matches:()=>false,focus:options=>restores.push(options)};
+    const document={body:{},activeElement:field};
+    f.c.modalRef.el={ownerDocument:document,contains:el=>el===field};
+    const close=f.c.requestClose();
+    await turn();
+    document.activeElement=document.body;
+    f.prompts[0].props.cancel();
+    assert.equal(await close,false);
+    assert.equal(f.c.state.closing,false);
+    f.frames.shift()();
+    assert.deepEqual(restores,[]);
+    f.frames.shift()();
+    assert.deepEqual(restores,[{preventScroll:true}]);
+    document.activeElement=field;
+    const anotherClose=f.c.requestClose();
+    await turn();
+    document.activeElement={};
+    f.prompts[1].props.cancel();
+    await anotherClose;
+    f.frames.shift()();
+    f.frames.shift()();
+    assert.equal(restores.length,1);
 });
 
 test('only a complete backdrop gesture asks the active opt-in surface to dismiss', async () => {

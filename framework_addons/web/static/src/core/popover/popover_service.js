@@ -10,6 +10,8 @@ import { registry } from "@web/core/registry";
  *   closeOnEscape?: boolean;
  *   env?: object;
  *   fixedPosition?: boolean;
+ *   menu?: boolean;
+ *   margin?: number;
  *   onClose?: () => void;
  *   onPositioned?: import("@web/core/position/position_hook").UsePositionOptions["onPositioned"];
  *   popoverClass?: string;
@@ -53,6 +55,8 @@ export const popoverService = {
                     animation: options.animation,
                     arrow: options.arrow,
                     role: options.role,
+                    menu: options.menu,
+                    margin: options.margin,
                     position: options.position,
                     onPositioned: options.onPositioned,
                     fixedPosition: options.fixedPosition,

@@ -100,8 +100,18 @@ function edit(pins=null,onSave=async()=>true) {
 }
 test('editor clones pins, supports accessible ordering and reset without saving until requested',async()=>{
     const pins=['xmlid:a.root','menu:3'],saved=[],f=edit(pins,async x=>{saved.push(x);return true;}),c=f.instance;
-    c.move(apps[2],-1);assert.deepEqual(c.state.ids,['menu:3','xmlid:a.root']);assert.deepEqual(pins,['xmlid:a.root','menu:3']);
-    assert.equal(c.canMove(apps[2],-1),false);c.toggle(apps[0]);assert.deepEqual(c.state.ids,['menu:3']);
+    const transfer = { setData() {} };
+    c.startDrag({ dataTransfer: transfer, preventDefault() {} }, apps[2]);
+    c.dragOver({ dataTransfer: transfer, preventDefault() {} }, apps[0]);
+    assert.equal(c.state.drop, 'xmlid:a.root');
+    c.drop({ preventDefault() {} }, apps[0]);
+    assert.deepEqual(c.state.ids, ['menu:3','xmlid:a.root']);
+    assert.deepEqual(pins, ['xmlid:a.root','menu:3']);
+    assert.equal(c.state.dragged, null);
+    c.reorder('menu:3', -1);
+    assert.deepEqual(c.state.ids, ['menu:3','xmlid:a.root']);
+    c.toggle(apps[0]);
+    assert.deepEqual(c.state.ids, ['menu:3']);
     assert.deepEqual(saved,[]);c.reset();assert.equal(await c.save(),true);assert.deepEqual(saved,[null]);assert.equal(f.closed(),1);
     const empty=edit([]).instance;assert.deepEqual(empty.state.ids,[]);assert.equal(empty.state.defaults,false);
 });

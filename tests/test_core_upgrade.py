@@ -254,6 +254,51 @@ class CoreUpgrade(unittest.TestCase):
                 self.setUp();self.shared_web_assets('web/static/src/interface/'+name)
                 self.prepare()
 
+    def test_bootstrap_theme_only_admits_the_inventoried_backend_insertions(self):
+        self.web_transition()
+        scss = 'web/static/src/scss/'
+        variables = scss + 'meridian_bootstrap_variables.scss'
+        utilities = scss + 'meridian_bootstrap_utilities.scss'
+        pre_variables = scss + 'pre_variables.scss'
+        bootstrap = ['include', 'web._assets_bootstrap_backend']
+        directive = ['after', scss + 'utilities_custom_backend.scss', utilities]
+        self.base['native_manifests']['web']['assets'] = {
+            'web.assets_backend': [pre_variables, bootstrap],
+            'web.assets_backend_lazy': [pre_variables],
+            'web.assets_frontend': [pre_variables],
+        }
+        self.runtime['native_manifests']['web']['assets'] = {
+            'web.assets_backend': [variables, pre_variables, bootstrap, directive],
+            'web.assets_backend_lazy': [variables, pre_variables],
+            'web.assets_frontend': [pre_variables],
+        }
+        for asset in (variables, utilities):
+            self.runtime['inventory']['files']['addons/' + asset] = '9' * 64
+
+        bundle = self.prepare()
+        validator = staged.StagedPlans.validator(self)
+        validator.observer.read = lambda: {'sites': [copy.deepcopy(self.site)], 'runtime': copy.deepcopy(self.base)}
+        self.assertEqual(validator(bundle), self.document['state'])
+
+        for case in ('wrong_order', 'other_bundle', 'duplicate', 'anchor', 'missing_file', 'invalid_digest'):
+            runtime = copy.deepcopy(self.runtime)
+            assets = runtime['native_manifests']['web']['assets']
+            files = runtime['inventory']['files']
+            if case == 'wrong_order':
+                assets['web.assets_backend_lazy'].reverse()
+            elif case == 'other_bundle':
+                assets['web.assets_frontend'].insert(0, variables)
+            elif case == 'duplicate':
+                assets['web.assets_backend'].append(variables)
+            elif case == 'anchor':
+                assets['web.assets_backend'][-1][1] = pre_variables
+            elif case == 'missing_file':
+                files.pop('addons/' + variables)
+            else:
+                files['addons/' + utilities] = 'not-a-digest'
+            with self.subTest(case=case), self.assertRaises(OperatorError):
+                validate_core_upgrade(self.base, runtime, self.descriptor)
+
 
     def appearance_reader_transition(self):
         self.web_transition()
@@ -380,5 +425,26 @@ class CoreUpgrade(unittest.TestCase):
         with self.assertRaises(OperatorError):validate_plugin_core_stability(self.base,self.runtime)
         self.runtime['native_manifests']['web']['version']=self.base['native_manifests']['web']['version']
         with self.assertRaises(OperatorError):validate_core_upgrade(self.base,self.runtime,self.descriptor)
+
+    def test_domain_validator_transition_requires_exact_controller_bytes(self):
+        from modular_platform.release_staging import (
+            WEB_DOMAIN_READER_PATH, WEB_DOMAIN_READER_BEFORE, WEB_DOMAIN_READER_AFTER,
+        )
+
+        self.web_transition()
+        path = WEB_DOMAIN_READER_PATH
+        self.base['inventory']['files'][path] = WEB_DOMAIN_READER_BEFORE
+        self.runtime['inventory']['files'][path] = WEB_DOMAIN_READER_AFTER
+        bundle = self.prepare()
+        self.assertIn(dict(path=path, previous_sha256=WEB_DOMAIN_READER_BEFORE,
+                           target_sha256=WEB_DOMAIN_READER_AFTER),
+                      bundle['operation_lock']['platform_source_diff'])
+        for source in (self.base, self.runtime):
+            modified = copy.deepcopy(source)
+            modified['inventory']['files'][path] = '0' * 64
+            base = modified if source is self.base else self.base
+            runtime = modified if source is self.runtime else self.runtime
+            with self.assertRaises(OperatorError):
+                validate_core_upgrade(base, runtime, self.descriptor)
 
 if __name__=='__main__':unittest.main()

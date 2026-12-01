@@ -15,6 +15,10 @@ from uuid import UUID, uuid4
 from .contracts import ContractError
 
 
+# System entitlement queries can be slow on a busy Windows host.
+_WINDOWS_SECURITY_QUERY_TIMEOUT = 45
+
+
 class OperatorError(ContractError):
     pass
 
@@ -39,7 +43,7 @@ def current_identity():
     """Read OS-authenticated identity; USER/USERNAME/SID env values are ignored."""
     if os.name == 'nt':
         completed = subprocess.run([str(_system_directory() / 'whoami.exe'), '/user', '/fo', 'csv', '/nh'],
-                                   capture_output=True, text=True, timeout=10)
+                                   capture_output=True, text=True, timeout=_WINDOWS_SECURITY_QUERY_TIMEOUT)
         rows = list(csv.reader(io.StringIO(completed.stdout)))
         if completed.returncode or len(rows) != 1 or len(rows[0]) != 2 or not re.fullmatch('S-1-[0-9-]+', rows[0][1]):
             raise OperatorError('OS-authenticated Windows SID lookup failed')
@@ -63,7 +67,7 @@ def _windows_acl(path):
     script = "$a=Get-Acl -LiteralPath $env:MP_OPERATOR_ACL_PATH; [pscustomobject]@{owner=$a.GetOwner([System.Security.Principal.SecurityIdentifier]).Value;protected=$a.AreAccessRulesProtected;rules=@($a.Access | ForEach-Object {[pscustomobject]@{sid=$_.IdentityReference.Translate([System.Security.Principal.SecurityIdentifier]).Value;type=$_.AccessControlType.ToString();rights=[int]$_.FileSystemRights}})} | ConvertTo-Json -Depth 5 -Compress"
     powershell = _system_directory() / 'WindowsPowerShell/v1.0/powershell.exe'
     completed = subprocess.run([str(powershell), '-NoProfile', '-NonInteractive', '-Command', script],
-                               capture_output=True, text=True, env=env, timeout=15)
+                               capture_output=True, text=True, env=env, timeout=_WINDOWS_SECURITY_QUERY_TIMEOUT)
     if completed.returncode:
         raise OperatorError('Operator ACL inspection failed')
     try:

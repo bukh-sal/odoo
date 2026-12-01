@@ -13,7 +13,7 @@ export class RailCustomization extends Component {
         onWillUnmount(() => { this.destroyed = true; });
         const available = new Set(this.props.apps.map(railAppId));
         this.state = useState({ ids: (this.props.pins === null ? this.props.apps.map(railAppId) : this.props.pins)
-            .filter(id => id && available.has(id)), defaults: this.props.pins === null, error: "", busy: false });
+            .filter(id => id && available.has(id)), defaults: this.props.pins === null, error: "", busy: false, dragged: null, drop: null, announcement: "" });
     }
     get title() { return _t("Customize sidebar"); }
     get rows() {
@@ -23,22 +23,58 @@ export class RailCustomization extends Component {
     }
     id(app) { return railAppId(app); }
     selected(app) { return this.state.ids.includes(this.id(app)); }
-    moveLabel(app, up) { return up ? _t("Move %s up", app.name) : _t("Move %s down", app.name); }
+    dragLabel(app) { return _t("Reorder %s", app.name); }
+    reorder(appId, to) {
+        const ids = this.state.ids.slice();
+        const from = ids.indexOf(appId);
+        if (this.state.busy || from < 0 || from === to || to < 0 || to >= ids.length) return;
+        ids.splice(from, 1);
+        ids.splice(to, 0, appId);
+        this.state.defaults = false;
+        this.state.ids = ids;
+        const app = this.props.apps.find(item => railAppId(item) === appId);
+        this.state.announcement = _t("%s, position %s of %s.", app.name, to + 1, ids.length);
+    }
+    onReorderKey(event, app) {
+        if (!["ArrowUp", "ArrowDown", "Home", "End"].includes(event.key)) return;
+        event.preventDefault();
+        const id = this.id(app);
+        const from = this.state.ids.indexOf(id);
+        const to = event.key === "Home" ? 0 : event.key === "End" ? this.state.ids.length - 1 :
+            from + (event.key === "ArrowUp" ? -1 : 1);
+        const handle = event.currentTarget;
+        this.reorder(id, to);
+        requestAnimationFrame(() => {
+            if (handle.isConnected && document.activeElement === document.body) handle.focus();
+        });
+    }
+    startDrag(event, app) {
+        if (this.state.busy || !this.selected(app)) { event.preventDefault(); return; }
+        this.state.dragged = this.id(app);
+        event.dataTransfer.effectAllowed = "move";
+        event.dataTransfer.setData("text/plain", this.state.dragged);
+    }
+    dragOver(event, app) {
+        if (!this.state.dragged || !this.selected(app)) return;
+        event.preventDefault();
+        event.dataTransfer.dropEffect = "move";
+        this.state.drop = this.id(app);
+    }
+    drop(event, app) {
+        if (!this.state.dragged || !this.selected(app)) return;
+        event.preventDefault();
+        this.reorder(this.state.dragged, this.state.ids.indexOf(this.id(app)));
+        this.endDrag();
+    }
+    endDrag() {
+        this.state.dragged = null;
+        this.state.drop = null;
+    }
     toggle(app) {
         if (this.state.busy) return;
         const id = this.id(app); if (!id) return;
         this.state.defaults = false;
         this.state.ids = this.selected(app) ? this.state.ids.filter(item => item !== id) : [...this.state.ids, id];
-    }
-    canMove(app, direction) {
-        const index = this.state.ids.indexOf(this.id(app));
-        return index >= 0 && index + direction >= 0 && index + direction < this.state.ids.length;
-    }
-    move(app, direction) {
-        if (this.state.busy || !this.canMove(app, direction)) return;
-        const ids = this.state.ids.slice(), index = ids.indexOf(this.id(app));
-        [ids[index], ids[index + direction]] = [ids[index + direction], ids[index]];
-        this.state.defaults = false; this.state.ids = ids;
     }
     reset() {
         if (this.state.busy) return;

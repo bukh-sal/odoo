@@ -1,6 +1,9 @@
 import { Component } from "@odoo/owl";
 import { TagsList } from "@web/core/tags_list/tags_list";
 import { _t } from "@web/core/l10n/translation";
+import { Icon } from "@web/interface/icon";
+import { Dropdown } from "@web/core/dropdown/dropdown";
+import { DropdownItem } from "@web/core/dropdown/dropdown_item";
 
 export class Input extends Component {
     static props = ["value", "update", "placeholder?", "startEmpty?"];
@@ -8,19 +11,27 @@ export class Input extends Component {
 }
 
 export class Select extends Component {
+    static components = { Icon, Dropdown, DropdownItem };
     static props = ["value", "update", "options", "placeholder?", "addBlankOption?"];
     static template = "web.TreeEditor.Select";
-
-    deserialize(value) {
-        return JSON.parse(value);
-    }
 
     serialize(value) {
         return JSON.stringify(value);
     }
+
+    get selectedLabel() {
+        if (!this.props.addBlankOption) {
+            const selected = this.props.options.find(([value]) => value === this.props.value);
+            if (selected) {
+                return selected[1];
+            }
+        }
+        return this.props.placeholder || _t("Select an option");
+    }
 }
 
 export class Range extends Component {
+    static components = { Icon };
     static props = ["value", "update", "editorInfo"];
     static template = "web.TreeEditor.Range";
 

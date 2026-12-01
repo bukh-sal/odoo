@@ -221,8 +221,8 @@ export async function openAddCustomFilterDialog(el) {
 /** Group by menu */
 
 export async function selectGroup(el, fieldName) {
-    el.querySelector(".o_add_custom_group_menu").value = fieldName;
-    await triggerEvent(el, ".o_add_custom_group_menu", "change");
+    await click(el.querySelector(".o_add_custom_group_menu"));
+    await click(document.querySelector(`.o_custom_group_choices [data-group-field="${fieldName}"]`));
 }
 
 export async function groupByMenu(el, fieldName) {

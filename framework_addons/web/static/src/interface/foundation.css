@@ -5,29 +5,55 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: "MP JetBrains Mono";
+    src: url("/web/static/lib/jetbrains-mono/jetbrains-mono-latin-wght-normal.woff2") format("woff2");
+    font-weight: 100 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "MP Noto Sans Arabic";
+    src: url("/web/static/lib/noto-sans-arabic/noto-sans-arabic-arabic-wght-normal.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200F, U+FB50-FDFF, U+FE70-FEFC, U+1EE00-1EEFF;
+}
+
 :root {
-    color-scheme: light;
+    --mp-ui-color-scheme: light;
+    color-scheme: var(--mp-ui-color-scheme);
     --mp-ui-close-filter: none;
     --mp-ui-select-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%2360636c' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
     --mp-ui-check-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m4 8 3 3 5-6'/%3e%3c/svg%3e");
     --mp-ui-mixed-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M4 8h8'/%3e%3c/svg%3e");
-    --mp-ui-font: "MP Geist", "Segoe UI", system-ui, sans-serif;
+    --mp-ui-radio-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fafafa'/%3e%3c/svg%3e");
+    --mp-ui-switch-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fafafa'/%3e%3c/svg%3e");
+    --mp-ui-font: var(--font-sans-serif);
     --mp-ui-font-features: "cv11", "ss01";
     --mp-ui-canvas: #f5f5f5;
     --mp-ui-surface: #fafafa;
     --mp-ui-card: #f1f1f1;
     --mp-ui-ink: #0a0a0a;
+    --mp-ui-popover-ink: #272727;
+    --mp-ui-card-ink: var(--mp-ui-ink);
     --mp-ui-muted: #616161;
     --mp-ui-line: #cccccc80;
-    --mp-ui-hover: #ededed;
+    --mp-ui-secondary: #ededed;
+    --mp-ui-accent: #d1d1d180;
+    --mp-ui-hover: var(--mp-ui-secondary);
     --mp-ui-selection: var(--mp-ui-hover);
     --mp-ui-badge-surface: #ededed;
     --mp-ui-badge-ink: #333;
     --mp-ui-action: #171717;
+    --mp-ui-action-hover: color-mix(in srgb, var(--mp-ui-action) 90%, var(--mp-ui-canvas));
+    --mp-ui-action-active: color-mix(in srgb, var(--mp-ui-action) 80%, var(--mp-ui-canvas));
     --mp-ui-on-action: #fafafa;
+    --mp-ui-on-semantic: #fafafa;
     --mp-ui-focus: #737373;
     --mp-ui-focus-ring: #73737338;
     --mp-ui-control-line: #868686;
+    --mp-ui-field-line: #8d8d8d;
     --mp-ui-overlay: rgb(0 0 0 / 40%);
     --mp-ui-elevation: 0 8px 24px rgb(0 0 0 / 12%);
     --mp-ui-tone-amber: #946200;
@@ -37,6 +63,18 @@
     --mp-ui-tone-slate: #53616f;
     --mp-ui-link: #4453a6;
     --mp-ui-link-rgb: 68, 83, 166;
+    --mp-ui-success: #116931;
+    --mp-ui-warning: #864903;
+    --mp-ui-danger: #a71b1b;
+    --mp-ui-danger-solid: #a71b1b;
+    --mp-ui-danger-solid-hover: #8a1616;
+    --mp-ui-info: #085f87;
+    --mp-ui-chat: #086591;
+    --mp-ui-partners: #bd6705;
+    --mp-ui-accounting: #0b835b;
+    --mp-ui-tasks: #6a1fea;
+    --mp-ui-docs: #4346ef;
+    --mp-ui-storage: #5a687c;
     --mp-ui-danger-ink: #923240;
     --mp-ui-danger-surface: #fff1f3;
     --mp-ui-danger-line: #efbdc5;
@@ -49,10 +87,17 @@
     --mp-ui-sidebar: 264px;
     --mp-ui-row: 44px;
     --mp-ui-control: 34px;
+    --mp-ui-field-size: 13px;
+    --mp-ui-field-pad: 9px;
+    --mp-ui-field-radius: 6px;
+    --mp-ui-menu-radius: 8px;
+    --mp-ui-menu-row: 31px;
+    --mp-ui-menu-width: 228px;
+    --mp-ui-menu-shadow: 0 16px 24px -6px rgb(0 0 0 / 12%), 0 5px 9px -4px rgb(0 0 0 / 10%);
     --mp-ui-search: 36px;
     --mp-ui-radius: 7px;
     --mp-ui-title: 600 26px/34px var(--mp-ui-font);
-    --mp-ui-bar: 56px;
+    --mp-ui-bar: 48px;
     --mp-ui-command-width: 460px;
     --mp-ui-table-heading: 36px;
     --mp-ui-divider: #cccccc80;
@@ -63,24 +108,21 @@
 
 @media screen {
     .o_web_client code { color: var(--mp-ui-ink); }
-    /* Legacy brand utilities still appear in native facets, links and badges. */
-    .o_web_client :is(.text-primary, .text-action, .text-favourite) { color: var(--mp-ui-link) !important; }
-    .o_web_client .bg-primary { background-color: var(--mp-ui-action) !important; }
-    .o_web_client .text-bg-primary { color: var(--mp-ui-on-action) !important; background-color: var(--mp-ui-action) !important; }
+    .o_web_client a:is(.text-action, .text-favourite) { color: var(--mp-ui-link) !important; }
     .o_web_client {
         font-family: var(--mp-ui-font);
         font-feature-settings: var(--mp-ui-font-features);
         color: var(--mp-ui-ink); background-color: var(--mp-ui-canvas);
         --body-color: var(--mp-ui-ink); --body-bg: var(--mp-ui-canvas);
         --emphasis-color: var(--mp-ui-ink); --secondary-color: var(--mp-ui-muted);
-        --secondary-bg: var(--mp-ui-hover); --border-color: var(--mp-ui-line);
+        --secondary-bg: var(--mp-ui-secondary); --border-color: var(--mp-ui-line);
+        --tertiary-bg: var(--mp-ui-canvas);
         --link-color: var(--mp-ui-link);
         --link-color-rgb: var(--mp-ui-link-rgb);
         --link-hover-color: var(--mp-ui-link);
         --link-hover-color-rgb: var(--mp-ui-link-rgb);
         --focus-ring-width: 2px; --focus-ring-color: var(--mp-ui-focus);
     }
-    .o_web_client .btn { --btn-focus-box-shadow: 0 0 0 2px var(--mp-ui-focus); }
     .o_web_client :is(h1, h2, h3, h4, h5, h6) { color: inherit; }
     .o_web_client .o_form_view :is(.oe_title, .o_form_label, .o_horizontal_separator) { color: var(--mp-ui-ink); }
     /* Native relation/contact links have their own legacy Sass colours. */
@@ -105,42 +147,24 @@
     .o_web_client .o_control_panel .breadcrumb { background-color: transparent; }
     .o_web_client .btn-close { filter: var(--mp-ui-close-filter); --btn-close-opacity: .8; --btn-close-focus-shadow: 0 0 0 3px var(--mp-ui-focus-ring); }
     .o_web_client .btn-close:focus-visible { outline: 2px solid var(--mp-ui-focus); outline-offset: 2px; }
-    .o_web_client .modal {
-        --modal-bg: var(--mp-ui-surface); --modal-color: var(--mp-ui-ink);
-        --modal-border-color: var(--mp-ui-line);
-        --modal-header-border-color: var(--mp-ui-line); --modal-footer-border-color: var(--mp-ui-line);
-    }
-    .o_web_client :is(.form-control, .form-select, .o_input) {
+    .o_web_client .o_input {
         color: var(--mp-ui-ink); background-color: var(--mp-ui-surface);
     }
-    /* Keep the separate validation image and native select geometry intact. */
-    .o_web_client .form-select { --form-select-bg-img: var(--mp-ui-select-image); }
-    .o_web_client :is(.form-control, .o_input)::placeholder { color: var(--mp-ui-muted); }
-    .o_web_client :is(.form-control, .form-select, .o_input):disabled {
+    .o_web_client :is(.form-control, .form-select):not(.form-control-sm, .form-control-lg, .form-select-sm, .form-select-lg) {
+        min-block-size: var(--mp-ui-control);
+    }
+    .o_web_client :is(.form-control, .form-select):focus {
+        border-color: var(--mp-ui-field-line);
+        box-shadow: none;
+    }
+    .o_web_client :is(.form-control, .form-select, .mp-choice-trigger):focus-visible {
+        outline: 2px solid var(--mp-ui-focus);
+        outline-offset: 1px;
+    }
+    .o_web_client :is(.form-control, .form-select)[aria-invalid="true"] { border-color: var(--mp-ui-danger-ink); }
+    .o_web_client .o_input::placeholder { color: var(--mp-ui-muted); }
+    .o_web_client .o_input:disabled {
         color: var(--mp-ui-muted); background-color: var(--mp-ui-hover);
-    }
-    .o_web_client :is(.btn-secondary, .btn-outline-secondary) {
-        --btn-color: var(--mp-ui-ink); --btn-border-color: var(--mp-ui-control-line);
-        --btn-hover-bg: var(--mp-ui-hover); --btn-hover-color: var(--mp-ui-ink);
-        --btn-hover-border-color: var(--mp-ui-control-line);
-        --btn-active-bg: var(--mp-ui-hover); --btn-active-color: var(--mp-ui-ink);
-        --btn-active-border-color: var(--mp-ui-control-line);
-    }
-    .o_web_client .btn-secondary { --btn-bg: var(--mp-ui-surface); --btn-disabled-bg: var(--mp-ui-surface); --btn-disabled-color: var(--mp-ui-muted); --btn-disabled-border-color: var(--mp-ui-line); }
-    .o_web_client .btn-outline-danger {
-        --btn-color: var(--mp-ui-danger-ink); --btn-border-color: var(--mp-ui-danger-ink);
-        --btn-hover-bg: var(--mp-ui-danger-surface); --btn-hover-color: var(--mp-ui-danger-ink);
-        --btn-hover-border-color: var(--mp-ui-danger-ink);
-        --btn-active-bg: var(--mp-ui-danger-surface); --btn-active-color: var(--mp-ui-danger-ink);
-        --btn-active-border-color: var(--mp-ui-danger-ink);
-        --btn-disabled-color: var(--mp-ui-muted); --btn-disabled-border-color: var(--mp-ui-line);
-    }
-    .o_web_client .btn-link { color: var(--mp-ui-link); }
-    .o_web_client .dropdown-menu {
-        --dropdown-bg: var(--mp-ui-surface); --dropdown-color: var(--mp-ui-ink);
-        --dropdown-border-color: var(--mp-ui-line); --dropdown-link-color: var(--mp-ui-ink);
-        --dropdown-link-hover-bg: var(--mp-ui-hover); --dropdown-link-hover-color: var(--mp-ui-ink);
-        --dropdown-link-active-bg: var(--mp-ui-action); --dropdown-link-active-color: var(--mp-ui-on-action);
     }
     .o_web_client .o_main_navbar {
         --NavBar-entry-color: var(--mp-ui-ink);
@@ -156,19 +180,6 @@
     .o_web_client .o_form_view .o_form_sheet_bg { background-color: var(--mp-ui-canvas); }
     .o_web_client .o_control_panel .btn { min-height: var(--mp-ui-control); }
     .o_web_client .o_searchview { min-height: var(--mp-ui-search); }
-    .o_web_client .btn-primary,
-    .mp-page .btn-primary {
-        --btn-bg: var(--mp-ui-action);
-        --btn-border-color: var(--mp-ui-action);
-        --btn-color: var(--mp-ui-on-action);
-        --btn-hover-bg: var(--mp-ui-ink);
-        --btn-hover-color: var(--mp-ui-on-action);
-        --btn-hover-border-color: var(--mp-ui-ink);
-        --btn-active-bg: var(--mp-ui-action); --btn-active-color: var(--mp-ui-on-action);
-        --btn-active-border-color: var(--mp-ui-action);
-        --btn-disabled-bg: var(--mp-ui-action); --btn-disabled-color: var(--mp-ui-on-action);
-        --btn-disabled-border-color: var(--mp-ui-action);
-    }
     .o_web_client .o_list_view .o_list_renderer {
         --ListRenderer-thead-bg-color: var(--mp-ui-canvas);
         --ListRenderer-thead-border-end-color: transparent;

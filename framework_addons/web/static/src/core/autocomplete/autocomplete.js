@@ -6,8 +6,10 @@ import { getActiveHotkey } from "@web/core/hotkeys/hotkey_service";
 import { usePosition } from "@web/core/position/position_hook";
 import { Component, onWillUpdateProps, status, useExternalListener, useRef, useState } from "@odoo/owl";
 import { mergeClasses } from "@web/core/utils/classname";
+import { Icon } from "@web/interface/icon";
 
 export class AutoComplete extends Component {
+    static components = { Icon };
     static template = "web.AutoComplete";
     static props = {
         value: { type: String, optional: true },

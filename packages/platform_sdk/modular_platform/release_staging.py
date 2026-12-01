@@ -62,6 +62,10 @@ WEB_BOOTSTRAP_VIEW_AFTER='e60f16121067bfeb3dfbafe24d8ab54605573f5d46de240dbad5f6
 WEB_LOCALE_READER_PATH=WEB_APPEARANCE_READER_PATH
 WEB_LOCALE_READER_BEFORE=WEB_APPEARANCE_READER_AFTER
 WEB_LOCALE_READER_AFTER='eada15def5a6756eab93e0e76f67cc0a3d88ae189c54b882c4429256cdf55f63'
+# The shared filter validator keeps scoped searches at caller privilege.
+WEB_DOMAIN_READER_PATH='addons/web/controllers/domain.py'
+WEB_DOMAIN_READER_BEFORE='41d7e1368821ef8808d325553beadd507e6a3642f2ce3f9914771db79a907625'
+WEB_DOMAIN_READER_AFTER='c3a2b5790671d03bddad071d0301c452df5f68d7747b1dfb95c8388c2d662616'
 
 
 def _reviewed_icon_asset_relocation(before,after,files):
@@ -91,8 +95,37 @@ def _reviewed_icon_asset_relocation(before,after,files):
         and re.fullmatch('[0-9a-f]{64}',files['addons/'+path]) for path in primitive)
 
 
+def _reviewed_bootstrap_theme_assets(before, after, files):
+    """Permit the fixed backend-only theme insertions in compilation order."""
+    if not isinstance(before, dict) or not isinstance(after, dict):
+        return False
+    base_path = 'web/static/src/scss/'
+    variables = base_path + 'meridian_bootstrap_variables.scss'
+    utilities = base_path + 'meridian_bootstrap_utilities.scss'
+    for path in (variables, utilities):
+        digest = files.get('addons/' + path)
+        if not isinstance(digest, str) or not re.fullmatch('[0-9a-f]{64}', digest):
+            return False
+
+    expected = copy.deepcopy(before)
+    pre_variables = base_path + 'pre_variables.scss'
+    for name in ('web.assets_backend', 'web.assets_backend_lazy'):
+        bundle = expected.get(name)
+        if not isinstance(bundle, list) or bundle.count(pre_variables) != 1 or variables in bundle:
+            return False
+        bundle.insert(bundle.index(pre_variables), variables)
+
+    backend = expected['web.assets_backend']
+    bootstrap = ['include', 'web._assets_bootstrap_backend']
+    directive = ['after', base_path + 'utilities_custom_backend.scss', utilities]
+    if backend.count(bootstrap) != 1 or directive in backend or utilities in backend:
+        return False
+    backend.insert(backend.index(bootstrap) + 1, directive)
+    return expected == after
+
+
 def require_web_presentation_manifest(previous,target,files):
-    """Keep declarations; allow local appends or the exact shared Icon move.
+    """Keep declarations and allow local appends or reviewed asset ordering.
 
     The exact manifest/file hashes still enter the staged runtime and approval.
     This permits publishing new reusable components, not arbitrary asset graph
@@ -105,6 +138,7 @@ def require_web_presentation_manifest(previous,target,files):
     before,after=previous.get('assets'),target.get('assets')
     if before==after:return
     if _reviewed_icon_asset_relocation(before,after,files):return
+    if _reviewed_bootstrap_theme_assets(before,after,files):return
     message='Web maintenance permits only appended inventoried shared-interface asset references'
     if (not isinstance(before,dict) or not isinstance(after,dict) or before.keys()!=after.keys()
             or any(before[key]!=after[key] for key in before if key!='web.assets_backend')):
@@ -216,6 +250,9 @@ def validate_core_upgrade(base,runtime,descriptor):
     reviewed_locale=('web' in allowed
         and old.get(WEB_LOCALE_READER_PATH)==WEB_LOCALE_READER_BEFORE
         and new.get(WEB_LOCALE_READER_PATH)==WEB_LOCALE_READER_AFTER)
+    reviewed_domain=('web' in allowed
+        and old.get(WEB_DOMAIN_READER_PATH)==WEB_DOMAIN_READER_BEFORE
+        and new.get(WEB_DOMAIN_READER_PATH)==WEB_DOMAIN_READER_AFTER)
     parser_changed=PARSER_PATH in changed
     if parser_changed and (not reviewed_transition(before,after) or 'mp_compat' not in allowed
             or 'addons/mp_compat/__manifest__.py' not in changed):
@@ -225,6 +262,7 @@ def validate_core_upgrade(base,runtime,descriptor):
     if any(not name.startswith(prefixes) and name!=web_manifest and not (parser_changed and name==PARSER_PATH)
            and not (reviewed_appearance and name==WEB_APPEARANCE_READER_PATH)
            and not (reviewed_locale and name==WEB_LOCALE_READER_PATH)
+           and not (reviewed_domain and name==WEB_DOMAIN_READER_PATH)
            and not (reviewed_bootstrap and name==WEB_BOOTSTRAP_VIEW_PATH) for name in changed):
         raise OperatorError('Core upgrade includes packaged/upstream/unsupported native changes')
     touched={name for name in allowed if any(path.startswith(f'addons/{name}/') for path in changed)}

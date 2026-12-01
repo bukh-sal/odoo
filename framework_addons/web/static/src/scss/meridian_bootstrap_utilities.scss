@@ -1,0 +1,39 @@
+// Extend Bootstrap's existing utility generator with the Meridian scales and palette.
+@each $name, $property in ("padding-x": padding-inline, "padding-y": padding-block,
+                          "margin-x": margin-inline, "margin-y": margin-block,
+                          "text-decoration": text-decoration-line) {
+    $utilities: map-merge($utilities, ($name: map-merge(map-get($utilities, $name), (property: $property))));
+}
+
+@each $name, $steps in (
+    "border-opacity": (0: 0, 20: .2, 30: .3, 40: .4, 60: .6, 70: .7),
+    "bg-opacity": (30: .3, 55: .55, 60: .6),
+    "text-opacity": (70: .7),
+) {
+    $utility: map-get($utilities, $name);
+    $utilities: map-merge($utilities, ($name: map-merge($utility, (values: map-merge(map-get($utility, values), $steps)))));
+}
+
+@each $name, $property, $class, $opacity in (
+    ("background-color", background-color, bg, "bg-opacity"),
+    ("border-color", border-color, border, "border-opacity"),
+    ("color", color, text, "text-opacity"),
+) {
+    $utility: map-get($utilities, $name) or (property: $property, class: $class);
+    $values: map-get($utility, values) or ();
+    @each $role, $color in $mp-bootstrap-colors {
+        $values: map-merge($values, ($role: unquote("color-mix(in oklab, #{$color} calc(var(--#{$opacity}, 1) * 100%), transparent)")));
+    }
+    @if $name == "color" {
+        $values: map-merge($values, (
+            "body": var(--mp-ui-ink), "popover": var(--mp-ui-popover-ink),
+            "body-secondary": unquote("color-mix(in oklab, var(--mp-ui-muted) calc(var(--text-opacity, 1) * 100%), transparent)"),
+        ));
+    } @else {
+        $values: map-merge($values, (
+            "state": var(--mp-ui-ink),
+            "body": unquote("color-mix(in oklab, var(--mp-ui-canvas) calc(var(--#{$opacity}, 1) * 100%), transparent)"),
+        ));
+    }
+    $utilities: map-merge($utilities, ($name: map-merge($utility, (local-vars: ($opacity: 1), values: $values))));
+}

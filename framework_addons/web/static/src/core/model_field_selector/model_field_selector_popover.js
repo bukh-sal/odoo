@@ -4,7 +4,21 @@ import { sortBy } from "@web/core/utils/arrays";
 import { KeepLast } from "@web/core/utils/concurrency";
 import { useService } from "@web/core/utils/hooks";
 import { fuzzyLookup } from "@web/core/utils/search";
-import { debounce } from "@web/core/utils/timing";
+import { Icon } from "@web/interface/icon";
+import { nextPickerOption, pickerCommand, scrollPickerOption } from "@web/interface/searchable_picker";
+
+const fieldIcons = {
+    boolean: "circle-check",
+    char: "type",
+    date: "calendar",
+    datetime: "clock",
+    html: "file-text",
+    many2many: "list-tree",
+    many2one: "list-tree",
+    one2many: "list-tree",
+    selection: "list",
+    text: "file-text",
+};
 
 class Page {
     constructor(resModel, fieldDefs, options = {}) {
@@ -61,23 +75,7 @@ class Page {
     }
 
     focus(direction) {
-        if (!this.fieldNames.length) {
-            return;
-        }
-        const index = this.fieldNames.indexOf(this.focusedFieldName);
-        if (direction === "previous") {
-            if (index === 0) {
-                this.focusedFieldName = this.fieldNames[this.fieldNames.length - 1];
-            } else {
-                this.focusedFieldName = this.fieldNames[index - 1];
-            }
-        } else {
-            if (index === this.fieldNames.length - 1) {
-                this.focusedFieldName = this.fieldNames[0];
-            } else {
-                this.focusedFieldName = this.fieldNames[index + 1];
-            }
-        }
+        this.focusedFieldName = nextPickerOption(this.fieldNames, this.focusedFieldName, direction);
     }
 
     resetFocusedFieldName() {
@@ -106,6 +104,8 @@ class Page {
 
 export class ModelFieldSelectorPopover extends Component {
     static template = "web.ModelFieldSelectorPopover";
+    static components = { Icon };
+    static fieldIcons = fieldIcons;
     static props = {
         close: Function,
         filter: { type: Function, optional: true },
@@ -129,29 +129,27 @@ export class ModelFieldSelectorPopover extends Component {
         this.fieldService = useService("field");
         this.state = useState({ page: null });
         this.keepLast = new KeepLast();
-        this.debouncedSearchFields = debounce(this.searchFields.bind(this), 250);
 
         onWillStart(async () => {
             this.state.page = await this.loadPages(this.props.resModel, this.props.path);
         });
 
-        const rootRef = useRef("root");
+        this.searchRef = useRef("search");
+        const resultsRef = useRef("results");
         useEffect(() => {
-            const focusedElement = rootRef.el.querySelector(
-                ".o_model_field_selector_popover_item.active"
-            );
-            if (focusedElement) {
-                // current page can be empty (e.g. after a search)
-                focusedElement.scrollIntoView({ block: "center" });
-            }
-        });
+            const results = resultsRef.el;
+            scrollPickerOption(results, results.querySelector(".o_model_field_selector_popover_item.active"));
+        }, () => [this.state.page, this.state.page.focusedFieldName, this.state.page.query]);
         useEffect(
             () => {
                 if (this.props.showSearchInput) {
-                    const searchInput = rootRef.el.querySelector(
-                        ".o_model_field_selector_popover_search .o_input"
-                    );
-                    searchInput.focus();
+                    const searchInput = this.searchRef.el;
+                    // Let the Popover capture the trigger before focusing its content.
+                    queueMicrotask(() => {
+                        if (searchInput?.isConnected) {
+                            searchInput.focus({ preventScroll: true });
+                        }
+                    });
                 }
             },
             () => [this.state.page]
@@ -160,6 +158,11 @@ export class ModelFieldSelectorPopover extends Component {
 
     get fieldNames() {
         return this.state.page.fieldNames;
+    }
+
+    get focusedField() {
+        const page = this.state.page;
+        return page.fieldDefs[page.focusedFieldName];
     }
 
     get showDebugInput() {
@@ -283,56 +286,42 @@ export class ModelFieldSelectorPopover extends Component {
         }
     }
 
-    // @TODO should rework/improve this and maybe use hotkeys
-    async onInputKeydown(ev) {
+    onInputKeydown(ev) {
         const { page } = this.state;
-        switch (ev.key) {
-            case "ArrowUp": {
-                if (ev.target.selectionStart === 0) {
-                    page.focus("previous");
+        if (ev.isComposing) {
+            return;
+        }
+        const command = pickerCommand(ev);
+        if (command === "close") {
+            ev.preventDefault();
+            ev.stopPropagation();
+            this.props.close();
+            return;
+        }
+        if (ev.target !== this.searchRef.el && ev.target !== ev.currentTarget) {
+            return;
+        }
+        const field = this.focusedField;
+        const relationKey = !ev.ctrlKey && !ev.metaKey && !ev.shiftKey;
+        const atStart = !page.query || ev.target.selectionEnd === 0;
+        const atEnd = !page.query || ev.target.selectionStart === page.query.length;
+        if (relationKey && (ev.altKey || atStart) && ev.key === "ArrowLeft" && page.previousPage) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            this.goToPreviousPage();
+        } else if (relationKey && (ev.altKey || atEnd) && ev.key === "ArrowRight" && field && this.canFollowRelationFor(field)) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            this.followRelation(field);
+        } else if (command) {
+            ev.preventDefault();
+            ev.stopPropagation();
+            if (command === "select") {
+                if (field) {
+                    this.selectField(field);
                 }
-                break;
-            }
-            case "ArrowDown": {
-                if (ev.target.selectionStart === page.query.length) {
-                    page.focus("next");
-                }
-                break;
-            }
-            case "ArrowLeft": {
-                if (ev.target.selectionStart === 0 && page.previousPage) {
-                    this.goToPreviousPage();
-                }
-                break;
-            }
-            case "ArrowRight": {
-                if (ev.target.selectionStart === page.query.length) {
-                    const focusedFieldName = this.state.page.focusedFieldName;
-                    if (focusedFieldName) {
-                        const fieldDef = this.state.page.fieldDefs[focusedFieldName];
-                        if (this.canFollowRelationFor(fieldDef)) {
-                            this.followRelation(fieldDef);
-                        }
-                    }
-                }
-                break;
-            }
-            case "Enter": {
-                const focusedFieldName = this.state.page.focusedFieldName;
-                if (focusedFieldName) {
-                    const fieldDef = this.state.page.fieldDefs[focusedFieldName];
-                    this.selectField(fieldDef);
-                } else {
-                    ev.preventDefault();
-                    ev.stopPropagation();
-                }
-                break;
-            }
-            case "Escape": {
-                ev.preventDefault();
-                ev.stopPropagation();
-                this.props.close();
-                break;
+            } else {
+                page.focus(command);
             }
         }
     }

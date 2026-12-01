@@ -40,28 +40,32 @@
         gap: 5px;
 
         &:after {
-            content: "\f0d7";
-            font-family: FontAwesome;
+            content: "";
             display: inline-block;
+            inline-size: 7px;
+            block-size: 7px;
+            flex: none;
+            border: solid currentColor;
+            border-width: 0 1.5px 1.5px 0;
             margin-left: auto;
 
-            transform: rotate(0deg);
+            transform: translateY(-2px) rotate(45deg);
             transition: .25s ease-in-out;
         }
 
         &.show:after {
-            transform: rotate(180deg);
+            transform: translateY(2px) rotate(225deg);
         }
 
         &.o-dropdown--has-parent {
             padding-right: 8px;
 
             &:after {
-                transform: rotate(-90deg);
+                transform: rotate(-45deg);
             }
 
             &.o-dropdown--open:after {
-                transform: rotate(90deg);
+                transform: rotate(135deg);
             }
         }
     }
@@ -106,6 +110,16 @@
 
     .dropdown-item.o-dropdopwn-item-indent {
         --#{$prefix}dropdown-item-padding-x: #{$dropdown-item-padding-x * 1.5};
+    }
+}
+
+.o-dropdown--menu.mp-anchored-menu {
+    padding: 4px;
+    font-size: var(--mp-ui-field-size, 13px);
+
+    .dropdown-item {
+        min-block-size: var(--mp-ui-menu-row, 31px);
+        border-radius: 5px;
     }
 }
 

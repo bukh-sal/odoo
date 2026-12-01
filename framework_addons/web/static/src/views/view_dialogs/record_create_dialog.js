@@ -109,9 +109,24 @@ export class RecordCreateDialog extends FormViewDialog {
     async requestClose(record = this.record) {
         if (this.state.saving) return false;
         if (this.closeDecision) return this.closeDecision;
+        const modal = this.modalRef.el;
+        const document = modal?.ownerDocument;
+        const origin = document?.activeElement;
         this.state.closing = true;
         this.closeDecision = this.decideClose(record);
-        try { return await this.closeDecision; }
+        try {
+            const closed = await this.closeDecision;
+            if (closed === false && origin && modal.contains(origin)) {
+                // The confirmation can resolve before the draft controls are enabled again.
+                requestAnimationFrame(() => requestAnimationFrame(() => {
+                    if (this.modalRef.el === modal && origin.isConnected && !origin.matches(":disabled") &&
+                        [document.body, modal].includes(document.activeElement)) {
+                        origin.focus({ preventScroll: true });
+                    }
+                }));
+            }
+            return closed;
+        }
         finally { this.closeDecision = null; this.state.closing = false; }
     }
 

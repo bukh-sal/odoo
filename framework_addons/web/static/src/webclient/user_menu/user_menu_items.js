@@ -51,7 +51,7 @@ function shortCutsItem(env) {
     };
 }
 
-function appearanceItem(env) {
+export function appearanceItem(env) {
     const target = cookie.get("color_scheme") === "dark" ? "light" : "dark";
     return {
         type: "item",

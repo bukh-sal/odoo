@@ -865,8 +865,9 @@ test("pivot renders group dropdown same as search groupby dropdown if group bys 
     expect(".dropdown-menu > .dropdown-item").toHaveCount(4);
     expect(".o-dropdown--menu .o_add_custom_group_menu").toHaveCount(1);
     // check custom groupby selection has groupable fields only
-    expect(".o_add_custom_group_menu option:not([disabled])").toHaveCount(6);
-    const optionDescriptions = queryAllTexts(".o_add_custom_group_menu option:not([disabled])");
+    await contains(".o_add_custom_group_menu").click();
+    expect(".o_custom_group_choices [data-group-field]").toHaveCount(6);
+    const optionDescriptions = queryAllTexts(".o_custom_group_choices [data-group-field]");
     expect(optionDescriptions).toEqual([
         "Company type",
         "Customer",
@@ -911,7 +912,8 @@ test("headers group dropdown should close on selection", async () => {
     // open a header group dropdown
     await contains("tbody tr .o_pivot_header_cell_closed").click();
     expect(".o-dropdown--menu").toHaveCount(1);
-    await contains(`.o_add_custom_group_menu`).select("date");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="date"]`).click();
     expect(".o-dropdown--menu").toHaveCount(0);
 });
 
@@ -939,12 +941,14 @@ test("pivot group dropdown sync with search groupby dropdown", async () => {
     expect(".o-dropdown--menu .o_menu_item").toHaveCount(3);
     // add a custom group in searchview groupby
     await toggleSearchBarMenu();
-    await contains(`.o_add_custom_group_menu`).select("company_type");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="company_type"]`).click();
     expect(".o-dropdown--menu .o_menu_item").toHaveCount(6);
     await contains("tbody tr:last-child .o_pivot_header_cell_closed").click();
     expect(".o-dropdown--menu .o_menu_item").toHaveCount(3);
     // add a custom group in pivot groupby
-    await contains(`.o_add_custom_group_menu`).select("date");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="date"]`).click();
     // click on closed header to open groupby selection dropdown
     await contains("tbody tr:last-child .o_pivot_header_cell_closed").click();
     expect(".o-dropdown--menu .o_menu_item").toHaveCount(4);
@@ -981,7 +985,8 @@ test("pivot custom groupby: grouping on date field use default interval month", 
     // click on closed header to open dropdown and apply groupby on date field
     await contains("thead .o_pivot_header_cell_closed").click();
     checkReadGroup = true;
-    await contains(`.o_add_custom_group_menu`).select("date");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="date"]`).click();
 });
 
 test("pivot groupby dropdown renders custom search at the end with separator", async () => {
@@ -1003,7 +1008,8 @@ test("pivot groupby dropdown renders custom search at the end with separator", a
     // open group by dropdown
     await toggleSearchBarMenu();
     expect(".o-dropdown--menu .o_menu_item").toHaveCount(5);
-    await contains(`.o_add_custom_group_menu`).select("company_type");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="company_type"]`).click();
     expect(".o-dropdown--menu .o_menu_item").toHaveCount(6);
     // click on closed header to open dropdown
     await contains("tbody .o_pivot_header_cell_closed:eq(1)").click();
@@ -1012,7 +1018,8 @@ test("pivot groupby dropdown renders custom search at the end with separator", a
     expect(".o-dropdown--menu .dropdown-divider").toHaveCount(1);
     expect(items[items.length - 1].nextElementSibling).toHaveClass("dropdown-divider");
     // add a custom group in pivot groupby
-    await contains(`.o_add_custom_group_menu`).select("customer");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="customer"]`).click();
     await contains("tbody .o_pivot_header_cell_closed:eq(1)").click();
     items = queryAll(".o_menu_item:not(select)");
     expect(queryAllTexts(items)).toEqual(["bar", "product", "Customer"]);
@@ -2635,7 +2642,8 @@ test("group bys added via control panel and expand Header do not stack", async (
     expect(queryAllTexts("tbody th")).toEqual(["Total"]);
     // open group by menu and add new groupby
     await toggleSearchBarMenu();
-    await contains(`.o_add_custom_group_menu`).select("company_type");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="company_type"]`).click();
 
     expect(queryAllTexts("thead th")).toEqual(["", "Total", "Foo"]);
     expect(queryAllTexts("tbody th")).toEqual(["Total", "Company", "individual"]);
@@ -2649,7 +2657,8 @@ test("group bys added via control panel and expand Header do not stack", async (
 
     // open groupby menu generator and add a new groupby
     await toggleSearchBarMenu();
-    await contains(`.o_add_custom_group_menu`).select("bar");
+    await contains(".o_add_custom_group_menu").click();
+    await contains(`.o_custom_group_choices [data-group-field="bar"]`).click();
 
     expect(queryAllTexts("thead th")).toEqual(["", "Total", "Foo"]);
     expect(queryAllTexts("tbody th")).toEqual([

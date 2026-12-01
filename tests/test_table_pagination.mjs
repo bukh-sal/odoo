@@ -5,14 +5,30 @@ import test from 'node:test';
 const source=(await readFile(new URL('../framework_addons/web/static/src/interface/table_pagination.js',import.meta.url),'utf8')).replace(/^import .*;\r?\n/gm,'');
 let serial=0;
 async function fixture(props={}) {
-    const focus=[]; const body={}; const root={contains:node=>node==='button',querySelector:()=>({focus:options=>focus.push(options)})};
-    globalThis.paginationFixture={Icon:class{},Component:class{constructor(props){this.props=props;}},useRef:()=>({el:root}),useState:x=>x,
+    const focus=[]; const body={}; const root={contains:node=>node==='button',querySelector:selector=>({focus:options=>focus.push({selector,options})})};
+    let patch;
+    globalThis.paginationFixture={Icon:class{},Dropdown:class{},DropdownItem:class{},Component:class{constructor(props){this.props=props;}},useRef:()=>({el:root}),useState:x=>x,
+        onPatched: callback=>{patch=callback;},
         _t:(text,...args)=>text.replace(/%s/g,()=>args.shift()),document:{activeElement:body,body}};
-    const prefix='const {Icon,Component,useRef,useState,_t,document}=globalThis.paginationFixture;\n';
+    const prefix='const {Icon,Dropdown,DropdownItem,Component,onPatched,useRef,useState,_t,document}=globalThis.paginationFixture;\n';
     const module=await import('data:text/javascript;base64,'+Buffer.from(prefix+source).toString('base64')+'#'+serial++);
     const calls=[];const page=new module.TablePagination({offset:0,limit:25,total:251,onUpdate:async(...args)=>calls.push(args),...props});page.setup();
-    return {...module,page,calls,focus,document:globalThis.paginationFixture.document};
+    return {...module,page,calls,focus,patch,document:globalThis.paginationFixture.document};
 }
+test('page focus waits for the enabled control and respects a new focus destination', async()=>{
+    const {page,focus,patch,document}=await fixture();
+    document.activeElement='button';
+    await page.go(2);
+    assert.deepEqual(focus,[]);
+    document.activeElement=document.body;
+    patch();
+    assert.deepEqual(focus,[{selector:'[aria-current="page"]',options:{preventScroll:true}}]);
+    document.activeElement='button';
+    await page.go(3);
+    document.activeElement='search';
+    patch();
+    assert.equal(focus.length,1);
+});
 test('bounded windows keep first/current/last, do not enumerate a large collection, and gaps are unique',async()=>{
     const {pageWindow}=await fixture();
     for(const total of [1,2,7,8,131,1_000_000])for(const current of [1,2,4,total-1,total]) {
@@ -154,28 +170,28 @@ test('other native views retain their existing narrow search disclosure behavior
 test('optional native page size delegates to the real model and preserves a nonstandard current limit',async()=>{
     const {page,calls}=await fixture({offset:80,limit:80,total:151,withPageSize:true});
     assert.equal(page.showPageSize,true);assert.deepEqual(page.pageSizes,[10,25,50,80,100]);
-    const event={target:{value:'10'}};await page.changePageSize(event);
-    assert.deepEqual(calls,[[{offset:0,limit:10},true]]);assert.equal(page.props.limit,80);assert.equal(event.target.value,'80');
+    await page.changePageSize(10);
+    assert.deepEqual(calls,[[{offset:0,limit:10},true]]);assert.equal(page.props.limit,80);
     page.props.limit=10;await page.go(2);assert.deepEqual(calls.at(-1),[{offset:10,limit:10},true]);
 });
 
 test('size changes keep selection/focus and current value through save veto, error and busy state',async()=>{
     for(const outcome of [false,Error('kept current rows')]){
         const {page,calls}=await fixture({withPageSize:true,onUpdate:async()=>{if(outcome instanceof Error)throw outcome;return outcome;}});
-        const event={target:{value:'50'}};await page.changePageSize(event);
-        assert.equal(page.props.limit,25);assert.equal(event.target.value,'25');assert.equal(page.state.busy,false);
+        await page.changePageSize(50);
+        assert.equal(page.props.limit,25);assert.equal(page.state.busy,false);
         assert.equal(page.state.error,outcome instanceof Error?outcome.message:'');
     }
     const {page,calls}=await fixture({withPageSize:true});page.state.busy=true;
-    await page.changePageSize({target:{value:'50'}});assert.equal(calls.length,0);
+    await page.changePageSize(50);assert.equal(calls.length,0);
 });
 
 test('size controls are opt-in, unavailable to grouped/empty/invalid/readonly roots, and reject unreviewed values',async()=>{
     for(const props of [{},{withPageSize:true,isGrouped:true},{withPageSize:true,total:0},{withPageSize:true,isEditable:false},{withPageSize:true,limit:0}]){
-        const {page,calls}=await fixture(props);assert.ok(!page.showPageSize);await page.changePageSize({target:{value:'10'}});assert.equal(calls.length,0);
+        const {page,calls}=await fixture(props);assert.ok(!page.showPageSize);await page.changePageSize(10);assert.equal(calls.length,0);
     }
     const {page,calls}=await fixture({withPageSize:true});
-    for(const value of ['0','-5','1000000','2.5','NaN','25'])await page.changePageSize({target:{value}});
+    for(const value of [0,-5,1000000,2.5,NaN,25,'10'])await page.changePageSize(value);
     assert.equal(calls.length,0);
 });
 
@@ -184,7 +200,7 @@ test('real native size update preserves domain/order and refuses dirty-row disca
         load:async values=>{calls.push(values);Object.assign(root,values);}};
     const controller={model:{root},editedRecord:{save:async()=>false},onPageChangeScroll:()=>{}};
     const {page}=await fixture({...nativeProducer.call(controller),withPageSize:true});
-    await page.changePageSize({target:{value:'10'}});assert.equal(root.limit,80);assert.equal(calls.length,0);
-    controller.editedRecord.save=async()=>true;await page.changePageSize({target:{value:'10'}});
+    await page.changePageSize(10);assert.equal(root.limit,80);assert.equal(calls.length,0);
+    controller.editedRecord.save=async()=>true;await page.changePageSize(10);
     assert.deepEqual(calls,[{offset:0,limit:10}]);assert.deepEqual(root.domain,['scope=A']);assert.deepEqual(root.orderBy,['name','id']);
 });

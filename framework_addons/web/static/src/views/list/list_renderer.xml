@@ -217,8 +217,9 @@
                 class="o_group_name fs-6 fw-bold"
                 t-att-colspan="getGroupNameCellColSpan(group)">
                 <div class="d-flex align-items-center">
-                    <span t-attf-class="o_group_caret fa fa-fw {{group.isFolded ? 'fa-caret-right' : 'fa-caret-down' }} me-1"
-                        t-attf-style="--o-list-group-level: {{getGroupLevel(group)}}"/>
+                    <span class="o_group_caret d-inline-flex me-1" t-attf-style="--o-list-group-level: {{getGroupLevel(group)}}">
+                        <Icon name="group.isFolded ? 'chevron-right' : 'chevron-down'" size="14" directional="group.isFolded"/>
+                    </span>
                     <t t-esc="group.displayName"/> (<t t-esc="group.count"/>)
                     <div t-if="(groupByButtons[group.groupByField.name] and !group.isFolded and group.record.resId)" class="o_group_buttons">
                         <t t-foreach="groupByButtons[group.groupByField.name]" t-as="button" t-key="button.id">
@@ -353,16 +354,12 @@
                         t-on-click.stop="hasDeleteButton ? (ev) => this.onRemoveCellClicked(record, ev) : () => {}"
                         tabindex="-1"
                     >
-                        <button class="fa d-print-none"
+                        <button class="d-print-none"
                             t-if="hasDeleteButton"
-                            t-att-class="{
-                                'fa-trash-o': !useUnlink and activeActions.delete,
-                                'fa-times': useUnlink and activeActions.unlink,
-                            }"
                             name="delete"
                             aria-label="Delete row"
                             tabindex="-1"
-                        />
+                        ><Icon name="useUnlink ? 'x' : 'trash-2'" size="15"/></button>
                     </td>
                 </t>
                 <td t-else="" tabindex="-1" class="w-print-0 p-print-0"/>

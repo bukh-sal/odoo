@@ -91,7 +91,7 @@ test("creating a field chain from scratch", async () => {
     const fieldSelector = await mountWithCleanup(Parent);
 
     await openModelFieldSelectorPopover();
-    expect("input.o_input[placeholder='Search...']").toBeFocused();
+    expect("input.o_input[aria-label='Search fields']").toBeFocused();
     expect(".o_model_field_selector_popover").toHaveCount(1);
 
     // The field selector popover should contain the list of "partner"
@@ -129,7 +129,7 @@ test("creating a field chain from scratch", async () => {
     // Remove the current selection and recreate it again
     await openModelFieldSelectorPopover();
     await contains(".o_model_field_selector_popover_prev_page").click();
-    await contains(".o_model_field_selector_popover_close").click();
+    await contains(".o_model_field_selector_value").click();
     expect.verifySteps(["update: product_id"]);
 
     await openModelFieldSelectorPopover();

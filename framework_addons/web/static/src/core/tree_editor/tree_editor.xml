@@ -26,7 +26,7 @@
                 <t t-if="node.children.length" t-call="web.TreeEditor.connector.children" />
                 <t t-if="!props.readonly">
                     <div class="o_tree_editor_row d-flex align-items-center" t-att-class="{ 'ps-4': addPadding || props.isSubTree }">
-                        <a href="#" role="button" t-on-click="() => this.addNewCondition(node)">New Rule</a>
+                        <button type="button" class="btn btn-link o_tree_editor_add_rule" t-on-click="() => this.addNewCondition(node)"><Icon name="'plus'" size="15"/> New Rule</button>
                     </div>
                 </t>
             </div>
@@ -38,7 +38,7 @@
             <t t-if="node.type !== 'connector'">
                 <button
                     t-if="ancestors.length === 1"
-                    class="btn px-2 fs-4"
+                    type="button" class="btn o_tree_editor_rule_button"
                     role="button"
                     data-tooltip="Add nested rule"
                     aria-label="Add nested rule"
@@ -46,11 +46,11 @@
                     t-on-mouseenter="(ev) => this.highlightNode(ev.target, true)"
                     t-on-mouseleave="(ev) => this.highlightNode(ev.target, false)"
                 >
-                    <i class="fa fa-sitemap" />
+                    <Icon name="'list-tree'" size="16"/>
                 </button>
                 <button
                     t-else=""
-                    class="btn px-2 fs-4"
+                    type="button" class="btn o_tree_editor_rule_button"
                     role="button"
                     data-tooltip="Add rule"
                     aria-label="Add rule"
@@ -58,11 +58,11 @@
                     t-on-mouseenter="(ev) => this.highlightNode(ev.target, true)"
                     t-on-mouseleave="(ev) => this.highlightNode(ev.target, false)"
                 >
-                    <i class="fa fa-plus" />
+                    <Icon name="'plus'" size="16"/>
                 </button>
             </t>
             <button
-                class="btn btn-link px-2 text-danger fs-4"
+                type="button" class="btn o_tree_editor_rule_button o_tree_editor_rule_delete"
                 role="button"
                 data-tooltip="Delete rule"
                 aria-label="Delete rule"
@@ -70,7 +70,7 @@
                 t-on-mouseenter="(ev) => this.highlightNode(ev.target, true)"
                 t-on-mouseleave="(ev) => this.highlightNode(ev.target, false)"
             >
-                <i class="fa fa-trash" />
+                <Icon name="'trash-2'" size="16"/>
             </button>
         </div>
     </t>
@@ -93,8 +93,9 @@
         </t>
         <t t-else="">
             <div class="o_tree_editor_connector_value px-1" aria-atomic="true">
-                <button class="btn o-dropdown o-dropdown-caret p-0 opacity-75" t-on-click="() => this.updateConnector(node)">
-                    <strong class="text-primary" t-esc="title"/>
+                <button type="button" class="btn o_tree_editor_connector_toggle" t-on-click="() => this.updateConnector(node)">
+                    <span t-esc="title"/>
+                    <Icon name="'chevrons-up-down'" size="13"/>
                 </button>
             </div>
         </t>
@@ -172,8 +173,8 @@
             <div t-attf-class="o_tree_editor_editor #{_classes}">
                 <div class="o_input d-flex align-items-center">
                     <span class="flex-grow-1 text-truncate" t-esc="info.stringify(value)" />
-                    <i role="alert" class="fa fa-exclamation-triangle text-warning mx-2" t-att-data-tooltip="(typeof info.message === 'function') ? info.message(value) : info.message" />
-                    <i class="fa fa-times" data-tooltip="Clear" t-on-click="() => update(info.defaultValue())" />
+                    <span role="alert" class="text-warning mx-2" t-att-data-tooltip="(typeof info.message === 'function') ? info.message(value) : info.message"><Icon name="'circle-alert'" size="16"/></span>
+                    <button type="button" class="btn o_tree_editor_rule_button" aria-label="Clear" data-tooltip="Clear" t-on-click="() => update(info.defaultValue())"><Icon name="'x'" size="16"/></button>
                 </div>
             </div>
         </t>
@@ -187,13 +188,13 @@
     <t t-name="web.TreeEditor.condition:editable">
         <div class="o_tree_editor_condition d-flex flex-grow-1 align-items-end gap-2">
             <t t-call="web.TreeEditor.Editor">
-                <t t-set="_classes" t-value="'col col-md-4 pe-0'" />
+                <t t-set="_classes" t-value="'col col-md-4'" />
                 <t t-set="info" t-value="getPathEditorInfo()" />
                 <t t-set="value" t-value="node.path" />
                 <t t-set="update" t-value="(path) => this.updatePath(node, path)" />
             </t>
             <t t-call="web.TreeEditor.Editor">
-                <t t-set="_classes" t-value="'col col-md-2 px-3'" />
+                <t t-set="_classes" t-value="'col col-md-3'" />
                 <t t-set="info" t-value="getOperatorEditorInfo(node)" />
                 <t t-set="value" t-value="[node.operator, node.negate]" />
                 <t t-set="update" t-value="(operator, negate) => this.updateLeafOperator(node, operator, negate)" />

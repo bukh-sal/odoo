@@ -126,6 +126,8 @@ export class Popover extends Component {
         arrow: { optional: true, type: Boolean },
         class: { optional: true },
         role: { optional: true, type: String },
+        menu: { optional: true, type: Boolean },
+        margin: { optional: true, type: Number },
 
         // Positioning props
         fixedPosition: { optional: true, type: Boolean },
@@ -195,13 +197,15 @@ export class Popover extends Component {
     }
 
     get defaultClassObj() {
-        return mergeClasses("o_popover popover mw-100 bs-popover-auto", this.props.class);
+        return mergeClasses("o_popover popover mw-100 bs-popover-auto", {
+            "mp-anchored-menu": this.props.menu,
+        }, this.props.class);
     }
 
     get positioningOptions() {
         return {
             extendedFlipping: this.props.extendedFlipping,
-            margin: this.props.arrow ? 8 : 0,
+            margin: this.props.margin ?? (this.props.menu ? 6 : this.props.arrow ? 8 : 0),
             onPositioned: (el, solution) => {
                 this.onPositioned(solution);
                 this.props.onPositioned?.(el, solution);
@@ -212,6 +216,18 @@ export class Popover extends Component {
     }
 
     animate(direction) {
+        if (this.props.menu) {
+            const start = {
+                top: "translateY(4px)",
+                right: "translateX(-4px)",
+                bottom: "translateY(-4px)",
+                left: "translateX(4px)",
+            }[direction];
+            return this.popoverRef.el.animate(
+                { opacity: [0, 1], transform: [`${start} scale(.985)`, "none"] },
+                { duration: 180, easing: "cubic-bezier(.16, 1, .3, 1)" }
+            );
+        }
         const transform = {
             top: ["translateY(-5%)", "translateY(0)"],
             right: ["translateX(5%)", "translateX(0)"],
@@ -239,11 +255,17 @@ export class Popover extends Component {
     }
 
     onPositioned({ direction, variant, variantOffset }) {
+        if (this.props.menu) {
+            this.popoverRef.el.dataset.mpPlacement = direction;
+        }
         if (this.props.arrow) {
             this.updateArrow(direction, variant, variantOffset);
         }
 
         // opening animation (only once)
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            this.animationDone = true;
+        }
         if (this.props.animation && !this.animationDone) {
             this.position.lock();
             this.animate(direction).finished.then(() => {

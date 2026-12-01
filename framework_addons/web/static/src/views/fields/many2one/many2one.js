@@ -9,6 +9,7 @@ import { usePopover } from "@web/core/popover/popover_hook";
 import { evaluateBooleanExpr } from "@web/core/py_js/py";
 import { useService } from "@web/core/utils/hooks";
 import { getFieldDomain } from "@web/model/relational_model/utils";
+import { Icon } from "@web/interface/icon";
 import { Many2XAutocomplete, useOpenMany2XRecord } from "../relational_utils";
 
 ///////////////////////////////////////////////////////////////////////////////
@@ -73,7 +74,7 @@ export function computeM2OProps(fieldProps) {
 
 export class Many2One extends Component {
     static template = "web.Many2One";
-    static components = { Many2XAutocomplete };
+    static components = { Many2XAutocomplete, Icon };
     static props = {
         canCreate: { type: Boolean, optional: true },
         canCreateEdit: { type: Boolean, optional: true },
@@ -334,6 +335,7 @@ class KanbanMany2OneAssignPopover extends Many2One {
 }
 
 export class KanbanMany2One extends Component {
+    static components = { Icon };
     static template = "web.KanbanMany2One";
     static props = { ...Many2One.props };
 

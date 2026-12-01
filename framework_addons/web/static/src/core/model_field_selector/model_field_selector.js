@@ -1,13 +1,15 @@
-import { Component, onWillStart, onWillUpdateProps, useState } from "@odoo/owl";
+import { Component, onWillStart, onWillUpdateProps, useRef, useState } from "@odoo/owl";
 import { usePopover } from "@web/core/popover/popover_hook";
 import { KeepLast } from "@web/core/utils/concurrency";
 import { useService } from "@web/core/utils/hooks";
 import { ModelFieldSelectorPopover } from "./model_field_selector_popover";
+import { Icon } from "@web/interface/icon";
 
 export class ModelFieldSelector extends Component {
     static template = "web._ModelFieldSelector";
     static components = {
         Popover: ModelFieldSelectorPopover,
+        Icon,
     };
     static props = {
         resModel: String,
@@ -34,9 +36,14 @@ export class ModelFieldSelector extends Component {
 
     setup() {
         this.fieldService = useService("field");
+        this.trigger = useRef("trigger");
         this.popover = usePopover(this.constructor.components.Popover, {
             popoverClass: "o_popover_field_selector",
+            arrow: false,
+            menu: true,
+            position: "bottom-start",
             onClose: async () => {
+                this.state.open = false;
                 if (this.newPath !== null) {
                     const fieldInfo = await this.fieldService.loadFieldInfo(
                         this.props.resModel,
@@ -47,7 +54,7 @@ export class ModelFieldSelector extends Component {
             },
         });
         this.keepLast = new KeepLast();
-        this.state = useState({ isInvalid: false, displayNames: [] });
+        this.state = useState({ isInvalid: false, displayNames: [], open: false });
         onWillStart(() => this.updateState(this.props));
         onWillUpdateProps((nextProps) => {
             const modelPathKeys = ["resModel", "path", "allowEmpty"];
@@ -61,7 +68,12 @@ export class ModelFieldSelector extends Component {
         if (this.props.readonly) {
             return;
         }
+        if (this.popover.isOpen) {
+            this.popover.close();
+            return;
+        }
         this.newPath = null;
+        currentTarget.focus();
         this.popover.open(currentTarget, {
             resModel: this.props.resModel,
             path: this.props.path,
@@ -79,6 +91,7 @@ export class ModelFieldSelector extends Component {
             followRelations: this.props.followRelations,
             showDebugInput: this.props.showDebugInput,
         });
+        this.state.open = this.popover.isOpen;
     }
 
     async updateState(params, isConcurrent) {

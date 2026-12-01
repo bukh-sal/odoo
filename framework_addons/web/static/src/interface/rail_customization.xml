@@ -2,11 +2,23 @@
 <templates xml:space="preserve">
   <t t-name="web.interface.RailCustomization">
     <Dialog title="title" size="'md'">
-      <p class="mp-page-description">Choose which available apps appear in your sidebar and their order. All apps remains available even when nothing is pinned.</p>
+      <p class="mp-page-description">Pin the apps you use and drag them into order.</p>
+      <p id="mp-rail-reorder-help" class="visually-hidden">On a reorder handle, use the up or down arrow, Home or End.</p>
+      <span class="visually-hidden" role="status" t-esc="state.announcement"/>
       <ul class="mp-rail-customization" aria-label="Available apps">
-        <li t-foreach="rows" t-as="app" t-key="id(app)">
-          <label><input type="checkbox" t-att-checked="selected(app)" t-att-disabled="state.busy" t-on-change="() => this.toggle(app)"/><Icon name="app.appIcon || 'box'"/><bdi t-esc="app.name"/></label>
-          <div class="mp-rail-order"><button type="button" class="btn btn-light" t-att-disabled="state.busy or !canMove(app, -1)" t-att-aria-label="moveLabel(app, true)" t-on-click="() => this.move(app, -1)"><Icon name="'arrow-up'" size="16"/></button><button type="button" class="btn btn-light" t-att-disabled="state.busy or !canMove(app, 1)" t-att-aria-label="moveLabel(app, false)" t-on-click="() => this.move(app, 1)"><Icon name="'arrow-down'" size="16"/></button></div>
+        <li t-foreach="rows" t-as="app" t-key="id(app)" t-att-class="{'is-drop-target': state.drop === id(app) and state.dragged !== id(app)}"
+            t-on-dragover="event => this.dragOver(event, app)" t-on-drop="event => this.drop(event, app)">
+          <button type="button" class="btn btn-sm btn-link mp-rail-drag"
+                  t-att-disabled="state.busy or !selected(app)" t-att-draggable="selected(app) ? 'true' : 'false'"
+                  aria-describedby="mp-rail-reorder-help" t-att-aria-label="dragLabel(app)"
+                  t-on-dragstart="event => this.startDrag(event, app)" t-on-dragend="endDrag"
+                  t-on-keydown="event => this.onReorderKey(event, app)">
+            <Icon name="'grip-vertical'" size="16"/>
+          </button>
+          <label class="form-check form-switch d-flex align-items-center gap-2 p-0">
+            <Icon name="app.appIcon || 'box'"/><bdi class="flex-grow-1" t-esc="app.name"/>
+            <input type="checkbox" role="switch" class="form-check-input ms-auto my-0" t-att-checked="selected(app)" t-att-disabled="state.busy" t-on-change="() => this.toggle(app)"/>
+          </label>
         </li>
       </ul>
       <p t-if="!rows.length" class="mp-page-description">There are no applications available in this workspace.</p>
