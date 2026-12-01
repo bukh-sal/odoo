@@ -1,0 +1,21 @@
+{
+  "apps": {
+    "dev.local.workboard": "0.2.54"
+  },
+  "generation": 99,
+  "image_id": "sha256:6999bbf0b9910a4f766fa4cadca55e572a05f89d0698b663a85d49564dfc5356",
+  "operation": "811f0fe7-1aaf-4a17-9bd4-7c09d12f3b0f",
+  "plan_hash": "sha256:18cf693247aee940e5d157ac873d5670fd52e287d9d76a295e1fbefb04b7ac05",
+  "target_sha256": "7d954ba17359ae5d1addbe606c29ff0fdc25fcab07ea8c5ac1cdff53f57d3678",
+  "dispatch_at_rollout_exit": "ready",
+  "retention": {
+    "retained_cycles": 3,
+    "retained_projects": 4,
+    "retained_stages": 12,
+    "retained_tasks": 18,
+    "sampled_tables": 32,
+    "saved_view_count": 0
+  },
+  "saved_views_browser": "pending",
+  "phase": "paused"
+}

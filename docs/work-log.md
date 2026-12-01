@@ -1,3 +1,441 @@
+## 30 November 2026 - Workboard review requests verified
+
+## 2026-12-01 / Pause and machine handoff
+
+Generation 99 finished the saved-view rollout and preserved 32 sampled tables. The browser workflow remains unqualified. The platform source and nine independent app repositories are pinned for a local transfer. The machine handoff documents how to unpack the bundles and start a fresh authorized test preview. [Machine handoff](machine-handoff.md)
+
+## 2026-11-30 / Workboard Roadmap qualified
+
+Generation 98 kept 32 sampled tables. The browser reopened the saved Adoption Review project from its bar and returned to the timeline. The Dec 1 and Jan 15 positions, completion ratio, light and dark treatments and Arabic sticky scroll passed. The matched reference captures use the same project names and counts. The empty and multiyear layout checks used isolated read responses. Local commit `2d6ecd2`. Saved views, label filters and workflow groups are next. [Roadmap evidence](meridian-app-parity.md#roadmap)
+
+## 2026-11-30 / Workboard Cycles qualified
+
+Generation 97 preserved both cycles and 32 sampled tables. The seven matched issues reopened with 29% complete and the desktop card aligned to the reference in both color schemes. The browser verified the nested Keep editing action, close Cancel, keyboard remove and reassignment, real dates, a read-only viewer and the 390 px Arabic layout. The temporary viewer role was restored. Local commit `6d492d9`. Select Roadmap next and retain the current cycle comparison fixtures. [Cycles proof](meridian-app-parity.md#cycles)
+
+## 2026-11-30 / Workboard cycle close
+
+Installed generation 96 with all 31 sampled tables preserved. Real issue assignment, the persisted points, stale assignment and stale close checks, review, and reopened rollover passed. WB-9 stayed completed in the source cycle and WB-7 moved to the reviewed follow-up. WB-10 stayed unaffiliated. Exiting a dirty creation warning via its close icon retained the draft. The polish candidate supplies Keep editing, the close Cancel action, desktop spacing and pace context. The next checks use seven matched issues and a current read-only member. [Cycle evidence](meridian-app-parity.md#cycles)
+
+Generation 95 preserved nine tasks in the regular workflow and started with empty review history. WB-10 added through the intake form, stayed outside the project while pending, snoozed, returned, declined, returned again and entered the same project. Five attributed decisions reopened on the issue. The stale decision was rejected. WB-11 returned to Pending at its saved timestamp with one recorded decision. The test retained a custom snooze draft, used keyboard tabs in both directions, and measured 44 px touch actions at 390 px. The narrow project actions fit on one row. The local commit is `39028a2`. [Review results](meridian-app-parity.md#review-requests)
+
+## 30 November 2026 - Workboard project details verified
+
+Generation 94 preserved the sampled business and permission rows. Adoption Review saved a current workspace lead, violet color, initiative and two planned dates with its eight tasks and exact board order preserved. Foreign lead, reversed date and stale edits were refused. Filtering to one task kept the project total at eight and the reader returned to that filter. A new empty project received the real default stages and an actionable empty state. The project title is at 344 by 105 CSS px, and the 390 px dark Arabic list fits. The local Workboard commit is `9884671`. Review requests is the next installed workflow. [Project and planning evidence](meridian-app-parity.md#workboard-planning)
+
+## 30 November 2026 - Workboard issue area qualified
+
+Generation 93 preserved all nine existing tasks, two checklist rows, one label assignment and one retained relation. The author set a five-point estimate, saved a local 15:30 due time through the focused native field and reopened both. The title moved from 122 px to 111 px against Meridian's 108 px, the composer is 50 px high, and the 390 px dark Arabic title occupies two lines instead of three. Links now use the same measured dark foreground as the issue heading. The checklist action and Jump to returned focus to their destinations. The Workboard commit is `bf44cad`. Project metadata and planning are next. [Issue and planning evidence](meridian-app-parity.md#workboard-planning)
+
+## 30 November 2026 - Workboard issue links and durable direct entry
+
+Generation 92 preserved the eight tasks, two checklist rows, and one retained label link before browser tests. A direct link kept the issue on normal reload and reopened the completed checklist. The browser created a sub-issue and a reciprocal dependency, refused circular parent and dependency chains, kept or discarded a comment draft on request, and removed the dependency from both issues. The populated links fit at 390 px in dark Arabic. The next pass compares the action row, comment composer and estimate placement with the Meridian full issue. [Issue results](meridian-app-parity.md#workboard-issue-surfaces)
+
+## 30 November 2026 - Installed Workboard labels and checklist
+
+The failed release restored into a fresh database at generation 90 with 28 sampled tables preserved. Generation 91 then completed the corrected 0.2.46 upgrade. A real task accepted two labels, reopened with an edited selection, and rejected a stale proposal without adding it to the catalogue. The checklist kept its draft and accepted two additions, completion, a rename and confirmed removal. The remaining item appeared checked in dark Arabic. The browser also exposed loss of the canonical query during startup. The next candidate retains it and adds searchable issue relations with revisioned sub-issues. [Installed issue results](meridian-app-parity.md#workboard-issue-surfaces)
+
+## 30 November 2026 - Workboard checklist asset correction
+
+The reviewed 0.2.45 operation stopped during public asset generation on a mixed-unit CSS function. The progress rule now compiles with the release image's Sass runtime. Reviewed recovery is restoring the checkpoint into a fresh database while retaining the failed database. The corrected candidate will use the same scope and preserve the original label test intent. [Issue surface receipts](meridian-app-parity.md#workboard-issue-surfaces)
+
+## 30 November 2026 - Installed Workboard issue navigation and drafts
+
+Generation 87 passed clean backdrop, dirty draft retention and discard, and the original board filter, scroll and focus on return. An authorized member opened the copied full issue link and the foreign workspace refused it. The browser created WB-7, changed its priority and assignee, posted an attributed comment and reopened the saved issue after reload. Native named subtemplates survived the nested dialog repaint that failed on generation 86. The next check covers the label picker. [Issue surface receipts](meridian-app-parity.md#workboard-issue-surfaces)
+
+## 30 November 2026 - Workboard shared issue surfaces candidate
+
+The 0.2.42 reader places issue identity and navigation in the drawer header and uses the same saved task and property controls in the new full view. It scopes the copied URL, keeps existing drawer links, records the board origin and uses the existing draft decision for backdrop dismissal and transfer to the full issue. Both views rendered with the compiled Owl code. The candidate is applying for the installed route, navigation and create workflow. [Current issue surface comparison](meridian-app-parity.md#workboard-issue-surfaces)
+
+## 30 November 2026 - Workboard list and board qualified
+
+Generation 85 installed Workboard 0.2.41. Priority, assignee and stage changes persisted on both selected tasks and keyboard focus returned after save. The exact original properties and order were restored. The human viewer read the same rows, saw no selection actions and received a service denial. The original fixture role was restored. Installed light pointer and dark Arabic touch rows matched the narrow measurements at 320 and 390 px. The next selected area is the quick drawer, full issue and creation comparison. [List qualification and next area](meridian-app-parity.md#workboard-issue-surfaces)
+
+## 30 November 2026 - Workboard bulk property and narrow layout follow-up
+
+Generation 84 saved High on both selected test tasks. The focus check caught Chromium moving to the body during save. The current DB receipt preserves both original positions and pins their new revisions. The 0.2.41 correction restores focus after rendering and compacts each narrow row into two lines. A local browser probe measured 66 px for the pointer row and 98 px for the dark Arabic touch row at 390 px. The reviewed update is applying. [Bulk and narrow checks](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Installed Workboard task selection
+
+Generation 83 installed Workboard 0.2.39. Space selects a row, the selection menu can select the filtered rows and Escape returns focus. A stale revision left both selected records unchanged. Two archived records reopened after reload and restored to their original board order. The insertion line remained visible inside the lane. Desktop selection kept the rows fixed, while the matched reference added 50 px before the rows. Dark Arabic passed touch selection at 390 px. The next comparison adds bulk property changes and tightens the narrow rows. [Installed results](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Installed Workboard board placement correction
+
+Generation 82 installed Workboard 0.2.38 and preserved the sampled business rows and grants. The same three test tasks passed pointer placement with a hidden neighbor, keyboard reorder and focus return, reload, a move to Done and back into the intended position, and stale-anchor refusal. The next check uses those records for list selection and archive and restore. [Installed placement](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Workboard board placement candidate
+
+The Workboard 0.2.37 candidate resolves the actual neighboring card in the complete lane and supports pointer and keyboard placement. The focused regression preserves hidden neighbors and rejects stale anchors. The native SQL proof positioned only the intended lane in temporary copies of the preview rows. The reviewed rollout is applying. [Workboard comparison](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Installed Workboard task keys
+
+Generation 80 preserved the three retained Workboard task rows and added one workspace counter. Two simultaneous task forms returned distinct consecutive keys. The existing task showed the same key in both layouts, and the browser found and reopened a new task by key after reload. Workspace B remained unavailable. The dark Arabic board kept the Latin key readable at 390 px. The active comparison moves on to durable placement through the filtered board. [Workboard evidence](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Workboard task keys candidate
+
+The 0.2.36 source adds workspace-local task keys to the list and board. The migration rehearsal used temporary copies of the target's three existing task rows and verified the original creation order and the counter. Source tests also cover the allocation boundary and exact key search with the existing filters. The exact candidate is built. The next check verifies retained task rows and real concurrent creation in the installed preview. [Task key evidence](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Installed Workboard density and actions
+
+Generation 79 installed Workboard 0.2.35 and opened the task form prefilled with its chosen stage. List settings used the same editor and returned keyboard focus. The matched card and row dimensions passed in light and dark. The status, assignee and new lane action maintained 44 px touch targets at 390 px. A real status change survived reload and returned to its initial stage. The next selected comparison is stable task keys in the list and board. [Workboard checks](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Matched Workboard list and board baseline
+
+The installed and Meridian browsers compared the same issue title, stage, assignee, priority and absence of a deadline in light and dark. The native card was 15 px taller and status and assignee targets were 4 px larger at desktop. The 0.2.35 candidate groups list settings in the title bar and places the stage-specific task action at the lane header. The installed comparison is next. [Workboard evidence](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Documents exit and Workboard activation
+
+Generation 77 passed the reader Copy link workflow for both the current and pinned versions, including exact download bytes and the read-only clipboard fallback. Generation 78 passed the matching empty-folder structure, retained versions, uploads, sharing, Trash, Arabic RTL and native 200% keyboard checks. The reader star was private to its owner, persisted after reload and was removed to restore the fixture. The console was ready and tracked data stayed intact through the rollout. Workboard is the next active comparison. [Documents exit](meridian-app-parity.md#documents-exit) · [Workboard plan](meridian-app-parity.md#workboard-activation)
+
+## 30 November 2026 - Documents explorer comparison
+
+Generation 76 preserved retained records and passed the wider reader, six light and dark explorer states, private shortcut counts, narrow Arabic, and actual Chromium 200% zoom. The browser could reopen both retained versions and return from the reader to the selected row. The 0.1.47 candidate tightens the title, sidebar and reader heading and adds Copy link for a current or pinned file. The reference's provider-dependent file-to-task action remains an active boundary for the successor. [Comparison evidence](meridian-app-parity.md#preview-and-linked-records)
+
+## 30 November 2026 - Documents provider recovery
+
+The same saved Page kept its text after Documents was suspended and withheld the unavailable file's filename and destination. Re-enabling the provider recovered the pinned version 1 download with the original bytes. The operation preserved the retained records, and dispatch is ready. The next installed check covers reader spacing, shared icons, private shortcut counts and responsive states on Documents 0.1.46. [Results and receipts](meridian-app-parity.md#preview-and-linked-records)
+
+## 30 November 2026 - Documents viewer and Pages pin
+
+The interrupted queue upgrade recovered through the exact existing Docker containers. Generation 73 preserved the tracked records and passed pointer access, original bytes, incomplete PDF fallback and dark Arabic. Generation 74 exposed an identifier type mismatch in Details. Generation 75 corrected the owner relation and passed the installed Details and Activity comparison, all matched downloads and dark Arabic. The real Pages editor saved a pin to version 1. Uploading version 2 preserved the pin and its bytes. File restriction removed the viewer's filename and destination, and restoring workspace access recovered the original download. The browser restored the original workspace member role. The next check suspends and restores the optional Documents provider. [Reader and pin evidence](meridian-app-parity.md#preview-and-linked-records)
+
+## 30 November 2026 - Documents reader queue check
+
+Generation 72 shipped the full-height reader and rendered the matched PNG, JPEG and PDF payloads with the original downloads intact. The upload queue intercepted the footer button at 1440 and 390 px. The 0.1.42 correction passed native Sass and was admitted. Windows ownership and ACL checks timed out before staging. A direct ACL check succeeded in 26.83 seconds and two focused Windows security tests passed, including rejection of a directory with broad access. The later rollout review remained within the existing release and timed out at 45 seconds. [Reader evidence](meridian-app-parity.md#preview-and-linked-records) · [Operator friction](development-friction.md#resolved-examples-worth-remembering)
+
+## 29 November 2026 - Documents reader comparison
+
+All four matched files downloaded with exact bytes from the installed preview in light and dark. The reference reader uses the full-height rail for details and shows a placeholder for PDF and images. Installed 0.1.40 used an inset card with inline text only. The 0.1.41 reader candidate implements the full-height panel and verified image and first-page PDF rendering. Source checks and native Sass passed, and the exact candidate is built. Qualification continues through the owned preview. [Reader comparison](meridian-app-parity.md#preview-and-linked-records)
+
+## 29 November 2026 - Documents direct file sharing
+
+Generation 71 verified that a keyboard grant clears member search and returns focus after render. It reread the identical version as a viewer, revoked access, and verified the exact version and Shared with me entry disappeared. The dialog passed at 1440 px in both themes and 390 px in dark Arabic. The run restored the viewer's original membership and left the fixture restricted without direct grants. The next check compares the installed and reference file readers. [Sharing evidence](meridian-app-parity.md#installed-file-sharing) · [Reader checks](meridian-app-parity.md#preview-and-linked-records)
+
+The first sharing rollout reached Sass compilation and failed before opening traffic. Exact recovery restored the prior image at generation 67 and preserved the sampled data. Generation 68 migrated all 64 files with their original creators and workspace access. The installed native rollback checks covered exact bytes, receipt ownership and version lookup through grant and revocation. Generation 69 corrected a browser render error and passed the two-member workflow, including view and edit grants, movement, branch denial, duplicate-name redaction and revocation across links, list and exact version downloads. The preview still holds the restricted synthetic file without a direct grant and the original test membership was restored. [Sharing evidence](meridian-app-parity.md#installed-file-sharing)
+
+## 29 November 2026 - Documents personal shortcuts
+
+Documents 0.1.32 installed a workspace- and principal-scoped activity table and preserved the sampled business data. Its browser could open the matched text file, but saving a visit or star failed. The native diagnosis identified a cursor receipt replaced by a lazy record read. Generation 63 installed the 0.1.33 correction and passed two-member isolation, viewer write boundaries, exact Trash replay denial and restoration of both the saved star and original version. The test restored the temporary viewer's original role. Generation 64 verified the reference breadcrumb and responsive Location column in light, dark and 390 px dark Arabic. Generation 65 fixed a hard reload returning to All files and verified the shortcut address, sort, Back, cross-member separation and original bytes. The next selected item is file sharing and revocation. The read-only fixture inventory found an active creator for each of the 64 existing files. [Shortcut and sharing evidence](meridian-app-parity.md#documents-final-comparison-and-related-records)
+
+## 29 November 2026 - Documents branch Trash and recovery
+
+Generation 60 initialized the nine existing folder records without changing their location or visibility and preserved upload receipts and the write fence. The installed browser verified a stale mixed selection, exact replay, hidden branch denial, independent file Trash, restored version bytes, reversible cancellation of the purge dialog, explicit synthetic branch deletion and viewer denial. Generation 61 cleared stale rows after a denied folder refresh in another tab. The same URL reopened the original bytes after restoration and the 45-file selection regression passed. This completes the file operations area. Personal shortcuts are the next selected workflow. [Branch and browser evidence](meridian-app-parity.md#installed-uploads-and-file-recovery)
+
+## 29 November 2026 - Documents upload queue and exact file recovery
+
+Generation 58 installed the 0.1.28 queue. The browser verified mixed outcomes, exact receipt lookup and retry, both duplicate choices and a nested drop. A separate installed walkthrough renamed a file, kept the original download name, restored historical bytes as a new version, denied a direct download in Trash and recovered the exact link after restore. Generation 59 verified the uncertainty count, light and dark tones and a 16 px gap between the panel and the app rail in the 390 px Arabic viewport. [Upload and recovery evidence](meridian-app-parity.md#installed-uploads-and-file-recovery)
+
+## 29 November 2026 - Documents atomic moves
+
+Generation 55 installed Documents 0.1.25 and returned dispatch to ready. The installed browser moved the mixed file and folder selection, reopened the child folder and downloaded the original version through its exact link. Idempotent replay, changed input, stale revisions and access denial passed. Compared the destination pickers in light and dark. Drag-to-folder, upload conflicts and Trash recovery are still open. [Move verification](meridian-app-parity.md#installed-move-picker)
+
+Generation 56 installed Documents 0.1.26. Physical row and grid dragging and an ancestor breadcrumb drop passed. The first attempt to inject an unreadable response failed client-side at the test runner's DNS boundary. The rerun reused the seeded fixtures and sent the real request through the browser's same-origin transport. It verified exact retry after server acceptance and reopened both versions. The destination picker aligned in both themes, and the dark capture identified a white folder row. [Move verification](meridian-app-parity.md#installed-move-picker)
+
+Generation 57 installed Documents 0.1.27 and returned dispatch to ready. The folder picker used the correct light and dark surfaces and the drag target named its destination. Leaving the target caused no write. Rectangle selection and the Arabic 44 px checkbox passed again. The installed single-file upload in a nested folder reopened and downloaded exact bytes. Meridian supplied a matched light and dark comparison for the next mixed upload and collision slice. [Move and upload evidence](meridian-app-parity.md#documents-file-operations-and-recovery)
+
+## 29 November 2026 - Documents collection and asset recovery
+
+Generation 53 installed Documents 0.1.23 and repeated the complete collection walkthrough. Rectangle selection and Escape matched Meridian on the 45-file fixture. Edge scrolling worked and a tap near the corner of a 44 px checkbox selected a file in dark Arabic. The capture exposed overlap above the input despite an exact 390 px document width. Generation 54 installed the corrections in Documents 0.1.24. The rerun matched the reference table and tile bounds in light and dark and verified a 10 px gap above search in the narrow Arabic layout. [Geometry and interaction evidence](meridian-app-parity.md#documents-collection-and-selection)
+
+The first collection candidate passed 37 Python and 33 JavaScript checks. The installed asset preparation rejected a mixed-unit CSS function in native LibSass. The operation stopped with traffic held. A separately reviewed restore recovered Documents 0.1.19 to generation 51 in a fresh database and retained the failed database. Seventeen sampled tables matched apart from expected workspace policy generations. The browser reopened both folders and verified the same nested TXT bytes. The corrected 0.1.22 image passed native Sass and Owl compilation and installed at generation 52. The browser verified the 45-file workflow with 20, 20 and 5 rows and the matched nested table positions. The 14 px tile height gap, extra grid focus outline and bleed above the sticky path informed the next refinement. [Collection and recovery evidence](meridian-app-parity.md#documents-collection-and-selection)
+
+## 29 November 2026 - Documents folder hierarchy
+
+Generation 49 installed Documents 0.1.19 and preserved existing file IDs, immutable versions and payloads, and sampled business and access rows. Dispatch returned to ready. Browser verification covered creation and keyboard opening of two folder levels, a real upload and reload with exact bytes, a prior exact-version URL, breadcrumb and up navigation, folder-local search, duplicate refusal, a dirty draft confirmation and the other workspace's denial. The 390 px Arabic dark path wrapped inside the viewport. In matched desktop captures the table still starts 54 px below Meridian because the installed toolbar repeats the current folder name. Collection and selection is selected next. [Folder and collection evidence](meridian-app-parity.md#documents-folder-hierarchy-qualification)
+
+## 29 November 2026 - Partners 1:1 parity baseline
+
+Generation 48 qualified the Notes and Activity exit. A note on the aged partner advanced Last activity and removed the age-based attention entry without updating the profile revision or write date. The installed author, administrator, unrelated editor, viewer and foreign-workspace checks passed. Keyboard navigation reached both new tabs at native 200%. The Partners matrix closes within the installed scope. Documents begins with the matched title, file list and byte preview in both themes. The first selected change adds folder hierarchy and a compact parent path. [Partners exit](meridian-app-parity.md#partners-exit) · [Documents baseline](meridian-app-parity.md#documents-activation)
+
+Generation 47 verified attributed Notes and Activity in Partners. The complete Notes walkthrough included exact replay, author editing, viewer read access, pinning after reload and confirmed deletion. The live two-tab conflict showed both drafts and let the author explicitly apply their draft to the newer revision. The timeline filtered and paged its 29 recorded events without exposing the notes' bodies. Dark desktop and 390 px dark Arabic fit both tabs. The final 0.1.60 candidate brings these same facts into the header and directory recency. [Notes and Activity qualification](meridian-app-parity.md#attributed-notes-and-activity)
+
+The generation 45 feature check confirmed that Adoption Harbor Studio remains usable when Customer work is suspended. Its Work tab and related controls disappeared. Re-enable restored the same linked task and the job fleet returned to ready. The ten sampled business and access tables stayed exact through both operations. The next selected Partners slice is attributed Notes and Activity, with matched reference captures in both themes and the real reader baseline. [Provider check](meridian-app-parity.md#related-records-and-final-partners-comparison) · [Notes plan](meridian-app-parity.md#attributed-notes-and-activity)
+
+Generation 45 passed the 228 px row menu, 32 px single-facet desktop search, first-item focus and the persisted star in the filtered row. The dark comparison passed in an isolated browser after a parallel run missed Escape. The 390 px dark Arabic comparison passed. The reader inventory found that the existing profile notes and timestamps leave attributed Notes and the Activity timeline open. Verify the Customer work boundary before starting that slice. [Row presentation and reader inventory](meridian-app-parity.md#related-records-and-final-partners-comparison)
+
+Generation 44 qualified the installed Partners row commands. A copied link reopened the same record with its workspace. The editor kept an unsaved name through the discard prompt and exited without saving it. Two members each pinned and unpinned the same record, with reload persistence and private visibility. Archive confirmation, cancel and restore passed with sequential revisions. The viewer role and synthetic record's active state were restored. The exact matched comparison exposed a narrower menu, trigger focus and a multiline search facet. Candidate 0.1.56 addresses those details and adds the row star. [Row workflow and comparison](meridian-app-parity.md#related-records-and-final-partners-comparison)
+
+Generation 43 preserved personal visit history through the layout upgrade. The native child directory gained the reference 29 px breadcrumb row, and the saved billing address and header activity survived reload. Both desktop themes and locales and narrow dark Arabic passed. The installed customer reopened the Workboard task, returned focus and came back from customer work, with the other workspace denied both records. Native browser 200% passed paging, modal dismissal, the breadcrumb and the Workboard menu. The remaining comparison is the directory row menu and personal pinning, plus optional provider coverage. [Final Partners comparison](meridian-app-parity.md#related-records-and-final-partners-comparison)
+
+Generation 42 qualified Partners personal history and attention. Recent ordering and reload passed for a writer and a viewer, with one row per record and an unchanged business revision and edit time. The viewer role was restored. Narrow dark Arabic exposed the saved activity, and the 15-row pager passed keyboard checks. Two dated eligible fixtures appeared in Needs attention. The fresh and archived fixtures stayed out. A normal saved edit resolved the follow-up. Related records and the final Partners comparison are selected next. [Directory history](meridian-app-parity.md#populated-directory-presentation)
+
+Generation 41 qualified the populated Partners identity and owner view in the installed preview. The reference and installed logo images matched at 22 px in the table and 38 px in the header. The browser passed light, dark and 390 px dark Arabic, used no per-row image requests and denied a foreign workspace the record. The normal create and reassign workflow moved a synthetic record between My partners views for the former and current owners. The reader correction resolved the generation 40 component slot failure. Recently viewed and Needs attention are selected next. [Directory identity](meridian-app-parity.md#populated-directory-presentation)
+
+Generation 39 qualified import presentation in the owned preview. The 860 px modal starts at the reference 90 px desktop anchor and aligns the primary action to the inline end. Optional mapped profile columns follow Result. Desktop repeated partial import, inline correction, exact replay and reopened the saved profile. At 390 px in dark Arabic, the browser scrolled the table to Result, retained the footer and discarded without a write. Dispatch is ready. The populated owner and logo comparison is selected next. [Import presentation](meridian-app-parity.md#data-backed-directory-capabilities)
+
+Generation 38 installed the corrected CSV preview after reproducing a nested Owl binding failure on generation 37. The installed workflow changed the mappings, retained the dirty preview, saved a valid row while reporting an invalid one, corrected the invalid row and replayed the final batch without duplicates. Imported website, tags and billing city survived reopening. The visual comparison found the same dialog width and gaps in vertical anchor, footer alignment and the name column. The next candidate addresses those gaps. [CSV qualification](meridian-app-parity.md#data-backed-directory-capabilities)
+
+Generation 36 qualified partner profiles through the installed create, reopen and tag search paths. The synthetic profile saved a validated logo, normalized website, deduplicated tags and billing details. The other workspace was denied its link. Dark Arabic at 390 px kept Create reachable. The scoped logo read and existing fields survived the checkpoint. CSV import is the next executable browser check. [Profile qualification](meridian-app-parity.md#data-backed-directory-capabilities)
+
+The first ownership upgrade stopped when the stored Status projection tried to fetch a scoped record during registry initialization. The reviewed restore retained the failed database and reopened the last qualified image on generation 33. Eleven sampled tables matched apart from expected workspace policy generation changes. The replacement derives Status on read and translates filters to the stored flags. Generation 35 corrected the reserved create-context field and qualified ordinary owner assignment, filters, archive and restore, and revoked and foreign owner rejection. Active membership returned to its prior state after the exercise. The exact installed Owner and Status controls matched the desktop width and gap and measured 44 px in narrow Arabic. [Ownership and lifecycle](meridian-app-parity.md#data-backed-directory-capabilities)
+
+Generation 29 added Lead, Customer and Vendor as independent Partners relationships. The installed upgrade preserved all previous partner values and left legacy rows unclassified. A synthetic Customer and Vendor appeared in both directories and persisted its reassignment to Customer. Generation 31 corrected the Bootstrap gutter prefix and matched the Meridian choice widths. Dark Arabic at 390 px retained keyboard operation and a reachable Create action. The installed workflow verified compact and advanced filters, stale revision and final-relationship rejection, an unclassified record edit and workspace denial. [Relationship qualification](meridian-app-parity.md#data-backed-directory-capabilities)
+
+Generations 25 to 27 qualified the revised Partners form and record reader on the existing fields. A new contact saved and its edited notes survived reload. The desktop form matched the 680 px reference dialog width. The shared close guard restored keyboard focus after Keep editing in dark Arabic at 390 px, and a second Escape reopened the draft confirmation. The People dialog and Organizations sheet passed backdrop checks. Generation 28 verified the RTL reader alignment, linked an organization through the native edit picker and preserved the link after reload. The other workspace could not open the edited record. Directory and form/reader are two of four Partners areas. [Form and reader qualification](meridian-app-parity.md#create-edit-and-open-baseline)
+
+Generation 24 qualified the compact Partners Filters panel. Both desktop schemes matched the 182 px width, anchor and 6 px gap. Narrow checks verified single-caret Type selection, readable names and query text, reset and a 44 px trigger. Open-state contrast measured 11.39:1 in dark mode. The paired form and record captures establish the next item. [Directory qualification](meridian-app-parity.md#directory-filter-baseline)
+
+The generation 21 filter pass used existing scoped conditions and the native advanced rule editor. English desktop passed type switching, reset and workspace isolation. Dark Arabic at 390 px kept a 44 px trigger and displayed the full wrapped name. The browser measured the reference popover at 182 px and established the inline-start anchor for the next release. Matched creation drafts also confirmed guarded backdrop dismissal in light and dark. [Filter and form baselines](meridian-app-parity.md#directory-filter-baseline)
+
+Generation 20 installed Partners 0.1.31. At 390 px, the matched rows held touch selection in English and Arabic. A 44 × 45 px selector accepted a tap beside the checkbox. Per-row deselection, Select all, Clear, keyboard paging and return to page two passed. Native 200% passed keyboard selection and paging. The read-only comparison found the narrow name column and active-filter layout need more space. [Narrow qualification](meridian-app-parity.md#narrow-directory-selection)
+
+Generation 18 aligned the populated desktop table origin, width and row height with the 12-row reference in both themes. Desktop search, selection, keyboard paging and record return passed. The 390 px comparison exposed a touch selection reset and the narrow workflow did not complete paging qualification. Narrow interaction is the next selected item. [Directory qualification](meridian-app-parity.md#directory-geometry-candidate)
+
+Compared the same no-match search at 1440 × 900. Installed Partners now offers query recovery with keyboard focus return. Generation 16 verified both directory scopes, both themes, exact restored rows and the ordinary pager. The comparison then used the prototype's real CSV import to match 12 installed names and emails. The measured gaps in table start and row density are the next item. [Parity evidence](meridian-app-parity.md#verified-recovery-and-next-comparison)
+
+## 29 November 2026 - Meridian patterns across the installed apps
+
+Workboard adopted shared stage and assignee pickers and wider scrollable board columns. Pages adopted the photo gallery, compact sharing, on-demand tools and the shared underlined tabs. Documents gained keyboard library navigation, Bootstrap row hover and an outside-dismissable file action menu. Verified saves, reopen, reader scope, file upload and exact download. Generation 14 carries the 110 px desktop wordmark and top-bar appearance and locale controls. The browser verified drag and keyboard sidebar reorder, real theme and language changes, preserved navigation position, English and Arabic in both schemes, and native 200% for the directory and task menus. All five selected outcomes passed. [Installed carryover](meridian-installed-carryover.md)
+
+## 29 November 2026 - Installed Meridian collection carryover
+
+Generation 8 brought the compact table toolbar and Bootstrap pagination into Partners. Browser testing found lost keyboard focus when the old control became disabled. Generation 9 now restores focus after Owl patches the page buttons. Twelve records, page-two record return and search return passed in both schemes. Eight sampled tables remained exact and urgent dispatch resumed. [Carryover evidence](meridian-installed-carryover.md#shared-collection-qualification)
+
+## 29 November 2026 - Installed Meridian Bootstrap theme
+
+Ported the reference Sass to the native backend bundle and removed duplicate button, menu, field, modal and badge rules. The ordered asset change required a narrow manifest guard. Installed comparisons found stale Arabic light CSS and a legacy browser-native color scheme. Core now prepares release-specific RTL bundles and passes the selected scheme to native fields. The final generation 7 candidate passed four-mode controls, Partners and Workboard workflows, connected record return and denial, mobile navigation, 200% zoom and 157 focused source checks. The scoped app artifacts and sampled data were preserved. [Theme qualification](meridian-bootstrap-theme.md#qualification)
+
+## 29 November 2026 - Installed Meridian Bootstrap adoption
+
+Finished the native Partners toolbar and the shared Workboard task menus. Generation 4 passed page-two return, Name search return, a saved non-default Stage after reload, the connected journey and inaccessible deep links. Both themes passed in English and Arabic. Native Chromium 200% covered the two-page directory, the creation Notes field and Workboard menu keyboard return. The planned upgrades retained the sampled business tables, memberships and grants. The Workboard upgrade’s expected workspace policy generation advance was reconciled before separately resuming dispatch. [Final adoption checks](<meridian-bootstrap-adoption.md#final-installed-qualification>)
+
+Pinned the working prototype locally and captured Partners, Tasks and New issue in three reference modes. Mapped the patterns to their native and shared consumers. The compact shell passed 66 focused checks. Docker no longer held the old preview, so the matching empty core was bootstrapped on a fresh owned site. A separately reviewed installation added Partners, Workboard and Delivery in one workspace. Browser checks confirmed 48 px desktop shell dimensions, no sidebar-toggle jump, and narrow keyboard focus return. The partner edit, task and link reopened after reload. The related task returned focus to Partners, and the unactivated workspace exposed neither app nor record. The one-record Partners pager and creation Notes field were reachable at native 200%. Next compare the native toolbar and multipage list and adopt shared Workboard task choices. [Adoption plan and evidence](meridian-bootstrap-adoption.md)
+
+## 28 November 2026 - Storage keyboard selection
+
+Reproduced the split between a focused Finance tile and a selected Clients tile. Updated list and grid navigation to move selection with focus, with Shift for ranges and Ctrl for focus-only movement. Verified a full row or tile focus outline, folder entry, Back and Arabic RTL. The production build and all 45 selected browser checks passed. [Keyboard reproduction and browser results](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/storage-design-brief-2026-11-27.md#keyboard-focus-and-selection>)
+
+## 28 November 2026 - Storage explorer user feedback
+
+Reproduced the 12 px selection shift, stranded menu, keyboard entry problem, and long path gap. Fixed those along with list hover, owner and date filters for folders, and opening a trashed folder. Removed Save view from the Storage toolbar while preserving filtered URLs. The path gap fell from 164 to 53 px at 1024 px. All 44 selected browser checks and the separate narrow RTL and inspector reflow runs passed. [Explorer review and measurements](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/storage-design-brief-2026-11-27.md#explorer-review-after-user-testing>)
+
+## 28 November 2026 - Storage explorer usability follow-up
+
+Recorded baseline keyboard focus, root drop feedback, and 390 px RTL target sizes. Added list and grid arrow navigation, return focus, auto-scroll for drag selection, named drop feedback, and compact mobile selection actions. A 110-file fixture verified selection beyond the initial viewport. [Explorer follow-up and comparisons](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/storage-design-brief-2026-11-27.md#explorer-usability-follow-up>)
+
+## 28 November 2026 - Storage explorer interaction
+
+Replaced the folder tree with shortcuts and a full path in the main pane. Added desktop click, range and marquee selection, shared item and canvas context actions, and whole-row and tile drag targets. Verified list and grid navigation, keyboard context and focus, moving a batch into Contracts, an external test file drop into that folder, and a move back via the breadcrumb. Recorded matched light, dark and narrow Arabic captures. [Storage explorer comparison and checks](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/storage-design-brief-2026-11-27.md#explorer-interaction-revision>)
+
+## 27 November 2026 - Storage browse and preview
+
+Built the library list, route-backed search and sort, location for workspace results, and desktop inspector with a narrow-screen sheet. The browser reopened a moved restricted file from its original link and exercised keyboard return, light and dark and Arabic RTL. The seeded dev browser tested 540 synthetic files and restored the exact scroll offset after preview. The next prototype workflow covers upload and recovery. [Storage browse evidence and captures](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/storage-design-brief-2026-11-27.md#browse-find-preview-return-and-move>)
+
+## 27 November 2026 - Storage design review
+
+Compared Aurora’s source and published file work patterns with Meridian Bootstrap on port 5174. Fixed a crash opening a file from a filtered folder and verified keyboard return and reopening. The design brief records the remaining layout reset on preview, conflicting access labels, simulated download and missing upload destination. Browse, find, preview, return and move is the selected prototype workflow. [Storage design brief](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/storage-design-brief-2026-11-27.md>)
+
+## 27 November 2026 - Task card title spacing
+
+Tightened the context-to-title gap and kept a separate pause before the footer. Verified title wrapping, 44 px touch sizing, menu focus return and all ten selected board checks. [Spacing comparison](http://127.0.0.1:5174/tasks-board-spacing-review/) · [Spacing evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#task-card-title-spacing>)
+
+## 27 November 2026 - Tasks list pickers and request review
+
+Aligned the list status and assignee pickers with the board and made issue titles easier to scan. Verified that regrouping restores the changed control and that the issue still has its labels and linked record. Named the intake destination Review requests and the seeded saved view Pending requests. All 68 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#list-pickers-and-request-review>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-list-review/)
+
+## 27 November 2026 - Task card header and assignee placement
+
+Placed the status circle and issue context above a full-width title and moved the assignee to the trailing edge of the footer. Verified the mirrored layout and touch target size at 320 px, picker focus return and dragging to an off-screen lane. All 61 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#task-card-header-and-assignee-placement>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-card-layout-review/)
+
+## 26 November 2026 - Task card footer and optional deadlines
+
+Grouped the status circle with the issue ID and project or parent context. The circle opens the status menu. The issue retains its optional deadline. Verified the footer in light and dark, touch and Arabic RTL. All 61 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#task-card-footer-and-optional-deadlines>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-footer-review/)
+
+## 26 November 2026 - Meridian Tasks board card refinement
+
+Aligned the board with Meridian’s title-first hierarchy and shared quiet buttons. Moved status reporting to the lane header, labeled the Move action and showed real deadlines alongside project or parent context. Verified menu focus, Arabic touch and dragging to an off-screen lane. The production build and all 61 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#meridian-board-card-refinement>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-meridian-review/)
+
+## 26 November 2026 - Tasks board context and quick actions
+
+Gave the cards project and parent context, dates and direct controls for status, assignee and priority. Verified the edits in the reopened issue. Sub-issue, checklist and comment navigation returns to the source control and preserves board and lane scroll. The production build and all 61 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#board-card-context-and-quick-actions>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-controls-review/)
+
+## 26 November 2026 - Tasks board card hierarchy
+
+Gave issue titles the first row and grouped key and work signals below. Tightened the space between lane headings and cards and used a consistent lane surface. Verified stable hover geometry, touch actions at 320 px, and opening an issue immediately after an off-screen drop. The production build and all 59 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#board-card-hierarchy>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-hierarchy-review/)
+
+## 26 November 2026 - Tasks board width and visual density
+
+Standardized the standalone Tasks lanes at 312 px, removed the navigation strip, and gave issue titles more space. Labels and linked records are available in the issue. Verified native scrolling, touch status moves, dragging to an off-screen lane, immediate keyboard reopen, and Back focus and position. The production build and all 59 selected browser checks passed. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#board-width-and-visual-density>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-density-review/)
+
+## 25 November 2026 - Tasks board and label dropdown refinement
+
+Labels now use a compact, searchable dropdown in New issue, the drawer and the full issue. The board fits all five lanes at full desktop width, opens the first populated lane at phone width, and supports direct status moves and filtered reordering. The prototype passed 59 selected browser checks and three scoped picker scans. Verified two label taps in Arabic at 320 px, moving through the status menu by touch, and a pointer drag that kept its position beside the visible card after removing the filter. [Review evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#board-and-label-dropdown-refinement>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-board-labels-review/)
+
+## 25 November 2026 - Tasks creation and Intake refinement
+
+The New issue form now assigns draft labels before saving. Intake has one search row, lighter request actions and 25 rows per page. A filtered or paged queue retains its place after opening an issue. Accept names the destination, and Snoozed and Canceled requests can return to Pending from the reader. The preview passed 57 selected browser checks and five scoped axe scans. The crowded fixture confirmed paging, touch navigation and automatic snooze expiry. [Tasks Intake evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#creation-and-intake-refinement>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-intake-review/)
+
+## 25 November 2026 - Tasks labels and narrow-content refinement
+
+The drawer now shows one label overflow control that opens the full issue at Labels and preserves the return to the originating list. Label changes are searchable, saved together and verified on reopen. The 390 px crowded fixture confirmed that long sub-issue and checklist titles fit. The production build, 53 selected browser regressions and six scoped light and dark axe scans passed on port 5174. [Evaluation evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#issue-labels-and-narrow-content-follow-up>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-issue-labels/)
+
+## 25 November 2026 - Tasks issue workflow evaluation
+
+Used the agreed criteria on sparse, populated, intake and crowded issues in Meridian Bootstrap. Moved unresolved blockers, Add to issue and Jump to closer to the title. Separated pending intake from workflow status. Properties start at 383 px at the 390 px viewport, down from 1,068 px. Verified dependency backtracking and exact scroll and focus, then confirmed a drawer reassignment and comment carried into the full issue. All 52 selected browser checks passed. [Evaluation evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#issue-evaluation-criteria-and-workflow-pass>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-issue-rubric/)
+
+## 25 November 2026 - Tasks issue refinement
+
+Refined the deployed Meridian Bootstrap drawer and full issue after photographing the previous build at matching sizes. Verified the central add menu, linked-record actions, direct jumps from the drawer, expanded properties by touch and first-screen activity. Fixed the inherited textarea height and the assignee avatar's label mismatch. All 51 selected browser checks and four scoped issue scans passed. [Refinement evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#issue-surface-refinement>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-issue-refinement/)
+
+## 25 November 2026 - Tasks issue surfaces
+
+Deployed the contextual drawer and full issue page in the Meridian Bootstrap preview. Verified explicit save and discard across both surfaces, exact return from a filtered list and scrolled board, intake actions, linked dependencies and scoped copied URLs. Visually rechecked light, dark, Arabic and 390 px touch after removing the old property grid. All 50 selected browser regressions passed. [Issue surface evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#issue-drawer-and-full-page-verification>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-issue-review/)
+
+## 25 November 2026 - Tasks issue surface research
+
+Compared the original and live Meridian drawer with documented Linear, Jira, Asana and ClickUp issue and task views. Recorded which information and actions belong in a quick drawer and a canonical issue page, including how to preserve the originating list or linked record and the verified discard behavior. [Issue surface research](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#issue-drawer-and-full-issue-research>)
+
+## 25 November 2026 - Tasks daily work
+
+Deployed the standalone Tasks daily-work refinements. Verified explicit edit and discard, visible bulk scope, 50-row pagination, narrow and RTL navigation, board drag to an empty lane, and linked-record return. All 48 selected browser checks passed. In the 2,432-issue fixture, list opening went from 4.28 s to 0.25 s. [Tasks daily-work evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md#daily-work-refinement>) · [Before-and-after gallery](http://127.0.0.1:5174/tasks-daily-review/)
+
+## 25 November 2026 - Tasks usability audit
+
+Reviewed live first-load, issue editing, new issue, bulk update, board grouping, triage and planning. Recorded five findings, including changes that survived Discard and a bulk action applied to an issue outside the filtered list. The regression selection passed 21 of 25, with the four failures all tied to the same global search accessible name. [Tasks audit](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/tasks-usability-audit-2026-11-25.md>) · [Review screenshots](http://127.0.0.1:5174/tasks-audit-review/)
+
+## 25 November 2026 - Chat finalization
+
+Closed the current-preview and volume audit findings in the standalone Chat. Verified recovery of a stopped voice draft and an interrupted message edit, exact quoted-message navigation across history batches, search dismissal and private scope, paginated search and triage, and a busy workspace with a separate Direct messages list. The selected 78 browser regressions passed. The light, Arabic dark and 320 px comparisons are available on port 5174. [Chat verification](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-audit-2026-11-25.md#finalization>) · [Before-and-after gallery](http://127.0.0.1:5174/chat-final-review/)
+
+## 25 November 2026 - Chat workflow and volume audit
+
+Recorded the current-preview findings before loading 12,043- and 48,043-message fixtures in isolated Edge contexts. Verified exact jumps, private scope, bulk read, sending and long threads. Opening a short conversation in the same busy workspace isolated the largest slowdown to the open transcript. [Chat workflow and scale audit](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-audit-2026-11-25.md>) · [Audit screenshots and measurements](http://127.0.0.1:5174/chat-scale-review/)
+
+## 25 November 2026 - Chat switching and message jumps
+
+Replaced the sidebar filter with a Chat-only switcher. Verified selection by keyboard and pointer, scoped results and coexistence with global search. Separated the temporary jump tint from the persistent message URL and verified repeated jumps. [Chat switching and jump evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#chat-switching-and-message-jumps>) · [Switcher and jump screenshots](http://127.0.0.1:5174/chat-switch-review/)
+
+## 25 November 2026 - Chat query search
+
+Replaced the scope and filter controls with editable queries and a keyboard-accessible suggestion menu. Verified combined queries, private channel exclusion, exact jumps, RTL and narrow touch. [Chat query search evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#chat-query-search>) · [Search comparison](http://127.0.0.1:5174/chat-query-review/)
+
+## 25 November 2026 - Direct message avatars
+
+Moved Chat sidebar avatars to the shared 24 px size and verified that a portrait saved in Settings appears in the sidebar and transcript. Checked the dot and gap in both directions. [Direct message avatar evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#direct-message-avatars>) · [Avatar comparison](http://127.0.0.1:5174/chat-avatar-review/)
+
+## 25 November 2026 - Chat reaction tooltips
+
+Added reactor names to hover and keyboard focus. Verified the custom emoji path, accessible description, Escape dismissal and live updates after toggling. [Reaction tooltip evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#reaction-tooltips>) · [Reaction tooltip screenshots](http://127.0.0.1:5174/chat-reaction-review/)
+
+## 25 November 2026 - Direct message picker
+
+Refined the recipient dialog and verified starting a chat by keyboard, posting a message and reopening the same chat by pointer. Captured light, dark, Arabic and touch states. [Direct message picker evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#direct-message-picker>) · [Before-and-after gallery](http://127.0.0.1:5174/chat-direct-review/)
+
+## 25 November 2026 - Chat unread indicators
+
+Used blue labels and dots for unread conversations, with red counts for mentions. Verified accessible labels, muted rows, collapsed categories, and light, dark, and Arabic layouts. [Unread indicator evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#sidebar-unread-indicators>) · [Light and dark comparisons](http://127.0.0.1:5174/chat-unread-review/)
+
+## 25 November 2026 - Chat composer alignment and voice messages
+
+Aligned the text and action centerlines, grouped insertion actions, and verified the narrower layout. The voice prototype supports reviewing or removing a recording before Send. The tests covered denied permission and releasing the microphone on navigation. [Composer evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#composer-alignment-and-voice-messages>) · [Before-and-after gallery](http://127.0.0.1:5174/chat-composer-review/)
+
+## 25 November 2026 - Chat emoji categories and skin tone
+
+The emoji picker now uses a visible category row and a hand swatch beside search. The selected tone is saved per workspace and person and shared by the composer and reactions.
+
+## 25 November 2026 - Chat message toolbar spacing
+
+Message hover actions now share centered icon buttons. Browser measurements confirmed equal icon insets in light, dark, and touch layouts.
+
+## 25 November 2026 - Chat header search
+
+Conversation search is a field in the Chat header, at the inline end after Details. It opens the existing results and filters while preserving the query across dismissal and navigation. Browser checks confirmed typing, keyboard focus and the panel at desktop and narrow widths.
+
+## 25 November 2026 - Chat unread divider
+
+Removed the Chat header Mark read button. The New messages divider advances during scrolling and typing. Browser checks exercise visible rows, channel details, and skipped messages. [Chat verification](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#implemented-follow-up>)
+
+## 25 November 2026 - Chat sidebar review
+
+The Chat sidebar now has a single search control. Quick switch was removed after preview review. The browser check verified sidebar filtering, top-bar search and Ctrl+K.
+
+## 24 November 2026 - Meridian Bootstrap Chat audit implementation
+
+Delivered the workflow fixes in the standalone preview. Verified draft and edit isolation, two-person followed threads, authorization-aware search, DMs, browser-local attachment delivery and reversible channel archival. [Chat implementation and evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md#implemented-follow-up>) - [Before-and-after gallery](http://127.0.0.1:5174/chat-refinement-review/)
+
+## 24 November 2026 - Meridian Bootstrap Chat usability audit
+
+Audited the existing standalone build with 25 browser probes and captured 15 states. Reproduced workflow and layout issues and recorded the order for implementation. [Chat audit findings](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-deep-audit.md>) · [Screenshot gallery](http://127.0.0.1:5174/chat-deep-audit/)
+
+## 24 November 2026 - Meridian Bootstrap Chat audit
+
+Walked the full standalone Chat surface, corrected shared viewer preferences and access projections, and verified member management, exact reply anchors, deletion and keyboard navigation. [Final Chat audit](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-review.md#final-chat-audit>)
+
+## 24 November 2026 - Meridian Bootstrap Chat live editor
+
+Inspected the open Discord channel, then replaced the two-surface composer with a live TipTap editor and a shared Unicode and custom emoji picker. Verified formatted drafts, role notifications, animated GIFs and narrow sheets. [Chat live editor evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-review.md#live-editor-and-full-emoji-catalogue>)
+
+## 24 November 2026 - Meridian Bootstrap Chat composer
+
+Added and exercised keyboard formatting, record-linking slash actions, media-only drafts and mention delivery into an exact reply. The shared popover now handles content resizing and an optional modal-owned portal. [Chat composer evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-review.md#composer-and-messaging-actions>)
+
+## 24 November 2026 - Meridian Bootstrap Chat reading
+
+Compared the standalone conversation and applied Discord-inspired reading and navigation patterns. Walked keyboard result selection into channel and thread messages, saved an unread boundary across a channel switch, and captured the before and after in light and dark. [Chat comparisons](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-review.md#discord-inspired-reading-pass>)
+
+## 24 November 2026 - Meridian Bootstrap Chat
+
+Walked conversation navigation, search, quoted drafts and thread replies. Gave narrow layouts a navigation sheet and thread sheet, and reused the session store to retain the full draft in its original context. [Chat review](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/chat-review.md>)
+
+## 24 November 2026 - Meridian Bootstrap sharing dialog
+
+Made direct sharing searchable, replaced permission toggles with a menu, and moved access provenance to its own tab. The Docs and Storage review covers the same shared dialog. [Sharing review](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/docs-workflow-review.md#sharing-dialog>)
+
+## 24 November 2026 - Meridian Bootstrap photo covers
+
+Packaged five new Pexels photos alongside the Workspace photo and moved color controls to their own tab. The prototype previews and reopens custom solids and gradients, and keeps the earlier presets rendering for existing pages. [Cover options and photo credits](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/docs-workflow-review.md#photo-covers-and-custom-colors>)
+
+## 24 November 2026 - Meridian Bootstrap Docs canvas and cover
+
+Refined the checklist and table in the Project brief, reviewed the surrounding authored elements, and added preview and explicit Apply to the cover picker. The gallery records both desktop themes and the narrow Arabic picker. [Canvas and cover review](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/docs-workflow-review.md#checklist-table-and-cover-review>)
+
+## 24 November 2026 - Meridian Bootstrap hover audit
+
+Sampled interactive controls across the shell and apps in both themes. Restored secondary controls on pointer hover and keyboard focus, made Storage and Chat controls visible on touch, kept selected table rows recognizable, and narrowed Accounting hover feedback to links. [Review and evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/hover-review.md>)
+
+## 24 November 2026 - Meridian Bootstrap slash menu keyboard and motion
+
+Walked the full slash menu by keyboard at a short desktop viewport and corrected result clipping. The results pane scrolls independently as the active row advances and wraps. Enter applies the heading command, Escape returns to the editor, and the entry animation respects reduced motion. [Prototype evidence](<C:/Users/mesh/Documents/GitHub/meridian-bootstrap/evidence/docs-workflow-review.md#slash-menu-keyboard-and-motion>)
+
+## 22 November 2026 - Meridian Bootstrap comparison baseline
+
+Ported the Meridian concept in the separate local `meridian-bootstrap` Git repository. Its viewer opens the original and Bootstrap version at the same route, viewport and theme. The reference design stays frozen for the next table comparison. Product code and the installed preview were outside the scope of this port.
+
+## 22 November 2026 - WebClient light and dark styling study
+
+Kept the existing global rail and app-owned sidebar geometry in a local concept. Compared lighter table, navigation and form treatments with the same fixture in light and dark. The style study is ready for review before any shared product styling changes. [Design discovery](webclient-design-discovery.md#styling-direction-after-owner-review)
+
+## 22 November 2026 - Searchable pickers installed
+
+Partners Custom Filter and Workboard Assigned to now share search styling, keyboard commands and focused-result scrolling. On generation 34, Partners retained nested field traversal and applied the one-record Harbor filter. Workboard retained the committed choice during arrow navigation, returned focus after selection and dismissal, and reopened a synthetic task with its saved assignee. [Installed comparison](meridian-field-control-audit.md#installed-searchable-pickers)
+
+## 22 November 2026 - Shared field and picker refinement installed
+
+Upgraded the owned preview to core 0.2.85 and Workboard 0.2.30 through two normal reviewed operations. The native edit retained its saved Notes and the keyboard filter returned one matching record. Workboard showed initials, preserved dirty drafts, and reopened a synthetic task after assigning and clearing a person. Prior sampled rows and protected targets matched. [Installed walkthrough and comparison](meridian-field-control-audit.md#installed-first-slice)
+
+## 22 November 2026 - Meridian field-control design audit
+
+Compared the 82 matched specimens, the live Meridian and Workboard assignee menus, and the retained native field captures. The next proposal uses the existing shared field and menu layers, with stronger state cues and distinct semantics for searchable choices. Recorded the first native and app workflow checks for design review. [Audit and decision matrix](meridian-field-control-audit.md)
+
+## 21 November 2026 - Partners reader and connected work
+
+Installed the lighter Partners 0.1.19 reader on the disposable preview. Compared populated Alder and sparse Birch with Meridian and their own earlier layouts. The task stayed on the customer's route and closing restored Work and task focus. Browser Back preserved the directory query. The Workboard drawer and sparse action spacing remain visual review items. [Reader review](meridian-desktop-refinement-plan.md#partners-reader-and-connected-work-review)
+
+## 21 November 2026 - second Meridian desktop preview
+
+Preserved the single Partners query row, balanced Name and Kind with a default-visible Email column and distinguished Customer Work with a green relationship-tree icon. Installed the first More tools menu, the square placeholder mark and the rail footer picker on a separate site. The first publish caught a Sass incompatibility and the following revision caught picker clipping. Core 0.2.71 fixed both on the disposable site. The comparison includes 1280 and 1440 px writing scenes, the populated native directory and both picker modes. [Second desktop review](meridian-desktop-refinement-plan.md#second-desktop-review)
+
+## 21 November 2026 - installed Meridian rail and Pages preview
+
+Installed core 0.2.68 and Pages 0.1.28 on a separate disposable site with unchanged companion archives and five protected targets verified. Compared the rail, populated Partners directory and a saved handbook with Meridian. Verified quiet Share, current marker and one-row fit at 1440 px. At 1280 px the remaining toolbar commands need local scrolling and remain reachable by keyboard. Logged the distinct-icon, writing-tool, panel and directory findings alongside development friction. [Installed preview and design watchlist](meridian-desktop-refinement-plan.md#installed-rail-and-pages-preview)
+
+## 21 November 2026 - Meridian rail and editor choices
+
+The owner chose Meridian's rail and Pages action treatment. The shared rail now supplies semantic icon colors with a neutral active fill and room for its marker. The Pages source has a quieter Share opener and a single-row writing strip. Shell navigation 15/15 and Pages editor 79/79 passed. The installed comparison remains open. [Refinement plan](meridian-desktop-refinement-plan.md#visual-decisions)
+
+## 21 November 2026 - Meridian desktop visual refinement planned
+
+Captured three matched desktop pairs covering the shell and Partners directory, customer reader and Pages editor. The comparison separates visible layout differences from differences in the real fixtures. The plan starts with shared visual tokens and shell, then applies them to native views and Pages. [Refinement plan](meridian-desktop-refinement-plan.md)
+
 ## 21 November 2026 - Meridian desktop acceptance closed
 
 The owner accepted desktop completion and deferred native 200% to accessibility follow-up. Archived only the 11 synthetic paging records. Their archive events were verified, along with the exact prior Partners rows, prior outbox events and current Pages revision and authority. All five Meridian phases passed in the accepted scope. [Final exit review](meridian-phase5-plan.md#exit-evidence-reconciliation)
@@ -4255,3 +4693,130 @@ Full goal all5 ACTIVE1/5; phase3 no exit acceptance. NEXT normal017 package/ONE
 clean same-core build/independent upgrade, then continue the retained useful
 transfer/edit/export workflow. Organization/links/providers/recovery/lifecycle,
 phase2native200/4/5 remain. No retry of old operations/source injection/cleanup.
+
+### 2026-11-21 — Meridian task drawer
+
+Installed Workboard 0.2.24 and Taskfiles 0.1.9 in the existing disposable desktop preview on port 18755 at generation 5. The app-only upgrade matched the 20 business and authority tables. All 62 focused JavaScript checks passed. Captured the 1440 × 900 drawer and reminder setup, and verified keyboard focus through both close actions with the customer route and Work tab preserved. No reminder was scheduled. Desktop refinement is the active item. Review the sparse file action, duplicate close and reader header using the comparison linked in the refinement plan.
+
+### 2026-11-21 — Remaining Meridian desktop refinements
+
+Recorded one delivery queue with installed exit checks for the task drawer, Partners, Pages and final shell comparison. The resume point is the installed generation 5 preview on port 18755. Start with file actions and duplicate Close in the task reader. The prior desktop acceptance and separate native 200% follow-up stand.
+
+### 2026-11-21 — Task drawer refinement passed
+
+Installed Workboard 0.2.25 and corrected Taskfiles 0.1.11 on port 18755, generation 7. All 64 focused checks passed. The browser verified attachment actions on empty and populated tasks, one announcement after file checking, stable pin and available newer version, reminder setup focus, the comment draft guard, and return to the same Work tab and directory filter. Twenty checked tables matched across each upgrade and seven protected target hashes matched. Retained the pre-reservation Docker inspection timeout and the intermediate duplicate announcement. The next selected slice is Partners reader and directory.
+
+### 2026-11-21 — Partners reader and directory passed
+
+Partners 0.1.20 installed normally at generation 8 on port 18755. The composed preview verified the single-row search and filter area, plain Kind values, native create and discarded edit, two actual pages, conditional record navigation, and return from the linked task. Twenty checked tables stayed exact after the browser walkthrough. The matching archive also passed normal bootstrap and install on the isolated port 18756 target. Its one synthetic Partners record saved and reloaded without a Work contribution. Seven protected pins matched. The comparison retains the Meridian reference, previous and current scenes at full desktop width. Pages is the next selected slice.
+
+### 2026-11-21 — Pages writing workspace passed
+
+Pages 0.1.30 completed the exact app-only upgrade on port 18755 at generation 9. All 124 focused checks passed and 20 checked tables matched across publication. Both document fixtures kept one toolbar row at 1440 x 900 and 1280 x 720 with Outline open. The compact Create entry, nested alignment, Comments and Share returned focus correctly. The synthetic handoff saved center alignment and Undo restored the exact original body, keeping both revisions. Other business and authority rows and eight protected pins matched. Only the test browser's recent-page preference changed. Native captures confirmed the full menu after the explicit crop omitted it. Shell verification and the final gallery are now selected.
+
+### 2026-11-21 — Shell checks and final gallery
+
+Verified the generation 9 shell on Partners, Pages and Workboard at both desktop widths. The four pinned apps scrolled in a short desktop viewport, focus stayed visible, picker and context controls returned focus, and dark appearance was restored to the starting setting. A synthetic scheduled reminder survived reload and cancelled its job with zero attempts. The other 19 sampled tables and eight protected pins matched. All 54 focused checks passed and the contract freeze passed. Assembled 24 indexed comparison frames. The immediate 1280 px directory capture still needs a settled-width check before owner review.
+
+### 2026-11-21 — Desktop comparison ready for owner review
+
+Confirmed the Partners container and table both settle at 895 px at the 1280 px viewport. A fresh entry matched after the transient resize overflow. Updated the comparison with the settled image and rehashed its 24 frames. The final slice awaits the owner's two density choices for sparse Partners and populated task file feedback.
+
+Verified the four retained checkpoint manifests and their files. The staged runtime inventories matched all 3,751 app-free core files, with 104 additional addon and archive files in the composed image. Added direct links from the gallery to both owner choices and documented the deliberate differences from Meridian. The same 24 capture hashes still match.
+
+Checked preview readiness for the final owner pass. Docker still held both preview ports and the generation 9 target hash matched. The composed preview login request timed out after 10 seconds with the recorded hostname, and a read-only Docker inventory stalled. The installed gallery remains available locally. Recheck the owned preview before the next installed visual pass. No restart or target mutation was needed for this audit.
+
+The composed preview responded on recheck. The login page returned HTTP 200 in 5.15 seconds, the database was healthy and the exact generation 9 worker and image matched the running container. The target hash stayed exact. No restart or deployment was performed.
+
+### 2026-11-21 - Meridian desktop refinements passed
+
+Applied the owner's two visual choices in Partners 0.1.21 and Taskfiles 0.1.12. The reviewed app-only upgrade completed on port 18755 at generation 10. All 87 focused checks passed. Birch's three rows are 10 px shorter each and Alder's populated section geometry matched the prior install. Discussion begins 64 px higher. The file check shows one scoped result, Pinned v1 and Version 2 needs review. Tab reached the composer at 1280 x 720 and Escape restored the same customer, Work tab and linked task. Replaced the one undersized capture after the viewport settled and verified all 26 gallery frame links and hashes. The 20 sampled tables and eight protected targets matched after the walkthrough. All four slice exits passed.
+
+### 2026-11-21 - Private Quotes selected
+
+Recorded the standalone draft, internal approval, personal follow-up and optional Partners contribution in the Quotes implementation plan. Q-01 is selected, with installed acceptance pending. Use a fresh disposable target and retain the Meridian demonstrations.
+
+Implemented the standalone draft in the private Quotes repository at `adac366`. The gateway schema, locked revision check and server totals passed four focused domain tests. Assembly passed and local materialization matched 3,751 core files with 14 Quotes-only files. The initial empty image no longer matched after the deploy input set expanded. Built the matching eight-addon image and reconciled a second bootstrap refusal on already-owned subnets before any Docker resources were created. Selected a different free pair for the fresh workdir on port 18757. The app build and the new empty bootstrap remain in progress.
+
+The prepare with the verified free subnet pair then timed out in the 60-second read-only image inspector. Its prepare intent exists, with no site state or prepare completion. The standalone app build was running at the time. Complete that build before probing the clean image alone. Preserve both refused workdirs.
+
+Added three focused client checks at `6404d14`. They passed for exact cents, retention of the same write key and input after an aborted response, and preserving the draft on a stale conflict. A fresh preflight verified the same free port and subnets. Prepare again timed out at image inspection, before site state. Docker version responded, but selected-image metadata and a minimal Python start both exceeded 15 seconds while the app build remained live at dependency compilation. The next attempt requires evidence of image readiness.
+
+The app build exited on its 900-second timeout without a candidate receipt. The tag lookup returned nonzero, while the exact clean image metadata returned in 14.50 seconds and minimal Python started in 2.27 seconds. Started the empty preview in a fresh workdir using the pinned clean image. The next app candidate uses a separate build record after the empty preview is ready.
+
+The fresh empty preview on port 18757 completed prepare, initialize and publish with the exact eight-addon image. Its owned project is `mp-r0-r1released55804259e47`. The independent Quotes image build is running under a fresh output identity. The next installed proof remains the standalone draft through reload.
+
+### 2026-11-21 - Standalone Quotes Q-01 passed
+
+The fresh Quotes image passed independent core-file comparison and installed alone at generation 2 on port 18757. The browser verified a blank draft with keyboard add, remove and discard, invalid price rejection, the populated proposal at USD 530.77, and the edited proposal at USD 541.02 and revision 2 after reload and directory reopen. The gateway independently checked exact saved lines and rejected stale revision, a supplied total and a foreign-workspace lookup. Both desktop captures have verified dimensions. The shell's quote-parameter normalization is recorded as DF-30. Selected Q-02 with the same owned preview and an existing separate administrator reviewer for the next installed check.
+
+Started Q-02 with the app-owned action-state route correction at `ae969b5`. Its focused test verifies that the requested quote is seeded into the native action and cleared through the same action seam. Installed proof is due with review and reminders.
+
+Quotes 0.1.1 at `57f8f9b` passed an exact app-only upgrade and kept the draft and authority records identical. The author and separate administrator reached Approved at revision 7, with self-approval, stale, viewer, foreign and locked-edit denials verified. The native urgent lane delivered one personal notice and opened the same quote after two reloads. A second schedule remained cancelled with zero attempts after its due time. The Reference B fixture lost write authority before its scheduled attempt, produced a FORBIDDEN dead letter and no notice, then regained its exact role. Source review found an ambiguity between held and terminal queue states and a false cancellation return. The focused guard fix at `58b004c` is being built for the next installed guard check.
+
+Quotes 0.1.2 installed at generation 4 after the prior urgent lane was paused through a reviewed profile. Five quote and authority tables matched through the upgrade. The browser showed the retained Failed state and the server refused a direct terminal cancellation. A new ordinary cancellation had zero attempts after due. One delivered reminder and nine protected targets remained exact. The urgent lane was reviewed and restored against the new pin. Q-02 passed and Q-03 is selected.
+
+### 2026-11-22 - Customer Quotes Q-03 passed
+
+The independent contribution installed with Partners through the exact generation 5 composition. Fieldstone Studio's linked draft saved once at USD 225.25 and reopened at revision 1. Close returned keyboard focus to the same quote on the same customer. Cross-workspace requests and direct native link reads were denied. One exact disposable grant revocation blocked new context and replay of the original save, then the grant was restored. Scoped suspension hid the quote section while the customer and standalone quotes remained readable. The separately reviewed enable restored the link and the urgent lane.
+
+Q-04 exposed a client error when discarding a contextual draft. The shared dialog replacement also fixes the standalone leave guard. Review found Partners retains hidden panels, so the successor separately clears the discarded draft on confirmed tab departure. The intervening plan remained unregistered and the eight focused client checks passed.
+
+### 2026-11-22 - Private Quotes Q-04 passed
+
+Generation 6 verified contextual discard, hidden-panel clearing and the standalone leave guard but initially focused Discard. The exact Quotes 0.1.4 update at generation 7 made Keep editing the default. The final in-app pass verified both actions and safe Escape, read-first reopening of the saved quote, and the same customer and focus on return. Four settled desktop captures and the final custody receipt passed. The audit rechecked eight durable operation checkpoints, nine protected target pins, all 3,751 app-free core files and four terminal reminders. Seven sampled business and authority tables stayed exact. The linked draft remains at revision 1 and USD 225.25. All four planned exits passed, with the preview kept for review.
+
+The owner review identified a separate Quotes usability pass. The recorded desktop comparison found heavy reader framing, excessive width in the blank draft, missing per-line amounts in the customer editor, and weak priority for the current outcome in the standalone reader. The refinement plan starts with the linked workflow and keeps generation 7 as its baseline.
+
+The first Customer Quotes styling pass installed at generation 8. Both desktop widths retained the customer and saved draft while presenting a flatter reader, compact fields and visible line totals. The browser checked invalid price refusal, keyboard add and remove, discard and same-row return. The audited checkpoint, seven tables and nine protected pins matched. The narrow desktop test exposed extra vertical scrolling and an error banner that stays visible after correction, recorded as DF-41.
+
+The shared header action refinement installed at generation 9. The same native Partners and independent Quotes records were captured before and after at 1440 × 900. Edit and overflow became quieter, native Save and app Submit kept their emphasis, and Escape returned focus to the menu trigger. Seven sampled tables and nine protected preview pins matched. Workboard's source uses the same quiet class for Edit task, with 34 focused checks passing.
+
+The Quotes workflow refinement installed at generation 10. The browser verified the pinned customer draft actions at 1280 × 720 and live removal of the price error. Standalone Quotes shows the total and latest review activity before the line items. The separate author and reviewer rehearsed submission, return, resubmission and approval on one new synthetic quote. The return form showed one filled action and Cancel restored focus. Four captures and the audit passed. The previous seven tables matched after accounting for the new quote and four decisions, and nine protected preview pins matched.
+## 22 November 2026 - Native form layout
+
+Installed and compared core 0.2.75 on the disposable Quotes preview at generation 13. Native Partners edit and full-page creation use stacked labels and a bounded, start-aligned sheet. New contact uses quiet Cancel followed by filled Create at the end of the dialog footer. Empty submission focused Name with inline feedback. Discard preserved the original record and directory. The final evidence matched the app archives, seven sampled tables, nine protected pins and the normal checkpoint and urgent lane. [Comparison and evidence](meridian-desktop-refinement-plan.md#native-form-layout-pass)
+
+## 22 November 2026 - Partners field and lifecycle refinement
+
+Installed Partners 0.1.22 on the disposable Quotes preview at generation 14. Nine browser checks covered regular Name sizing, placeholders, hidden internal fields, both entity-specific creation paths, direct scoped creation, Archive confirmation and cancellation. The exact sampled tables, companion archives, checkpoint and nine protected targets verified. All 43 app JavaScript tests and nine app source checks passed. [Comparison and evidence](meridian-desktop-refinement-plan.md#partners-field-and-lifecycle-refinement)
+
+## 22 November 2026 - Shared creation surfaces
+
+Core 0.2.76 adds guarded backdrop dismissal, explicit keyboard submit and shared native radio choice styling. Partners 0.1.23 adopts the shared surface as a single create form. All 78 focused checks passed. The installed generation 14 sheet reproduced the outside-click defect. Docker stalled after materialization in the first build and the Linux builder connection timed out in the second. Both owned clients exited, all pending app source was restored and the target hash still matches generation 14. Installed comparison remains open. [Plan and evidence](meridian-desktop-refinement-plan.md#shared-creation-surfaces)
+
+Deployment resumed after the engine responded and both previous tags verified absent. The third attempt produced a builder deadline error, two separate health commands timed out and no verified image was generated. The saved Partners source was restored and the target still matched generation 14. A shared Docker Desktop restart awaits approval. [Third build attempt](evidence/G7/20261122-core076-creation-surfaces-03/build.log)
+
+The owner approved the Docker Desktop restart. The existing preview and nine companion projects returned. Separate core and app upgrades installed Partners 0.1.24 and core 0.2.79 at generation 19. The desktop walkthrough verified clean and dirty modal and sheet behavior, focus, keyboard submit and a saved organization/contact with Archive, recovery and retained directory search. The audit accounted for the two named synthetic rows and kept the original sampled rows and protected pins exact. A subsequent installed review of Workboard, Quotes, Documents, Customer Work and Pages prioritized Workboard creation and reader refinements. [Walkthrough and comparison](meridian-desktop-refinement-plan.md#partners-installed-usability-walkthrough)
+
+## 22 November 2026 - App usability queue
+
+Recorded the remaining app usability work with one selected slice and an installed exit for each item. Standalone Quotes authoring leads, followed by the Workboard reader, Customer Work, Documents, Partners search, Pages authoring and a connected desktop walkthrough. The accepted desktop milestone remains 5/5. [Ordered queue](meridian-desktop-refinement-plan.md#app-usability-delivery-queue)
+
+## 22 November 2026 - Workboard task form
+
+Installed Workboard 0.2.27 on the disposable preview at generation 20. The shared medium dialog focused Title, dismissed a clean draft on backdrop click and preserved a dirty draft with focus intact after Keep editing. The operator created one task by keyboard and reopened it after reload with the saved description and priority. The checkpoint, urgent lane, seven sampled tables and nine protected targets verified. [Before and after](meridian-desktop-refinement-plan.md#workboard-task-form-adoption)
+
+## 22 November 2026 - Standalone Quotes editor
+
+Installed Quotes 0.1.6 at generation 21. The full-page draft uses shared field and focus treatments and keeps Save draft beside the live total. The operator corrected a rejected price, saved a two-line draft at $175.25, reopened it after reload and discarded a later edit. The linked customer draft remained available at its prior revision and amount. Eighteen focused tests, nine sampled tables and nine protected previews verified. [Installed comparison](private-quotes-plan.md#standalone-editor-refinement)
+
+## 22 November 2026 - App usability queue closeout
+
+Installed and verified the remaining six queue items in generation 22 at port 18757. The app-only candidate grouped Workboard discussion and context, exposed customer switching, led with the correct Documents revision, curated Partners search, and simplified Pages authoring. From filtered Partners the browser reached Harbor, its task and pinned version, then returned to the same search and keyboard opener. Missing Taskfiles and foreign objects were exercised in the second workspace. A scoped task-file capability was revoked, verified and restored. First-open legacy Pages heads remained exact and one explicit edit advanced the short page. The audit verified 20 browser checks, 20 captures, nine baseline tables and nine protected targets. [Installed desktop exit](meridian-desktop-refinement-plan.md#installed-desktop-exit)
+
+## 22 November 2026 - shared native filter controls
+
+Installed core 0.2.81 at generation 24 on the owned Partners/Quotes preview. Verified the updated Custom Filter field picker, Lucide rule actions, scoped application and Escape focus in the in-app browser. An earlier installed revision exposed focus and workspace-header issues. Two follow-up plans stopped at the core upgrade source guard before registration. The final approved plan bound the exact caller-privilege domain controller change. Fifty-two focused host tests passed. The worked example and installed authority/retention audit are recorded with the [native comparison](meridian-desktop-refinement-plan.md#native-filter-controls-and-icons).
+
+## 22 November 2026 - compact native field picker
+
+Compared the installed Partners picker against the Meridian Tasks Assignee menu at the same desktop size. Installed and checked the revised surface on generation 25. Thirty-eight focused host tests and the installed workflow and retention checks passed. [Compact field picker](meridian-desktop-refinement-plan.md#compact-field-picker)
+
+## 22 November 2026 - shared fields and anchored menus
+
+Qualified core 0.2.83, then upgraded three app archives on the same owned preview. Installed checks covered menu alignment and reduced motion, native Partners, Workboard fields, Pages search and Insert, and both quote draft forms. The exact targets, checkpoints, retained records, screenshots and source review for all eight apps are recorded in the [shared fields evidence](meridian-desktop-refinement-plan.md#shared-fields-and-anchored-menus).
+
+## 22 November 2026 - native choices and icons
+
+Installed core 0.2.84 and upgraded Workboard, Pages and Quotes in two independently reviewed operations on the owned preview. The installed walkthrough covered rule selection and results, table page size, grouping glyphs, app choices and native date/file controls. The [comparison and audit](meridian-desktop-refinement-plan.md#native-choice-menus-and-icons) records the exact deployments, retention and remaining secondary surfaces.
