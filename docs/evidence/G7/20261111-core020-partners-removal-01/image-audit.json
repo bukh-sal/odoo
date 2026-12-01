@@ -1,0 +1,67 @@
+{
+  "image_id": "sha256:b49bc0ddf4834af1bbaa7a16c0c637698702b0b859c05ac87c8a7d9ed52e0232",
+  "image_tar_sha256": "d79611ab8496c51d4cee08cbd1685004836da78bb8cd7545e456bb6a2a7978e7",
+  "layers": [
+    {
+      "diff_id": "sha256:9b35de7893378218e365c34c2c735fb0032a859112fb7345ca8ea73f9aa1db70",
+      "digest": "sha256:11422d7ca1a44390a32bd8d8d9dc5946b4d053b3bbd9507d682e35584ba84a26",
+      "index": 0
+    },
+    {
+      "diff_id": "sha256:b3bae30c55ab87d0887c31deb8ed934c6637fe340ec75564273305a0e6f0b6db",
+      "digest": "sha256:885bf1a36b0b51bbaba3f5f15a7d547dddec48762124540f2a9c53f7bdcd2873",
+      "index": 1
+    },
+    {
+      "diff_id": "sha256:dd564072af8b37c8132b585d23c74d2f353750e45cd711fff6273f98f1cbc0fd",
+      "digest": "sha256:f5742dbd088f6bb005082e058c9e3aa3d4a54c75e245e1be09814b24a04cfe2f",
+      "index": 2
+    },
+    {
+      "diff_id": "sha256:18c85da906679018f8e4cdb2802f5d195ae7e6fec20d42af1f6875d9604a65b0",
+      "digest": "sha256:c9d76861f813936b24ce6e1b66dc36fa0e014e07772f5ffa700d89b659521799",
+      "index": 3
+    },
+    {
+      "diff_id": "sha256:5e6c99993a82081c3ae278283321a1f9dc1c4e2f827818d3bd26b5e53f53b975",
+      "digest": "sha256:e616da176d003c671d3afa68fe4deefcab04eb948fa97356d3c287323c4f5b3d",
+      "index": 4
+    },
+    {
+      "diff_id": "sha256:e4fef1a173c77644ed51d54056b740ae5d2bbb98c90987d3ac6bb68b4e0daf73",
+      "digest": "sha256:30bd28df243fcb989b2bbad6ce57a0c5a59d4472f2bc86cbfd37d204daef6bd1",
+      "index": 5
+    },
+    {
+      "diff_id": "sha256:2b617b26130ac223f9e83075bbb6011cad2e6ab0a4e23a15a4256f9c95355d13",
+      "digest": "sha256:dadab4ad90f58fb7099e7a11da0000ecd0e9f53649d6901e027a8499e38e8397",
+      "index": 6
+    },
+    {
+      "diff_id": "sha256:ce44df5ccd8649df1f93341be2fa623e7a31a78f1f9451544e47b3b334b19cb4",
+      "digest": "sha256:3fea1c62973441abe9481a724f0da2a0f4576f57bc12bdae38fe966e1df090a6",
+      "index": 7
+    },
+    {
+      "diff_id": "sha256:bfbaf019f8708db0384ee49dd2298ddc2847e82aa93674e53e41656323a7f377",
+      "digest": "sha256:c622fa99481e895440087fb8c6f49107faf635c6b09e3d0ca46c16b4eb2a0e0f",
+      "index": 8
+    },
+    {
+      "diff_id": "sha256:b6ec92e25f3e50e0f03681f1ffd71e7838c8bfaffe8d1801e7ac72553226909f",
+      "digest": "sha256:97c17fb79868aa29d7f72611093ec26ebc39d746f7431b56b49996d9790609a6",
+      "index": 9
+    },
+    {
+      "diff_id": "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef",
+      "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+      "index": 10
+    }
+  ],
+  "non_project_whiteouts": [
+    "/etc/apt/sources.list.d/.wh.debian.sources"
+  ],
+  "project_files": 3685,
+  "result": "exact-clean-final-layers-passed",
+  "source_image_not_final_ancestor": true
+}

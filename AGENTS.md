@@ -4,7 +4,11 @@
 
 Read [implementation status](docs/implementation-status.md) first. It owns the pause state, selected item, next executable check and evidence needed to advance. Use the [product north star](docs/product-platform-roadmap.md#north-star-and-starting-point) to judge product tradeoffs. The [Meridian plan](docs/meridian-fidelity-plan.md) owns the phase exits. Use the local capsule linked from status for site identifiers and receipts. Historical plans, work logs and chat handoffs record what was known at the time. If an old instruction names a completed step, use the receipt and current status to resume at the first outstanding user outcome.
 
+For a different computer, start with the [machine handoff](docs/machine-handoff.md).
+
 On reactivation, take one selected item through its installed user or author workflow. Report what the user could do, what persisted or failed, and which decision the evidence supports. Batch compatible changes; choose focused checks during iteration and retain the required final qualification. For a repeated failure, follow specification section 25.4: use the previous result to select a different hypothesis or reconcile an uncertain operation before another write. When the item passes, update the status and continue with its successor. Create the next large section's detailed plan at activation.
+
+Keep the [development friction log](docs/development-friction.md) current. Capture concrete annoyances, surprising constraints and workarounds found in core, app authoring or qualification before handoff. Link the evidence and update an existing entry when the issue recurs or is resolved.
 
 ## Product direction (user clarification, 7 November 2026)
 

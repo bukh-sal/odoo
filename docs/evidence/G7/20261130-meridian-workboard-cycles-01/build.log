@@ -1,0 +1,96 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 5.25kB done
+#1 DONE 0.0s
+
+#2 resolve image config for docker-image://docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
+#2 DONE 1.2s
+
+#3 docker-image://docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
+#3 resolve docker.io/docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e 0.0s done
+#3 CACHED
+
+#4 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753
+#4 ...
+
+#5 [internal] load metadata for docker.io/library/node:24.22.2-bookworm-slim@sha256:c0a93797ee78814ae6d32fcca2561fdbbe423149c3f5389aad32d86e9fd85bd4
+#5 DONE 0.9s
+
+#4 [internal] load metadata for docker.io/library/python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753
+#4 DONE 0.9s
+
+#6 [internal] load .dockerignore
+#6 transferring context: 853B 0.0s done
+#6 DONE 0.0s
+
+#7 [rtl-compiler 1/4] FROM docker.io/library/node:24.22.2-bookworm-slim@sha256:c0a93797ee78814ae6d32fcca2561fdbbe423149c3f5389aad32d86e9fd85bd4
+#7 resolve docker.io/library/node:24.22.2-bookworm-slim@sha256:c0a93797ee78814ae6d32fcca2561fdbbe423149c3f5389aad32d86e9fd85bd4 done
+#7 DONE 0.0s
+
+#8 [builder 1/8] FROM docker.io/library/python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753
+#8 resolve docker.io/library/python:3.12-slim-bookworm@sha256:6dd8b6dab6b3adc7812bab69eca5dbdc1a5cc690ad28306d234ffb4ef8ac9753 0.0s done
+#8 DONE 0.0s
+
+#9 [internal] load build context
+#9 transferring context: 1.11MB 0.4s done
+#9 DONE 0.4s
+
+#10 [builder 4/8] COPY deploy/requirements-r1.lock /locks/requirements.lock
+#10 CACHED
+
+#11 [builder 5/8] COPY --chmod=0755 deploy/reproducible_cc.py /usr/local/bin/modular-native-cc
+#11 CACHED
+
+#12 [builder 2/8] RUN printf 'deb [check-valid-until=no] https://snapshot.debian.org/archive/debian/%s/ bookworm main\ndeb [check-valid-until=no] https://snapshot.debian.org/archive/debian-security/%s/ bookworm-security main\n' "20261027T000000Z" "20261027T000000Z" > /etc/apt/sources.list     && rm /etc/apt/sources.list.d/debian.sources     && apt-get update     && apt-get install -y --no-install-recommends build-essential libldap2-dev libsasl2-dev libpq-dev libssl-dev libffi-dev     && rm -rf /var/lib/apt/lists/*
+#12 CACHED
+
+#13 [builder 3/8] COPY deploy/build-requirements.lock /locks/build-requirements.lock
+#13 CACHED
+
+#14 [builder 6/8] RUN python -m pip install --require-hashes -r /locks/build-requirements.lock     && python -m venv /venv     && /venv/bin/python -m pip install --require-hashes -r /locks/build-requirements.lock     && /venv/bin/python -m pip install --no-build-isolation --require-hashes -r /locks/requirements.lock     && /venv/bin/python -m pip check
+#14 CACHED
+
+#15 [builder 7/8] COPY . /source
+#15 DONE 1.2s
+
+#16 [builder 8/8] RUN /venv/bin/python /source/tools/build_distribution.py /source /release --policy "deploy/distribution-r1-clean-meridian-carryover-probe.json"
+#16 1.945 Traceback (most recent call last):
+#16 1.945   File "/source/tools/build_distribution.py", line 134, in <module>
+#16 1.945     result = build(args.source.resolve(), args.target.resolve(), args.policy)
+#16 1.945              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#16 1.945   File "/source/tools/build_distribution.py", line 23, in build
+#16 1.945     return _build(source,target,policy_path,staging)
+#16 1.945            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#16 1.945   File "/source/tools/build_distribution.py", line 62, in _build
+#16 1.945     package_registry=validate_composition([item['bytes'] for item in artifacts.values()])
+#16 1.945                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#16 1.945   File "/source/tools/package_composition.py", line 49, in validate_composition
+#16 1.945     elif model not in targets:raise ContractError('Undeclared native extension target')
+#16 1.945                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+#16 1.945 modular_platform.contracts.ContractError: Undeclared native extension target
+#16 ERROR: process "/bin/sh -c /venv/bin/python /source/tools/build_distribution.py /source /release --policy \"$DISTRIBUTION_POLICY\"" did not complete successfully: exit code: 1
+------
+ > [builder 8/8] RUN /venv/bin/python /source/tools/build_distribution.py /source /release --policy "deploy/distribution-r1-clean-meridian-carryover-probe.json":
+1.945   File "/source/tools/build_distribution.py", line 23, in build
+1.945     return _build(source,target,policy_path,staging)
+1.945            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1.945   File "/source/tools/build_distribution.py", line 62, in _build
+1.945     package_registry=validate_composition([item['bytes'] for item in artifacts.values()])
+1.945                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1.945   File "/source/tools/package_composition.py", line 49, in validate_composition
+1.945     elif model not in targets:raise ContractError('Undeclared native extension target')
+1.945                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1.945 modular_platform.contracts.ContractError: Undeclared native extension target
+------
+Dockerfile:24
+--------------------
+  22 |         && /venv/bin/python -m pip check
+  23 |     COPY . /source
+  24 | >>> RUN /venv/bin/python /source/tools/build_distribution.py /source /release --policy "$DISTRIBUTION_POLICY"
+  25 |
+  26 |
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c /venv/bin/python /source/tools/build_distribution.py /source /release --policy \"$DISTRIBUTION_POLICY\"" did not complete successfully: exit code: 1
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/mltxg00dimaf4yg6d7jloutg9
